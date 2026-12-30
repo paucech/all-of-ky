@@ -70,7 +70,7 @@ Quello che gli piace del suo lavoro, spiega, succede prima. Gli piace stare in s
 
 ## Trecentodiciottomila euro
 
-Il memorial per Simone Mellone, quello nato da una convention di tatuatori, nel 2024 cambia nome. Si chiama Fi Fest, e sul palco dell'area spettacoli ci sono Noyz Narcos, Artie 5ive, Tony Boy e Night Skinny.[^06-l-anti-idolo-fifest] Nessuno prende un compenso.[^06-l-anti-idolo-gratis] Ginko, che lo organizza con la sua associazione mentre è in tour, si aspettava meno gente. Ne arrivano più di seimila.[^06-l-anti-idolo-seimila]
+Il memorial per Simone Mellone, quello nato da una convention di tatuatori, nel 2024 cambia nome. Si chiama Fi Fest, e sul palco dell'area spettacoli ci sono Noyz Narcos, Artie 5ive, Tony Boy e Night Skinny.[^06-l-anti-idolo-fifest] Nessuno prende un compenso.[^06-l-anti-idolo-gratis] [Ginko](https://www.instagram.com/ginkoy3p/), che lo organizza con la sua associazione mentre è in tour, si aspettava meno gente. Ne arrivano più di seimila.[^06-l-anti-idolo-seimila]
 
 Quell'anno i soldi raccolti sono centotrentamila euro, e vanno all'oncologia e all'oncoematologia pediatrica.[^06-l-anti-idolo-buonasera] L'anno dopo vengono Tedua, Lazza, Ernia, TY1, Nerissima Serpe e Papa V.[^06-l-anti-idolo-terzo] La cifra della terza edizione, centosettantamila, la conosciamo solo da Yugi, che al BSMT ha fatto anche la somma: trecentodiciottomila euro in tre anni. Poi ha elencato tutti quelli che erano venuti gratis, uno per uno, perché gli sembrava brutto dimenticarne qualcuno.[^06-l-anti-idolo-somma]
 

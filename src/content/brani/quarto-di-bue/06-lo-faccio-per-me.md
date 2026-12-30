@@ -13,7 +13,7 @@ riferimenti: ["catullo", "dumbo"]
 fonti: ["boh-quarto"]
 interpretazione: true
 ---
-Il titolo dice per me, ma dopo mezzo secondo la lista si allunga: la banda, il destino, la famiglia. È il brano dell'EP in cui Yugi parla di più dei suoi. C'è Ginko, con cui beve fino a sembrare incinti tutti e due, ci sono le grotte di Massafra e le gare di beatbox. Si stupisce che a Milano qualcuno lo riconosca.
+Il titolo dice per me, ma dopo mezzo secondo la lista si allunga: la banda, il destino, la famiglia. È il brano dell'EP in cui Yugi parla di più dei suoi. C'è [Ginko](https://www.instagram.com/ginkoy3p/), con cui beve fino a sembrare incinti tutti e due, ci sono le grotte di Massafra e le gare di beatbox. Si stupisce che a Milano qualcuno lo riconosca.
 
 Diceva che sarebbe morto a ventun anni. A ventun anni ci è arrivato, e il tono è di uno che non aveva fatto programmi per dopo. A scuola si sentiva Dumbo, quello con le orecchie grandi che tutti prendono in giro. Il seguito della favola lo sappiamo.
 

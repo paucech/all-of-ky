@@ -1,7 +1,7 @@
 ---
 import { render, type CollectionEntry } from 'astro:content';
 import Fonti from './Fonti.astro';
-import { ancora, corsivo, dataEstesa } from '../lib/testo';
+import { amici, ancora, corsivo, dataEstesa } from '../lib/testo';
 
 interface Props {
   brano: CollectionEntry<'brani'>;
@@ -24,7 +24,7 @@ const [servizio, ascolta] = b.spotify
   <h3>{numerata && `${b.traccia}. `}{b.titolo}</h3>
   <dl>
     {b.feat.length > 0 && <><dt>Con</dt><dd>{b.feat.join(', ')}</dd></>}
-    {b.produttori.length > 0 && <><dt>Produzione</dt><dd>{b.produttori.join(', ')}</dd></>}
+    {b.produttori.length > 0 && <><dt>Produzione</dt><dd set:html={amici(b.produttori.join(', '))} /></>}
     <dt>Durata</dt><dd>{b.durata}</dd>
     <dt>Uscita</dt><dd><time datetime={b.data}>{dataEstesa(b.data)}</time></dd>
   </dl>

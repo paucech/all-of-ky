@@ -8,7 +8,14 @@ const menu = [
   ['Home', ''],
   ['Storia', 'storia/'],
   ['Musica', 'musica/'],
+  ['Riferimenti', 'riferimenti/'],
+  ['Massafra e Taranto', 'massafra-e-taranto/'],
+  ['Parole sue', 'parole-sue/'],
+  ['Premi e tour', 'premi-e-tour/'],
 ];
+const qui = Astro.url.pathname.replace(/\/?$/, '/');
+// "page" sulla voce esatta, "true" sulla sezione che contiene la pagina
+const corrente = (href: string) => (qui === href ? 'page' : href !== base && qui.startsWith(href) ? 'true' : undefined);
 ---
 <!doctype html>
 <html lang="it">
@@ -21,7 +28,7 @@ const menu = [
     <a href="#contenuto">Vai al contenuto</a>
     <nav aria-label="Principale">
       <ul>
-        {menu.map(([nome, percorso]) => <li><a href={base + percorso}>{nome}</a></li>)}
+        {menu.map(([nome, percorso]) => <li><a href={base + percorso} aria-current={corrente(base + percorso)}>{nome}</a></li>)}
       </ul>
     </nav>
     <main id="contenuto">

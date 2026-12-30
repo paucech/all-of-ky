@@ -22,7 +22,7 @@ Per un po' continuano a mancargli. Si mette a scrivere e non esce niente. Il tou
 
 ## Una notte a New York
 
-Partono in quattro, e per Junior K, Alessio e Carletto è la prima volta negli Stati Uniti. A Yugi piaceva l'idea di portarli nel posto da cui viene la musica che amano tutti. Ispirarsi guardando un paesaggio, invece, non è cosa sua. Gli servono le persone.[^07-anche-gli-eroi-muoiono-newyork]
+Partono in quattro, e per Junior K, [Alessio](https://www.instagram.com/marianomarianoy3p/) e Carletto è la prima volta negli Stati Uniti. A Yugi piaceva l'idea di portarli nel posto da cui viene la musica che amano tutti. Ispirarsi guardando un paesaggio, invece, non è cosa sua. Gli servono le persone.[^07-anche-gli-eroi-muoiono-newyork]
 
 Una la incontra, e si aprono l'uno con l'altra. La mattina dopo lei deve ripartire per Parigi, e lui nei giorni seguenti ci pensa spesso. Si chiede quante storie così esistano nella vita di tutti, persone viste una volta che poi uno si porta dietro per anni. Restano belle, dice, perché la realtà non fa in tempo a sporcarle. Quello che non sai dell'altro lo riempi tu.[^07-anche-gli-eroi-muoiono-parigi]
 
@@ -38,9 +38,9 @@ A metà lavoro non sapeva più che direzione stesse prendendo il disco. Poi ha c
 
 ## L'ottantesimo squillo
 
-È arrivata la strofa di ANNA. Bisogna mandare subito le tracce separate a Depha Beat, e le tracce ce le ha Ill Santo, che non risponde. Yugi richiama, e intanto fa ipotesi sull'amico: starà lavorando con le casse accese, oppure è sordo. Quando finalmente Santo risponde, la prima cosa che si sente dire è che ha preso il telefono all'ottantesimo squillo.[^07-anche-gli-eroi-muoiono-squillo]
+È arrivata la strofa di ANNA. Bisogna mandare subito le tracce separate a Depha Beat, e le tracce ce le ha [Ill Santo](https://www.instagram.com/ill.santoy3p/), che non risponde. Yugi richiama, e intanto fa ipotesi sull'amico: starà lavorando con le casse accese, oppure è sordo. Quando finalmente Santo risponde, la prima cosa che si sente dire è che ha preso il telefono all'ottantesimo squillo.[^07-anche-gli-eroi-muoiono-squillo]
 
-Un'altra canzone comincia come una presa in giro. Yugi sceglie una base brutta, ci scrive sopra e la manda a Ciro per farsi due risate. Poi la riascolta un altro paio di volte e gli viene il dubbio che sia bella. Provano a rifare la batteria, a metterci un ritornello. Quando la versione nuova arriva a Ciro, lui chiede se non fosse uno scherzo.[^07-anche-gli-eroi-muoiono-scherzo] Quale canzone sia, nel documentario non lo dicono.
+Un'altra canzone comincia come una presa in giro. Yugi sceglie una base brutta, ci scrive sopra e la manda a [Ciro](https://www.instagram.com/cirobuccolieri/) per farsi due risate. Poi la riascolta un altro paio di volte e gli viene il dubbio che sia bella. Provano a rifare la batteria, a metterci un ritornello. Quando la versione nuova arriva a Ciro, lui chiede se non fosse uno scherzo.[^07-anche-gli-eroi-muoiono-scherzo] Quale canzone sia, nel documentario non lo dicono.
 
 L'ultima della lista entra quando il disco sembrerebbe finito. Ha quindici tracce e lui lo sente incompleto. Si ricorda di un ritornello che Tutti Fenomeni aveva abbozzato un giorno a Roma e poi lasciato perdere, e va a riprenderlo.[^07-anche-gli-eroi-muoiono-sedici] Il titolo lo discutono a voce, davanti a chi filma: "Occhi eroina" o solo "Eroina"? Vince il più corto.[^07-anche-gli-eroi-muoiono-titolo]
 

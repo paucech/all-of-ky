@@ -22,7 +22,7 @@ eventi:
 
 Il diavolo rappresenta sempre il male, ragionava, ma il male cambia. Dipende dal posto, dall'epoca, da quello che una società ha deciso di considerare sbagliato.[^05-i-nomi-del-diavolo-billboard]
 
-L'ex angelo della canzone è lui. Parte puro, poi il mondo lo costringe a qualche compromesso, e ogni volta che capita ci sta male.[^05-i-nomi-del-diavolo-compromessi] Quando gli hanno chiesto quale fosse la canzone più bella che avesse mai scritto, ha risposto quella.[^05-i-nomi-del-diavolo-bella] Tenetelo a mente per quando arriverà Sfera Ebbasta.
+L'ex angelo della canzone è lui. Parte puro, poi il mondo lo costringe a qualche compromesso, e ogni volta che capita ci sta male.[^05-i-nomi-del-diavolo-compromessi] Quando gli hanno chiesto quale fosse la canzone più bella che avesse mai scritto, ha risposto quella.[^05-i-nomi-del-diavolo-bella] Ricordatevene quando arriverà Sfera Ebbasta.
 
 ## Una settimana a Firenze
 
@@ -32,7 +32,7 @@ In studio, però, quando gli arriva un'idea è un'emergenza. Stai ancora ascolta
 
 Il guaio viene dopo. Yugi si affeziona alle prime versioni, e se il produttore vuole rifare la musica sotto un provino bisogna convincerlo. La più dura è stata "Lucifero": il testo era talmente denso che non si trovava una base capace di reggerlo. Per chi ci ha lavorato, tutto il disco gira intorno a quella.[^05-i-nomi-del-diavolo-lucifero]
 
-Fosse stato per lui sarebbe uscito prima. Ciro Buccolieri, con cui lavora, gli diceva di aspettare. Yugi lo considera un fratello più grande, e alla fine gli ha dato ragione: la pazienza, dice, l'ha imparata facendo questo disco.[^05-i-nomi-del-diavolo-pazienza] Ci sono voluti due anni, e negli ultimi giorni le canzoni le aveva sentite così tante volte che non le sopportava più.[^05-i-nomi-del-diavolo-paranoia]
+Fosse stato per lui sarebbe uscito prima. [Ciro Buccolieri](https://www.instagram.com/cirobuccolieri/), con cui lavora, gli diceva di aspettare. Yugi lo considera un fratello più grande, e alla fine gli ha dato ragione: la pazienza, dice, l'ha imparata facendo questo disco.[^05-i-nomi-del-diavolo-pazienza] Ci sono voluti due anni, e negli ultimi giorni le canzoni le aveva sentite così tante volte che non le sopportava più.[^05-i-nomi-del-diavolo-paranoia]
 
 ## Il ritornello di Paganini
 
@@ -82,7 +82,7 @@ A ottobre c'è La Notte dei Diavoli. Avevano annunciato una data al Fabrique di 
 
 La prima sera, dietro il palco, c'è anche il padre. Accanto a lui si ritrova un artista amico di Yugi, uno che il proprio padre a un concerto non l'ha mai potuto avere, e gli chiede che cosa si prova. È contentissimo, risponde il padre. Però ha paura, bisogna vedere come se la gioca lui.[^05-i-nomi-del-diavolo-padre]
 
-A metà concerto parte un filmato. Yugi ha quaranta secondi per cambiarsi. È fradicio, Ginko lo spoglia e lo riveste, e lui è convinto che stia andando malissimo: fa schifo, non sta cantando nessuno. In realtà è la prima volta che usa gli auricolari, e con quelli il pubblico non si sente. Gli altri non riescono a credere a quello che sentono. Poi lui si ferma e chiede come stanno i capelli.[^05-i-nomi-del-diavolo-capelli]
+A metà concerto parte un filmato. Yugi ha quaranta secondi per cambiarsi. È fradicio, [Ginko](https://www.instagram.com/ginkoy3p/) lo spoglia e lo riveste, e lui è convinto che stia andando malissimo: fa schifo, non sta cantando nessuno. In realtà è la prima volta che usa gli auricolari, e con quelli il pubblico non si sente. Gli altri non riescono a credere a quello che sentono. Poi lui si ferma e chiede come stanno i capelli.[^05-i-nomi-del-diavolo-capelli]
 
 Poi torna fuori. Il trono della copertina compare dopo "Servizio", e "Paganini" la apre una violinista vera. La prima sera salgono con lui Noyz Narcos, Ernia, Tony Boy, Artie 5ive e Rrari dal Tacco. *Rockol* si lamentò di una cosa sola: "Ilva" non era in scaletta.[^05-i-nomi-del-diavolo-rockol]
 

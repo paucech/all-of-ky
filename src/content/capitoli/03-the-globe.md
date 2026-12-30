@@ -32,7 +32,7 @@ A Massafra la notizia arriva sotto forma di messaggio. Francesco racconta a un a
 
 Il ragazzo del messaggio Francesco lo chiama Carletto. Oggi fa ancora parte di chi lo segue.[^03-the-globe-carletto] Quando si sentono un disco c'è già, quasi intero. Francesco se l'era fatto da solo, senza un manager: andava in studio, pagava lui e pensava anche alle basi e alle grafiche. La foto di copertina è di gennaio 2022.[^03-the-globe-billboard]
 
-L'11 febbraio esce "Grammelot". Il video è di Alessio, e la descrizione su YouTube spiega ai curiosi che cosa sia un grammelot, cioè la lingua inventata dei teatranti, fatta di suoni che sembrano parole. Annuncia anche che un album sta arrivando.[^03-the-globe-grammelot]
+L'11 febbraio esce "Grammelot". Il video è di [Alessio](https://www.instagram.com/marianomarianoy3p/), e la descrizione su YouTube spiega ai curiosi che cosa sia un grammelot, cioè la lingua inventata dei teatranti, fatta di suoni che sembrano parole. Annuncia anche che un album sta arrivando.[^03-the-globe-grammelot]
 
 Le riprese di quel periodo, a rivederle nel documentario, sono una commedia. Da dietro la camera spostano Francesco di qualche centimetro alla volta: più a sinistra, più giù, abbassa la testa. Vogliono salire su un tetto e scoprono che la scala non c'è. Qualcuno propone di girare anche la scena in cui si cade.[^03-the-globe-tetto]
 
@@ -42,7 +42,7 @@ Da lì in poi i singoli escono a distanza di un mese o due. "Sturm und Drang", a
 
 ## Trenta secondi
 
-Ciro Buccolieri lavora nella musica da anni, con Thaurus, e in quel periodo aveva deciso di non prendere più nessuno. Un amico discografico gli segnala il catalogo di questi romani e gli manda qualche link. Il terzo o il quarto è un pezzo di Kid Yugi. Lui dice di essersi innamorato, proprio come quando esci da una storia, giuri che resterai solo e poi incontri qualcuno.[^03-the-globe-ciro] Nel documentario ha contato anche il tempo: trenta secondi.[^03-the-globe-trenta]
+[Ciro Buccolieri](https://www.instagram.com/cirobuccolieri/) lavora nella musica da anni, con Thaurus, e in quel periodo aveva deciso di non prendere più nessuno. Un amico discografico gli segnala il catalogo di questi romani e gli manda qualche link. Il terzo o il quarto è un pezzo di Kid Yugi. Lui dice di essersi innamorato, proprio come quando esci da una storia, giuri che resterai solo e poi incontri qualcuno.[^03-the-globe-ciro] Nel documentario ha contato anche il tempo: trenta secondi.[^03-the-globe-trenta]
 
 Poi l'amico aggiunge un dettaglio: il ragazzo è di Massafra. Buccolieri è di Manduria, a una ventina di chilometri, e quella provincia la conosce benissimo. A quel punto doveva lavorarci per forza.
 

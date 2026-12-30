@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { caricaContenuti } from '../lib/contenuti';
-import { dataEstesa } from '../lib/testo';
+import { amici, dataEstesa } from '../lib/testo';
 
 const { fonti } = await caricaContenuti();
 const voci = fonti
@@ -15,7 +15,7 @@ const voci = fonti
     <article id={id}>
       <h2><a href={f.url}>{f.titolo}</a></h2>
       <p>{f.testata}{f.data && `, ${dataEstesa(f.data)}`}</p>
-      <p>{f.sintesi}</p>
+      <p set:html={amici(f.sintesi ?? '')} />
       {f.frase && <blockquote>{f.frase.testo}{f.frase.minuto && ` (${f.frase.minuto})`}</blockquote>}
     </article>
   ))}
