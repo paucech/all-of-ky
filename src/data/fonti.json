@@ -324,5 +324,32 @@
     "url": "https://open.spotify.com/album/0Wp32iRbmSA3VvGZmAYjDv",
     "consultata": "2026-12-30",
     "tipo": "dati"
+  },
+  {
+    "id": "bsmt-2026",
+    "titolo": "Una penna infuocata! Kid Yugi passa dal BSMT",
+    "testata": "The BSMT by Gianluca Gazzoli su YouTube",
+    "data": "2026-03-16",
+    "url": "https://www.youtube.com/watch?v=mUxE7pDD9_g",
+    "consultata": "2026-12-30",
+    "tipo": "podcast"
+  },
+  {
+    "id": "ilpost-ilva",
+    "titolo": "Breve storia dell'ex Ilva, dalla Grande depressione a oggi",
+    "testata": "Il Post",
+    "data": "2026-10-18",
+    "url": "https://www.ilpost.it/2026/10/18/ex-ilva-storia/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "ilturista-massafra",
+    "titolo": "Massafra: la visita al borgo, il castello e le gravine",
+    "testata": "Il Turista",
+    "data": "2016-01-27",
+    "url": "https://www.ilturista.info/guide/massafra-puglia-visita-borgo-castello-gravine/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
   }
 ]

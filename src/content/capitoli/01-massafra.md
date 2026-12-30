@@ -1,75 +1,117 @@
 ---
 titolo: Massafra
 ordine: 1
-periodo: dal 2001 agli anni del liceo
+periodo: dal 2001 al 2019
 eventi:
   - data: "2001"
     testo: Francesco Stasi nasce a Massafra il 14 aprile
   - data: circa 2009
     testo: un cugino gli fa ascoltare Marracash
-  - data: circa 2013
-    testo: alle medie scopre i Club Dogo
+  - data: "2012"
+    testo: il tribunale di Taranto sequestra l'area a caldo dell'Ilva
   - data: circa 2014
     testo: legge Delitto e castigo, regalo del nonno
+  - data: circa 2016
+    testo: a Bari si fa firmare un disco da Guè e Marracash
+  - data: circa 2019
+    testo: esce la sua prima canzone
 ---
-Francesco Stasi nasce il 14 aprile 2001 a Massafra, in provincia di Taranto.[^01-massafra-nascita] Kid Yugi arriverà molto dopo. Per gli amici era Ciccio, e nel documentario sulla sua storia lo chiamano ancora così.[^01-massafra-ciccio]
+C'è un pullman che da Massafra arriva a Bari in un'ora e un quarto. Francesco Stasi lo prende a quindici anni appena compiuti, o forse sono quattordici, non se lo ricorda più bene. Guè e Marracash hanno fatto un disco insieme, *Santeria*, e quel giorno a Bari firmano le copie. È l'unico firmacopie a cui andrà mai: gli altri li fanno troppo lontano.
 
-### La bancarella
+Quando tocca a lui, Guè lo saluta. Per Francesco è unico, e proprio per questo la voce gli si rompe in gola e non esce una parola. Prende il disco firmato e se ne va. Era la prima persona famosa che vedeva dal vivo, e la cosa che ricorda di aver pensato è che allora esistono davvero.[^01-massafra-pullman]
 
-Il padre vende calze e intimo su una bancarella al mercato, la madre fa l'infermiera. Lui la racconta come una famiglia normale e umile, né povera né ricca. I genitori dei suoi amici lavoravano in campagna oppure all'Ilva, l'acciaieria di Taranto. Differenze sociali non ne vedeva, perché a Massafra stavano tutti più o meno nella stessa situazione. I ricchi, quelli veri, li ha incontrati a Milano.[^01-massafra-famiglia]
+Anni dopo toccherà a lui. Dopo una serata in discoteca, in un paesino del Sud, un gruppo di ragazzi circonderà il suo furgone fino a fargli temere che qualcuno finisca sotto le ruote. Un amico gli spiegherà che cosa sta succedendo: immagina di avere otto anni e di incontrare Goku per strada.[^01-massafra-goku]
 
-Al mercato ci ha lavorato anche lui. Un amico se lo ricorda bene, soprattutto per quanto Francesco odiasse farlo.[^01-massafra-mercato]
+Per capire quella voce che si rompe bisogna sapere da dove era partito il pullman.
 
-Da piccolo faticava a stare con gli altri e si sentiva un po' ai margini. Con l'adolescenza è diventato irrequieto, e di quel periodo dice che molte cose oggi non le rifarebbe.[^01-massafra-famiglia] Alle Iene ha raccontato di non essersi mai sentito né bello né popolare. Aveva addosso una rabbia enorme, e a un certo punto ha trovato il modo di metterla nella musica.[^01-massafra-iene]
+### Il contorno di qualcosa
 
-### Uno che a scuola scriveva male
+Nelle guide turistiche Massafra è un posto bellissimo. Attorno si aprono le gravine, che sono canyon scavati nella roccia. Ci sono un castello, una trentina di chiese rupestri e un carnevale antico con i carri.[^01-massafra-guida]
 
-Questa è la parte che preferiamo. Il rapper che riempie i dischi di Shakespeare e Čechov da bambino scriveva temi così deboli che un'insegnante convocò suo padre. Lo ha raccontato lui al podcast BSMT.[^01-massafra-bsmt]
+Francesco, quando ne parla, racconta altro. Racconta un cinema che a un certo punto ha chiuso e una piazzetta dove ha passato le sere dai tredici ai diciassette anni. Quando le Iene sono andate a trovarlo, ce le ha portate con orgoglio.[^01-massafra-iene] Nemmeno di Massafra in particolare, a dire il vero: secondo lui crescere lì è come crescere in qualunque provincia italiana. Le cose succedono da un'altra parte e tu ci giri attorno come un satellite. Stai sul contorno, mai al centro. I ragazzi, dice, crescono col mito di andarsene, e a rispettare il posto da cui vengono non glielo insegna nessuno.[^01-massafra-satellite]
 
-Nemmeno leggere gli piaceva. I libri li rifiutava, e faceva eccezione per Dylan Dog. Con qualche altro ragazzino divideva la passione per gli anime. A spingerlo verso la lettura era il nonno, che oggi non c'è più e che gli regalò *Delitto e castigo*. Francesco lo lesse a tredici anni e, parole sue, non ci capì nulla. Qualche passaggio però gli piacque, e da lì si appassionò.[^01-massafra-nonno] A ventiquattro anni chiamava ancora Dostoevskij la sua orsa polare.[^01-massafra-orsa]
+La noia, forse, si sopporta. Quello che lui non sopportava era l'ignoranza portata in giro come un vanto.[^01-massafra-iene] E poi c'era il modo in cui veniva guardato chi si metteva in testa qualcosa. "Avere un sogno è quasi visto come una vergogna in provincia", ha detto a Gianluca Gazzoli nel podcast *Passa dal BSMT*. Figuriamoci il sogno di fare il rapper, a Massafra.[^01-massafra-sogno]
 
-Il primo anno di superiori lo ha fatto in un istituto tecnico industriale, in un paese vicino. Lasciò perché non gli andava più di svegliarsi così presto. Avrebbe voluto passare al classico, ma gli esami da recuperare erano tanti e così scelse lo scientifico di Massafra, indirizzo scienze applicate, dove il latino non si studiava. Era sempre andato bene in matematica e al liceo finì per odiarla. La sua idea è che le cose fatte per obbligo, a un certo punto, nauseano. Quello che sa di teatro e di cinema se l'è preso per conto suo.[^01-massafra-scuola]
+Uno degli amici che nel documentario raccontano quegli anni la mette in un altro modo. Dice che la provincia ti accorcia gli orizzonti, e che tra loro del futuro non si parlava. Non riuscivano nemmeno a immaginarselo.[^01-massafra-provincia]
 
-Prima di fare il rapper voleva fare il bibliotecario.[^01-massafra-ansa] Un amico ricorda anche il motivo: gli sembrava il lavoro più bello del mondo, perché leggi tutto il giorno e non devi parlare con nessuno.[^01-massafra-bibliotecario] A Billboard ha confessato altri tre mestieri mancati: regista, sceneggiatore, romanziere.[^01-massafra-scuola] Se ascoltate i suoi dischi in fila, un po' di tutti e tre c'è finito dentro.
+### Il sabato sera, la pizza e un film
 
-### La piazzetta
+Il padre, Davide, ha una bancarella al mercato e vende intimo. La madre fa l'infermiera in ospedale. Una famiglia molto umile, dice lui, senza farne un dramma.[^01-massafra-padre] Gli amici avevano i genitori in campagna o all'Ilva, stavano tutti più o meno allo stesso modo, e per vedere dei ricchi veri ha dovuto aspettare Milano.[^01-massafra-famiglia]
 
-Dai tredici ai diciassette anni le sere passavano in una piazzetta del paese. Anni dopo ci ha portato le telecamere delle Iene, e ha spiegato com'era crescere lì: "C'è poco e niente, hanno chiuso pure il cinema a Massafra".[^01-massafra-iene] Quello che sopportava meno era sentire l'ignoranza trattata quasi come un vanto.[^01-massafra-iene]
+Al mercato, da ragazzo, ci andava a lavorare anche lui. Un amico se lo ricorda soprattutto perché Francesco lo odiava.[^01-massafra-mercato]
 
-Al BSMT ha usato la parola "satellite" per descrivere chi vive in un posto così e vede le cose succedere altrove.[^01-massafra-bsmt] Un amico cresciuto con lui, nel documentario, parla di orizzonti che si accorciano e di un futuro di cui tra ragazzi quasi non si discuteva.[^01-massafra-provincia]
+Il sabato sera, invece, si ordinava la pizza e si guardava un film sul divano. Lo sceglievano i genitori, lui era ancora molto piccolo. Solo da grande si è accorto di quanto ne avesse bisogno.[^01-massafra-film] Chi conosce *The Globe* sa dove sono andati a finire tutti quei sabati.
 
-Eppure da Massafra non si è mai staccato del tutto. Nella sua prima intervista, a ventun anni, faceva notare che il rap italiano aveva raccontato le periferie delle grandi città e quasi mai la provincia, che pure è enorme. La sua la voleva glorificare, e sperava di riuscire a cambiare vita restando lì.[^01-massafra-scuola]
+Della musica in casa non si è mai parlato. I suoi non l'hanno spinto e non l'hanno ostacolato: vivi e lascia vivere. Con quello che c'è nei testi, preferirebbe quasi che non lo ascoltassero. Il padre invece non si perde un pezzo e, dice Francesco, capisce tutto.[^01-massafra-genitori] Oggi i clienti si presentano alla bancarella a chiedere un video di saluti per un figlio o un nipote, e Francesco torna a casa con quindici saluti da registrare.[^01-massafra-padre]
 
-### Il fumo
+### Sembrava un analfabeta
 
-Dal balcone di casa si vede il fumo delle ciminiere.[^01-massafra-bsmt] L'Ilva è il posto dove lavorano i genitori dei tuoi amici e anche la ragione per cui si parla di malattie e inquinamento. Nei bar, ha spiegato a Rolling Stone, il discorso finisce sempre sulla stessa alternativa: vivere o mangiare.[^01-massafra-nonno]
+Alle medie i temi di Francesco andavano male. Andavano male anche quelli di altri compagni, ma a loro la professoressa metteva un brutto voto e basta. Nel suo caso chiamò il padre, perché era preoccupata. Lo racconta lui: sembrava un analfabeta.[^01-massafra-temi]
 
-La prima volta che ha sentito suo quel problema è stata grazie a una canzone. Era "Fume Scure" di Fido Guido, che per lui in provincia di Taranto è una leggenda. È in dialetto tarantino e parla dell'acciaieria. Francesco e i suoi amici, da bambini, la cantavano a squarciagola. Nel 2024 l'ha campionata in un suo disco, anche per rendere merito a chi l'aveva scritta. In quella fabbrica, dice, non ha mai pensato di andare a lavorare.[^01-massafra-nonno]
+Tenetelo a mente la prossima volta che qualcuno vi spiega Kid Yugi partendo dai libri. I libri, da bambino, li rifiutava. Leggeva *Dylan Dog* e basta. Il nonno insisteva, insisteva sempre, e un giorno gli regalò *Delitto e castigo*. Francesco aveva tredici anni, lo lesse e non ci capì niente, come è normale a tredici anni. Qualche passaggio però gli restò attaccato, e si mise a leggere.[^01-massafra-nonno] In un'altra intervista ha provato a dire che cosa gli fosse arrivato di quel romanzo: la sofferenza. Se un russo di due secoli fa riesce a parlare a un ragazzo di Massafra, ha aggiunto, le parole sono più potenti di quanto crediamo.[^01-massafra-dostoevskij]
 
-### Marracash, da Torino
+In quegli anni quasi tutto quello che gli piaceva era roba da sfigati. Gli anime, le carte di *Yu-Gi-Oh!*, persino il rap. Adesso vede ragazzini alla moda che collezionano le carte dei Pokémon e la trova una cosa assurda.[^01-massafra-sfigato] Da piccolo legava poco con gli altri e restava un po' in disparte. Crescendo si è fatto irrequieto, e su quell'adolescenza è più severo di quanto saremmo noi: tante cose, potendo, non le rifarebbe.[^01-massafra-famiglia]
 
-Il rap arriva dal Nord con un parente. Francesco ha otto anni quando un cugino, che scende da Torino, gli fa sentire Marracash. A dodici, alle medie, scopre i Club Dogo.[^01-massafra-dogo] Un amico più piccolo racconta che di rap ha sentito parlare per la prima volta proprio da lui quando gli raccontò che in classe avevano ascoltato un pezzo di Guè.[^01-massafra-gue]
+La scuola superiore cominciò con un anno di istituto tecnico in un paese vicino. Bisognava alzarsi troppo presto, e l'anno dopo cambiò. Sognava il classico, ma c'erano troppi esami da recuperare, e così finì allo scientifico di Massafra, nell'indirizzo dove il latino non si fa. Era sempre stato bravo in matematica. Al liceo riuscì a odiarla.[^01-massafra-scuola]
 
-Su chi fosse il suo preferito le versioni cambiano. Nel 2022 ha detto Guè, da sempre.[^01-massafra-scuola] Nel 2024 ha detto che per tantissimi anni era stato Noyz Narcos, e che senza i suoi dischi non avrebbe fatto il rapper.[^01-massafra-dogo] A noi piace credere a tutte e due. Comunque non ascoltava solo rap: è cresciuto anche con i CCCP, e ha ascoltato molto Guccini.[^01-massafra-orsa]
+Su di lui gira anche una leggenda, quella del rapper che voleva fare il bibliotecario. L'hanno scritta anche i giornali,[^01-massafra-ansa] e nel documentario la racconta un amico.[^01-massafra-bibliotecario] Quando Gazzoli gli ha chiesto se fosse vera, Francesco l'ha smontata. Lo diceva per scherzo, nei periodi in cui aveva la vita sottosopra e avrebbe voluto soltanto silenzio. Una libreria, però, un giorno gli piacerebbe aprirla sul serio.[^01-massafra-libreria]
 
-A Massafra c'era chi il rap lo ascoltava, ma una scena vera non esisteva.[^01-massafra-ciccio] C'erano però le gare di freestyle. Alcune le organizzava Ginko, uno del giro, e nel documentario ammettono che in paese li prendevano in giro tutti.[^01-massafra-contest] Francesco era piuttosto timido. Sul palco, dice chi c'era, diventava un'altra persona.[^01-massafra-palco]
+### Il mostro dal balcone
 
-Uno di quelli che oggi raccontano la sua storia lo ha conosciuto così, a una gara. Lo sentì rappare e si stupì di due cose: che fosse così forte, e che fosse di Massafra senza che lui lo avesse mai visto.[^01-massafra-gara]
+L'Ilva la vede dal balcone. La vedeva da casa dei genitori e la vede da quella in cui oggi abita da solo.[^01-massafra-balcone] È l'acciaieria di Taranto, la più estesa d'Europa, e quando nacque nel 1965 l'Italia ne andava fiera. Nel 2012 il tribunale ne sequestrò una parte e scrisse che quelle emissioni portavano malattie e morte.[^01-massafra-ilva] Francesco aveva undici anni.
 
-[^01-massafra-nascita]: [L'eroe di Massafra](https://lavocedelgalli.isgalli.edu.it/2025/01/28/leroe-di-massafra/), La Voce del Galli, 28 gennaio 2025.
-[^01-massafra-ciccio]: [Genesi e ascesa di un anti-idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=208), dal minuto 3:28.
+A fargliela sentire vicina è stata una canzone. Si chiama "Fume Scure", è in dialetto tarantino e l'ha scritta Fido Guido, che da quelle parti è una leggenda. Francesco e i suoi amici la cantavano a squarciagola, da bambini, e cantandola quel problema enorme diventava anche loro.[^01-massafra-nonno] Molto più tardi ne farà un remix, in un disco che parla del diavolo. Per lui il diavolo di quella terra è lì, sotto il fumo.[^01-massafra-balcone]
+
+C'è una frase che al bar, dalle sue parti, torna in ogni discussione sulla fabbrica: vivere o mangiare. Lui a lavorare là dentro non ci ha mai pensato.[^01-massafra-nonno]
+
+### In mezzo a due mondi
+
+A casa c'erano i libri, i film e gli anime. Fuori c'era altro. Francesco dice di essersi sempre trovato a cavallo di due mondi, con gli amici che stavano in strada da una parte e quelli che considera molto più intelligenti di lui dall'altra.[^01-massafra-scuola] Negli ambienti che frequentava crescendo è capitato tante volte che a qualcuno succedesse qualcosa di brutto, per il tipo di vita che aveva scelto. Il fascino di quella vita lo ha sentito anche lui, e lo ammette. Oggi pensa che farsene un vanto sia da stupidi.[^01-massafra-strada]
+
+La violenza che ha visto lo ha segnato, e anche la morte. A ventidue anni ha raccontato a Billboard che è diventata un chiodo fisso.[^01-massafra-famiglia] I particolari non li ha detti. Quando Rolling Stone gli ha chiesto se avesse amici morti o ammalati per colpa dell'acciaieria, ha risposto che un po' tutto quello che fa è dedicato a loro.[^01-massafra-nonno] E a Rockol, che voleva sapere perché fa rap, ha detto che ha paura di morire e di non lasciare niente.[^01-massafra-cugino]
+
+### Abisso
+
+Il rap era arrivato da Torino, insieme a un cugino. Francesco aveva otto anni e lui gli fece sentire Marracash.[^01-massafra-cugino] Alle medie, in classe, gli fecero ascoltare un pezzo di Guè, e lui lo raccontò a un amico che era ancora un bambino. L'amico non ci capì niente, però quel racconto se lo ricorda come il primo seme di tutto quello che è venuto dopo.[^01-massafra-classe] Poi arrivò Salmo, e dopo Salmo il Truceklan di Noyz Narcos. Lì Francesco capì di aver trovato la musica sua.[^01-massafra-ascolti]
+
+Da ascoltarla a farla ci passò un bel po' di tempo, per un motivo che lui spiega con una certa brutalità: era scarso. Verso i quindici, sedici anni gli amici avevano uno studietto per registrare e ogni tanto provava anche lui. Si riascoltava e la sua voce gli dava la nausea. Non riusciva a scrivere una cosa e a metterla a tempo. Di tutto il gruppo si considerava il peggiore.[^01-massafra-scarso]
+
+Gli rimaneva il freestyle. A Massafra una scena non c'era, però c'erano le gare, e alcune le organizzava Ginko, uno del gruppo. Erano ragazzi con passioni diverse da quelle dei loro coetanei, e lo sapevano. Chi c'era ricorda belle serate e un paese intero che li prendeva in giro.[^01-massafra-contest] Francesco si presentava con il nome di Abisso, che oggi gli suona molto da purista del rap.[^01-massafra-abisso] Improvvisare gli insegnò quello che in studio non gli riusciva, cioè andare a tempo e costruire una barra in modo da far urlare la gente.[^01-massafra-freestyle]
+
+Era timido e si apriva poco. Poi saliva sul palco e diventava un demone, dice un amico, tanto che chi lo conosceva si chiedeva che cosa gli stesse prendendo.[^01-massafra-palco] A una di quelle gare c'era qualcuno che non lo aveva mai visto e che oggi, nel documentario, ricorda ancora lo stupore: uno così forte, di Massafra, e non sapere nemmeno che esistesse.[^01-massafra-gara]
+
+La prima canzone uscì che stava per compiere diciotto anni.[^01-massafra-prima] A sentire lui faceva schifo, come tutte quelle di quel periodo.[^01-massafra-freestyle]
+
+[^01-massafra-pullman]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=844), dal minuto 14:04.
+[^01-massafra-goku]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=934), dal minuto 15:34.
+[^01-massafra-guida]: [Massafra: la visita al borgo, il castello e le gravine](https://www.ilturista.info/guide/massafra-puglia-visita-borgo-castello-gravine/), Il Turista.
+[^01-massafra-iene]: [Kid Yugi, il futuro del rap passa da Massafra](https://www.telebari.it/storie/203382-kid-yugi-il-futuro-del-rap-passa-da-massafra-in-provincia-non-ce-niente-e-lignoranza-e-quasi-un-vanto.html), Telebari, 27 marzo 2025, sul servizio delle Iene.
+[^01-massafra-satellite]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=2414), dal minuto 40:14.
+[^01-massafra-sogno]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=3361), dal minuto 56:01.
+[^01-massafra-provincia]: [Genesi e ascesa di un anti-idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=137), dal minuto 2:17.
+[^01-massafra-padre]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=3429), dal minuto 57:09.
 [^01-massafra-famiglia]: [Il rap di domani: cupo, crudo, real](https://billboard.it/top-story/kid-yugi-nerissima-serpe-tony-boy-artie-5ive-intervista/2023/11/20142465/), Billboard Italia, 20 novembre 2023.
 [^01-massafra-mercato]: [Genesi e ascesa di un anti-idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=68), dal minuto 1:08.
-[^01-massafra-iene]: [Kid Yugi, il futuro del rap passa da Massafra](https://www.telebari.it/storie/203382-kid-yugi-il-futuro-del-rap-passa-da-massafra-in-provincia-non-ce-niente-e-lignoranza-e-quasi-un-vanto.html), Telebari, 27 marzo 2025, sul servizio delle Iene.
-[^01-massafra-bsmt]: [Kid Yugi: dalla provincia alla conquista del rap](https://www.alanews.it/2026/03/16/spettacoli/kid-yugi-dalla-provincia-alla-conquista-del-rap-tra-penne-infuocate-e-impegno-sociale/), Alanews, 16 marzo 2026, sulla puntata del BSMT.
+[^01-massafra-film]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=1365), dal minuto 22:45.
+[^01-massafra-genitori]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=3390), dal minuto 56:30.
+[^01-massafra-temi]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=1268), dal minuto 21:08.
 [^01-massafra-nonno]: [Kid Yugi e il gran ballo di Satana dentro l'Ilva di Taranto](https://www.rollingstone.it/musica/interviste-musica/kid-yugi-e-il-gran-ballo-di-satana-dentro-lilva-di-taranto/872841/), Rolling Stone Italia, 1 marzo 2024.
-[^01-massafra-orsa]: [Kid Yugi: l'eroe è morto, viva l'eroe](https://billboard.it/top-story/kid-yugi-anche-gli-eroi-muoiono/2026/01/28202067/), Billboard Italia, 28 gennaio 2026.
+[^01-massafra-dostoevskij]: [Kid Yugi: l'eroe è morto, viva l'eroe](https://billboard.it/top-story/kid-yugi-anche-gli-eroi-muoiono/2026/01/28202067/), Billboard Italia, 28 gennaio 2026.
+[^01-massafra-sfigato]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=246), dal minuto 4:06.
 [^01-massafra-scuola]: [Kid Yugi è la nuova promessa del rap italiano](https://billboard.it/interviste/kid-yugi-intervista/2022/11/2397609/), Billboard Italia, 23 novembre 2022.
 [^01-massafra-ansa]: [Kid Yugi, "Anche gli eroi muoiono" e io non lo sono](https://www.ansa.it/sito/notizie/cultura/musica/2026/01/27/kid-yugi-anche-gli-eroi-muoiono-e-io-non-lo-sono_b09e574d-0d8c-4509-9673-056b6d43c3be.html), ANSA, 27 gennaio 2026.
 [^01-massafra-bibliotecario]: [Genesi e ascesa di un anti-idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=517), dal minuto 8:37.
-[^01-massafra-provincia]: [Genesi e ascesa di un anti-idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=137), dal minuto 2:17.
-[^01-massafra-dogo]: [Kid Yugi: "Faccio rap perché ho paura di non lasciare niente"](https://www.rockol.it/news-742834/kid-yugi-faccio-rap-perche-ho-paura-di-non-lasciare-niente-intervista), Rockol, 1 marzo 2024.
-[^01-massafra-gue]: [Genesi e ascesa di un anti-idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=176), dal minuto 2:56.
+[^01-massafra-libreria]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=5052), dal minuto 1:24:12.
+[^01-massafra-balcone]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=2724), dal minuto 45:24.
+[^01-massafra-ilva]: [Breve storia dell'ex Ilva, dalla Grande depressione a oggi](https://www.ilpost.it/2026/10/18/ex-ilva-storia/), Il Post, 18 ottobre 2026.
+[^01-massafra-strada]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=2181), dal minuto 36:21.
+[^01-massafra-classe]: [Genesi e ascesa di un anti-idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=176), dal minuto 2:56.
+[^01-massafra-cugino]: [Kid Yugi: "Faccio rap perché ho paura di non lasciare niente"](https://www.rockol.it/news-742834/kid-yugi-faccio-rap-perche-ho-paura-di-non-lasciare-niente-intervista), Rockol, 1 marzo 2024.
+[^01-massafra-ascolti]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=1319), dal minuto 21:59.
+[^01-massafra-scarso]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=1105), dal minuto 18:25.
 [^01-massafra-contest]: [Genesi e ascesa di un anti-idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=105), dal minuto 1:45.
+[^01-massafra-abisso]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=219), dal minuto 3:39.
+[^01-massafra-freestyle]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=1171), dal minuto 19:31.
 [^01-massafra-palco]: [Genesi e ascesa di un anti-idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=483), dal minuto 8:03.
 [^01-massafra-gara]: [Genesi e ascesa di un anti-idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=272), dal minuto 4:32.
+[^01-massafra-prima]: [Kid Yugi passa dal BSMT](https://www.youtube.com/watch?v=mUxE7pDD9_g&t=1082), dal minuto 18:02.

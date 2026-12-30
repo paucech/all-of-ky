@@ -13,21 +13,23 @@ const ordinati = await Promise.all(
 ---
 <Base titolo="Storia">
   <h1>Storia</h1>
-  <nav aria-label="Timeline">
-    <ol>
-      {ordinati.map((c) => (
-        <li>
-          <a href={`#${c.id}`}>{c.titolo}</a>, {c.periodo}
-          <ul>
-            {c.eventi.map((e) => <li>{e.data}: {e.testo}</li>)}
-          </ul>
-        </li>
-      ))}
-    </ol>
-  </nav>
-  {ordinati.map(({ id, titolo, Content }) => (
+  {ordinati.length > 1 && (
+    <nav aria-label="Capitoli">
+      <ol>
+        {ordinati.map((c) => <li><a href={`#${c.id}`}>{c.titolo}</a>, {c.periodo}</li>)}
+      </ol>
+    </nav>
+  )}
+  {ordinati.map(({ id, titolo, periodo, eventi, Content }) => (
     <section>
       <h2 id={id}>{titolo}</h2>
+      <p>{periodo}</p>
+      <details>
+        <summary>Le date del capitolo</summary>
+        <ul>
+          {eventi.map((e) => <li>{e.data}: {e.testo}</li>)}
+        </ul>
+      </details>
       <Content />
     </section>
   ))}

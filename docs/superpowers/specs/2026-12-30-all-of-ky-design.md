@@ -58,6 +58,8 @@ I nomi delle pagine sono provvisori e potranno cambiare con la proposta visiva s
   7. *Anche gli eroi muoiono*
   8. Palasport e *Post mortem*
 - Ogni capitolo è spezzato da date, frasi brevi e pause visive. Si può saltare da uno all'altro.
+- **Raccontata, non riassunta. [deciso, dopo la prova]** Ogni sezione parte da un episodio che ha raccontato lui o chi c'era e ci resta abbastanza da farlo vedere. Un tema per paragrafo, contesto spiegato a chi non lo conosce. Nessuna scena, battuta o pensiero inventato.
+- Lunghezza indicativa di un capitolo: 1500-2200 parole **[proposta]**. Le date del capitolo stanno in un riquadro chiuso in cima, per non anticipare il racconto.
 - **Vita privata:** solo ciò che ha raccontato lui in pubblico. **[deciso]** La relazione riportata dai giornali resta fuori, salvo sue dichiarazioni.
 - **Polemiche:** incluse, con equilibrio e con le fonti. **[deciso]** Un'accusa resta un'accusa, e si riporta la sua replica quando esiste.
 

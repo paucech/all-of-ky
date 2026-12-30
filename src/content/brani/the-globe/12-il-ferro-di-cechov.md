@@ -10,7 +10,7 @@ durata: "3:11"
 spotify: 0fNKABHyuS6JHqmQyZv3fM
 testo: https://genius.com/Kid-yugi-il-ferro-di-cechov-lyrics
 riferimenti: ["pistola-cechov", "occam", "grand-guignol", "dubliners", "neorealismo"]
-fonti: ["billboard-2022", "rockol-2023", "rockol-2024", "wikipedia"]
+fonti: ["billboard-2022", "rockol-2023", "rockol-2024", "bsmt-2026"]
 interpretazione: false
 ---
 Čechov diceva che una pistola mostrata in scena prima o poi deve sparare. Yugi la chiama "ferro", come si chiama un'arma per strada, e la fa sparare all'ultima traccia: tre minuti senza ritornello in cui smette di recitare.

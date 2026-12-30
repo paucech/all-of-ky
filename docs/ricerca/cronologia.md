@@ -6,8 +6,11 @@ Una riga per fatto, con l'ID della fonte in `src/data/fonti.json`. Le righe che 
 |---|---|---|
 | 2001-04-14 | Francesco Stasi nasce a Massafra (Taranto) | voce-del-galli, virgilio-iene |
 | circa 2009 | A otto anni un cugino che torna da Torino gli fa ascoltare Marracash | rockol-2024 |
+| 2012 | Il tribunale di Taranto sequestra l'area a caldo dell'Ilva; lui ha 11 anni | ilpost-ilva |
 | circa 2013 | A dodici anni scopre i Club Dogo | rockol-2024 |
 | circa 2014 | A tredici anni legge *Delitto e castigo*, regalo del nonno | rollingstone-2024, ilfoglio-2026 |
+| circa 2016 | A 14-15 anni va a Bari al firmacopie di *Santeria* e davanti a Guè non riesce a parlare | bsmt-2026 |
+| circa 2019 | Quasi diciottenne pubblica la prima canzone; ai contest si chiamava Abisso, poi Lil Killua | bsmt-2026 |
 | circa 2014-2018 | Passa le sere in una piazzetta di Massafra, dai 13 ai 17 anni | telebari |
 | anni del liceo | Un anno al tecnico industriale, poi lo scientifico (scienze applicate) a Massafra | billboard-2022 |
 | 2018-2021 | Collettivo Saints Mob; prima si chiama Abisso, poi Lil Killua | wikipedia |
