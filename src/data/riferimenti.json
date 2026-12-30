@@ -451,5 +451,151 @@
     "tipo": "libro",
     "anno": "1914-1997",
     "nota": "Lo scrittore del *Pasto nudo*, che della dipendenza dall'eroina ha fatto un romanzo smontato a pezzi."
+  },
+  {
+    "id": "dama-ermellino",
+    "nome": "Dama con l'ermellino",
+    "tipo": "arte",
+    "autore": "Leonardo da Vinci",
+    "anno": "1488-1490 circa",
+    "nota": "Il ritratto di Cecilia Gallerani, a Cracovia. In braccio tiene l'animale che dà il nome al quadro."
+  },
+  {
+    "id": "pollicino",
+    "nome": "Pollicino",
+    "tipo": "libro",
+    "autore": "Charles Perrault",
+    "anno": "1697",
+    "nota": "Il più piccolo di sette fratelli abbandonati nel bosco ritrova la strada con i sassolini, poi si affida alle briciole e la perde."
+  },
+  {
+    "id": "caparezza",
+    "nome": "Vieni a ballare in Puglia",
+    "tipo": "musica",
+    "autore": "Caparezza",
+    "anno": "2008",
+    "nota": "Suona come un invito alle vacanze, ma parla di morti sul lavoro, diossina e caporalato."
+  },
+  {
+    "id": "dante-porta",
+    "nome": "La porta dell'Inferno",
+    "tipo": "libro",
+    "autore": "Dante Alighieri",
+    "anno": "inizio XIV secolo",
+    "nota": "Terzo canto della *Commedia*: chi entra legge sulla porta di lasciare fuori ogni speranza."
+  },
+  {
+    "id": "freddy-krueger",
+    "nome": "Freddy Krueger",
+    "tipo": "film",
+    "autore": "Wes Craven",
+    "anno": "1984",
+    "nota": "L'assassino di *Nightmare*, con il guanto di lame e il maglione a righe. Uccide i ragazzi dentro i loro sogni."
+  },
+  {
+    "id": "piaghe-egitto",
+    "nome": "Le piaghe d'Egitto",
+    "tipo": "libro",
+    "autore": "Esodo",
+    "nota": "Dieci castighi mandati da Dio al faraone. L'acqua diventa sangue, poi arrivano le rane, le locuste, il buio."
+  },
+  {
+    "id": "sherwood",
+    "nome": "La foresta di Sherwood",
+    "tipo": "mito",
+    "nota": "Il nascondiglio di Robin Hood, dove i fuorilegge erano quelli simpatici."
+  },
+  {
+    "id": "forrest-gump",
+    "nome": "Forrest Gump",
+    "tipo": "film",
+    "autore": "Robert Zemeckis",
+    "anno": "1994",
+    "nota": "Un uomo buono e lento di testa attraversa trent'anni di storia americana, spesso di corsa."
+  },
+  {
+    "id": "catullo",
+    "nome": "I mille baci di Catullo",
+    "tipo": "libro",
+    "autore": "Catullo",
+    "anno": "I secolo a.C.",
+    "nota": "Il carme 5: il poeta chiede a Lesbia baci a migliaia, fino a perdere il conto, perché la vita è breve."
+  },
+  {
+    "id": "dumbo",
+    "nome": "Dumbo",
+    "tipo": "film",
+    "autore": "Walt Disney",
+    "anno": "1941",
+    "nota": "L'elefantino del circo che tutti prendono in giro per le orecchie, finché scopre che ci può volare."
+  },
+  {
+    "id": "wukong",
+    "nome": "Sun Wukong",
+    "tipo": "mito",
+    "nota": "Lo scimmiotto ribelle del *Viaggio in Occidente*, romanzo cinese del Cinquecento. Sfida il cielo intero e finisce sotto una montagna."
+  },
+  {
+    "id": "lost",
+    "nome": "Lost",
+    "tipo": "film",
+    "autore": "J.J. Abrams, Damon Lindelof, Jeffrey Lieber",
+    "anno": "2004-2010",
+    "nota": "Serie tv: un aereo cade su un'isola dove le cose non si comportano come dovrebbero."
+  },
+  {
+    "id": "dorian-gray",
+    "nome": "Il ritratto di Dorian Gray",
+    "tipo": "libro",
+    "autore": "Oscar Wilde",
+    "anno": "1890",
+    "nota": "Un ragazzo bellissimo resta giovane mentre il suo ritratto, chiuso in soffitta, invecchia e si guasta al posto suo."
+  },
+  {
+    "id": "schiaffo-anagni",
+    "nome": "Lo schiaffo di Anagni",
+    "tipo": "storia",
+    "anno": "1303",
+    "nota": "Papa Bonifacio VIII viene aggredito nel suo palazzo da Sciarra Colonna e dagli uomini del re di Francia. Lo schiaffo vero e proprio forse è leggenda."
+  },
+  {
+    "id": "scarface",
+    "nome": "Scarface",
+    "tipo": "film",
+    "autore": "Brian De Palma",
+    "anno": "1983",
+    "nota": "Ascesa e caduta di Tony Montana, profugo cubano che a Miami diventa un boss della cocaina. Per il rap è quasi un testo sacro."
+  },
+  {
+    "id": "decameron",
+    "nome": "Decameron",
+    "tipo": "libro",
+    "autore": "Giovanni Boccaccio",
+    "anno": "metà del XIV secolo",
+    "nota": "Dieci ragazzi scappano dalla peste di Firenze e per dieci giorni si raccontano cento novelle."
+  },
+  {
+    "id": "faust",
+    "nome": "Faust",
+    "tipo": "teatro",
+    "autore": "Johann Wolfgang Goethe",
+    "anno": "1808",
+    "nota": "Lo studioso che sa tutto e non è contento, e per questo firma un patto con il diavolo Mefistofele."
+  },
+  {
+    "id": "cime-tempestose",
+    "nome": "Cime tempestose",
+    "tipo": "libro",
+    "autore": "Emily Brontë",
+    "anno": "1847",
+    "nota": "Heathcliff e Catherine si amano e si distruggono in una casa battuta dal vento. Il titolo originale è *Wuthering Heights*."
+  },
+  {
+    "id": "libretto-rosso",
+    "nome": "Il Libretto rosso",
+    "tipo": "storia",
+    "autore": "Mao Zedong",
+    "anno": "1964",
+    "nota": "Le citazioni di Mao in formato tascabile, stampate in centinaia di milioni di copie e agitate in piazza durante la Rivoluzione culturale."
   }
 ]

@@ -1161,5 +1161,23 @@
     "url": "https://www.allmusicitalia.it/news/kid-yugi-minaccia-testo-e-significato.html",
     "consultata": "2026-12-30",
     "tipo": "articolo"
+  },
+  {
+    "id": "rapologia-quarto",
+    "titolo": "Kid Yugi, il video di Quarto di bue",
+    "testata": "Rapologia",
+    "data": "2023-04-28",
+    "url": "https://www.rapologia.it/kid-yugi-quarto-di-bue-video/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "boh-quarto",
+    "titolo": "Kid Yugi e Night Skinny, Quarto di bue",
+    "testata": "Boh Magazine",
+    "data": "2023-05-12",
+    "url": "https://www.bohmagazine.it/kid-yugi-night-skinny-quarto-di-bue-ep-album/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
   }
 ]
