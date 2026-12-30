@@ -351,5 +351,41 @@
     "url": "https://www.ilturista.info/guide/massafra-puglia-visita-borgo-castello-gravine/",
     "consultata": "2026-12-30",
     "tipo": "articolo"
+  },
+  {
+    "id": "esse-teatro-2024",
+    "titolo": "Kid Yugi si racconta per la prima volta | esse a Teatro",
+    "testata": "esse su YouTube",
+    "data": "2024-03-26",
+    "url": "https://www.youtube.com/watch?v=oSn0cT-Do-M",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "takeaway-2023",
+    "titolo": "Noyz Narcos e Kid Yugi parlano di concerti folli, rap, provincia, serie tv e altro | Take Away Ep. 2",
+    "testata": "esse su YouTube",
+    "data": "2023-07-16",
+    "url": "https://www.youtube.com/watch?v=SG5V5mTMZaA",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "gq-2026",
+    "titolo": "GQ in conversazione con Kid Yugi",
+    "testata": "GQ Italia su YouTube",
+    "data": "2026-01-27",
+    "url": "https://www.youtube.com/watch?v=F-uqRBs-u1o",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "bestat-2017",
+    "titolo": "Kid Yugi v.s. Dieguito, finale \"Bestat Street Contest\"",
+    "testata": "Tefra su YouTube",
+    "data": "2017-11-11",
+    "url": "https://www.youtube.com/watch?v=o2BrLXRnthE",
+    "consultata": "2026-12-30",
+    "tipo": "social"
   }
 ]
