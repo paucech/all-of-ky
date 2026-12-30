@@ -1,1 +1,328 @@
-[]
+[
+  {
+    "id": "doc-1",
+    "titolo": "Kid Yugi - Genesi e Ascesa di un Anti-Idolo (Parte 1)",
+    "testata": "KidYugiVEVO su YouTube",
+    "data": "2026-01-14",
+    "url": "https://www.youtube.com/watch?v=YHLgpc1mESM",
+    "consultata": "2026-12-30",
+    "tipo": "documentario"
+  },
+  {
+    "id": "doc-2",
+    "titolo": "Kid Yugi - Genesi e Ascesa di un Anti-Idolo (Parte 2)",
+    "testata": "KidYugiVEVO su YouTube",
+    "data": "2026-02-04",
+    "url": "https://www.youtube.com/watch?v=nlwMgfnFtto",
+    "consultata": "2026-12-30",
+    "tipo": "documentario"
+  },
+  {
+    "id": "wikipedia",
+    "titolo": "Kid Yugi",
+    "testata": "Wikipedia",
+    "url": "https://it.wikipedia.org/wiki/Kid_Yugi",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "billboard-2022",
+    "titolo": "Kid Yugi è la nuova promessa del rap italiano. L'intervista",
+    "autore": "Greta Valicenti",
+    "testata": "Billboard Italia",
+    "data": "2022-11-23",
+    "url": "https://billboard.it/interviste/kid-yugi-intervista/2022/11/2397609/",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "allmusic-globe",
+    "titolo": "Kid Yugi arte, cinema, storia e letteratura nell'album The Globe",
+    "testata": "All Music Italia",
+    "data": "2022-11-14",
+    "url": "https://www.allmusicitalia.it/news/kid-yugi-the-globe.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rockol-2023",
+    "titolo": "Kid Yugi: barre colte, cinema e vita di strada",
+    "testata": "Rockol",
+    "data": "2023-03-06",
+    "url": "https://www.rockol.it/news-735733/kid-yugi-chi-e-il-rapper-pugliese-di-the-globe-amato-da-tedua-e-gue",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "billboard-2023",
+    "titolo": "Il rap di domani: cupo, crudo, real. Intervista a Nerissima Serpe, Kid Yugi, Artie 5ive e Tony Boy",
+    "testata": "Billboard Italia",
+    "data": "2023-11-20",
+    "url": "https://billboard.it/top-story/kid-yugi-nerissima-serpe-tony-boy-artie-5ive-intervista/2023/11/20142465/",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "rollingstone-2024",
+    "titolo": "Kid Yugi e il gran ballo di Satana dentro l'Ilva di Taranto",
+    "autore": "Claudio Todesco",
+    "testata": "Rolling Stone Italia",
+    "data": "2024-03-01",
+    "url": "https://www.rollingstone.it/musica/interviste-musica/kid-yugi-e-il-gran-ballo-di-satana-dentro-lilva-di-taranto/872841/",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "rockol-2024",
+    "titolo": "Kid Yugi: \"Faccio rap perché ho paura di non lasciare niente\"",
+    "testata": "Rockol",
+    "data": "2024-03-01",
+    "url": "https://www.rockol.it/news-742834/kid-yugi-faccio-rap-perche-ho-paura-di-non-lasciare-niente-intervista",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "billboard-2024",
+    "titolo": "\"I Nomi del Diavolo\" di Kid Yugi è la non banalità del male. L'intervista",
+    "autore": "Greta Valicenti",
+    "testata": "Billboard Italia",
+    "data": "2024-03-01",
+    "url": "https://billboard.it/interviste/kid-yugi-i-nomi-del-diavolo-nuovo-album-intervista/2024/03/01155134/",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "ansa-2024",
+    "titolo": "Da Bulgakov all'Ilva, I Nomi del Diavolo di Kid Yugi",
+    "testata": "ANSA",
+    "data": "2024-03-01",
+    "url": "https://www.ansa.it/amp/sito/notizie/cultura/musica/2024/03/01/i-nomi-del-diavolo-e-il-nuovo-album-di-kid-yugi_452f9f2a-975b-4bec-94a2-2d90135e0b2e.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rockit-2024",
+    "titolo": "\"I nomi del diavolo\": con Kid Yugi il rap continua ad avere senso",
+    "autore": "Gabriele Vollaro",
+    "testata": "Rockit",
+    "data": "2024-03-01",
+    "url": "https://www.rockit.it/articolo/i-nomi-diavolo-kid-yugi-rap-continua-ad-avere-senso",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fifest-billboard",
+    "titolo": "Il Fi Fest torna a Massafra il 21 e 22 settembre: sul palco anche Kid Yugi",
+    "testata": "Billboard Italia",
+    "data": "2024-08-29",
+    "url": "https://billboard.it/eventi/fi-fest-massafra-kid-yugi/2024/08/29168114/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fifest-gazzetta",
+    "titolo": "Il cuore di Massafra tra urban e solidarietà: in arrivo il FI Fest con Kid Yugi, Noyz Narcos e tanti altri",
+    "autore": "Bianca Chiriatti",
+    "testata": "La Gazzetta del Mezzogiorno",
+    "data": "2024-09-13",
+    "url": "https://www.lagazzettadelmezzogiorno.it/news/-gazzettamusic/1534582/il-cuore-di-massafra-tra-urban-e-solidarieta-in-arrivo-il-fi-fest-con-kid-yugi-noyz-narcos-e-tanti-altri.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fifest-ansa",
+    "titolo": "A Massafra torna il Fi Fest con Kid Yugi, Lazza, Ernia e Tedua",
+    "testata": "ANSA",
+    "data": "2025-09-05",
+    "url": "https://www.ansa.it/puglia/notizie/2025/09/05/a-massafra-torna-il-fi-fest-con-kid-yugi-lazza-ernia-e-tedua_5dade956-18b6-4631-9321-be61a26347cc.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "outpump-2024",
+    "titolo": "Kid Yugi ci racconta la Deluxe e la collaborazione con JD",
+    "autore": "Federico Antolini",
+    "testata": "Outpump",
+    "data": "2024-12-09",
+    "url": "https://outpump.com/kid-yugi-ci-racconta-la-deluxe-e-la-collaborazione-con-jd/",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "rebelmag-2024",
+    "titolo": "Kid Yugi si schiera dalla parte di Tony Effe escluso dal concerto di Capodanno",
+    "testata": "Rebel Mag",
+    "data": "2024-12-18",
+    "url": "https://www.rebelmag.it/kid-yugi-si-schiera-dalla-parte-di-tony-effe-escluso-dal-concerto-di-capodanno/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "voce-del-galli",
+    "titolo": "L'eroe di Massafra",
+    "autore": "Romolo Como",
+    "testata": "La Voce del Galli",
+    "data": "2025-01-28",
+    "url": "https://lavocedelgalli.isgalli.edu.it/2025/01/28/leroe-di-massafra/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "viviwebtv",
+    "titolo": "Kid Yugi si racconta alle Iene con De Devitiis",
+    "testata": "ViviWebTv",
+    "data": "2025-03-22",
+    "url": "https://www.viviwebtv.it/articolo/kid-yugi-si-racconta-alle-iene-con-de-devitiis_103484",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "virgilio-iene",
+    "titolo": "Kid Yugi e il gadget per la cintura a Le Iene con De Devitiis, chi è il rapper che fa discutere",
+    "testata": "Virgilio Notizie",
+    "data": "2025-03-24",
+    "url": "https://www.virgilio.it/notizie/kid-yugi-e-il-gadget-per-la-cintura-a-le-iene-con-de-devitiis-chi-e-il-rapper-che-fa-discutere-1668862",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "telebari",
+    "titolo": "Kid Yugi, il futuro del rap passa da Massafra: \"In provincia non c'è niente e l'ignoranza è quasi un vanto\"",
+    "autore": "Antonella Laneve",
+    "testata": "Telebari",
+    "data": "2025-03-27",
+    "url": "https://www.telebari.it/storie/203382-kid-yugi-il-futuro-del-rap-passa-da-massafra-in-provincia-non-ce-niente-e-lignoranza-e-quasi-un-vanto.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "ansa-2026",
+    "titolo": "Kid Yugi, \"Anche gli eroi muoiono\" e io non lo sono",
+    "testata": "ANSA",
+    "data": "2026-01-27",
+    "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/01/27/kid-yugi-anche-gli-eroi-muoiono-e-io-non-lo-sono_b09e574d-0d8c-4509-9673-056b6d43c3be.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "adnkronos-2026",
+    "titolo": "\"Oggi combatto contro me stesso\", Kid Yugi racconta \"Anche gli eroi muoiono\"",
+    "testata": "Adnkronos",
+    "data": "2026-01-27",
+    "url": "https://www.adnkronos.com/spettacoli/kid-yugi-gli-eroi-esistono-ancora-ma-e-difficile-stanarli_6RAidUhvhOoB8gwM55Ar9M",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "billboard-2026",
+    "titolo": "Kid Yugi: l'eroe è morto, viva l'eroe",
+    "autore": "Greta Valicenti",
+    "testata": "Billboard Italia",
+    "data": "2026-01-28",
+    "url": "https://billboard.it/top-story/kid-yugi-anche-gli-eroi-muoiono/2026/01/28202067/",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "buonasera24",
+    "titolo": "Il ritorno di Kid Yugi tra eroi e realtà",
+    "autore": "Gabriella Esposito",
+    "testata": "Buonasera24",
+    "data": "2026-01-28",
+    "url": "https://buonasera24.it/news/cultura-spettacoli/909744/il-ritorno-di-kid-yugi-tra-eroi-e-realta.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "ilfoglio-2026",
+    "titolo": "Kid Yugi, il paradosso del rapper che voleva essere nessuno",
+    "autore": "Raffaele Rossi",
+    "testata": "Il Foglio",
+    "data": "2026-01-31",
+    "url": "https://www.ilfoglio.it/musica/2026/01/31/news/kid-yugi-il-paradosso-del-rapper-che-voleva-essere-nessuno-8595589/",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "alanews-bsmt",
+    "titolo": "Kid Yugi: dalla provincia alla conquista del rap, tra \"penne infuocate\" e impegno sociale (dal podcast BSMT)",
+    "autore": "Marco Viscomi",
+    "testata": "Alanews",
+    "data": "2026-03-16",
+    "url": "https://www.alanews.it/2026/03/16/spettacoli/kid-yugi-dalla-provincia-alla-conquista-del-rap-tra-penne-infuocate-e-impegno-sociale/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "bonelli-logos",
+    "titolo": "Kid Yugi e Sergio Bonelli Editore!",
+    "testata": "Sergio Bonelli Editore",
+    "data": "2026-09-30",
+    "url": "https://www.sergiobonelli.it/kid-yugi-e-sergio-bonelli-editore/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fumettologica-logos",
+    "titolo": "Logos, il fumetto di Kid Yugi per Bonelli",
+    "testata": "Fumettologica",
+    "data": "2026-10-01",
+    "url": "https://fumettologica.it/2026/10/logos-kid-yugi-fumetto-bonelli/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "allmusic-postmortem",
+    "titolo": "Kid Yugi, Post Mortem: la deluxe esce il 30 ottobre",
+    "testata": "All Music Italia",
+    "data": "2026-09-30",
+    "url": "https://www.allmusicitalia.it/news/kid-yugi-post-mortem-deluxe-logos-fumetto.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rivistastudio-2026",
+    "titolo": "I miei figli non sono mai stati così dotti come da quando ascoltano Kid Yugi",
+    "testata": "Rivista Studio",
+    "data": "2026-10-08",
+    "url": "https://www.rivistastudio.com/kid-yugi-testi/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "civonline-2026",
+    "titolo": "Kid Yugi, dentro \"Anche Gli Eroi Muoiono\": significato dei brani e simboli dell'album",
+    "autore": "Giovanni Pimpinelli",
+    "testata": "Civonline",
+    "data": "2026-10-09",
+    "url": "https://www.civonline.it/news/cultura-e-spettacoli/1355846/kid-yugi-dentro-anche-gli-eroi-muoiono-significato-dei-brani-e-simboli-dellalbum.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "lamilano-2026",
+    "titolo": "Non solo Marracash, da Ghali a Kid Yugi: la voce dei rapper contro gli scontri a Milano",
+    "testata": "La Milano",
+    "data": "2026-10-20",
+    "url": "https://lamilano.it/dai-media/non-solo-marracash-da-ghali-a-kid-yugi-la-voce-dei-rapper-contro-gli-scontri-a-milano/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fimi",
+    "titolo": "Certificazioni",
+    "testata": "FIMI",
+    "url": "https://www.fimi.it/top-of-the-music/certificazioni/",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "spotify-globe",
+    "titolo": "The Globe",
+    "testata": "Spotify",
+    "data": "2022-11-03",
+    "url": "https://open.spotify.com/album/0Wp32iRbmSA3VvGZmAYjDv",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  }
+]
