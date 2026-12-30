@@ -1,0 +1,164 @@
+# All of KY: documento di progetto
+
+Data: 30 dicembre 2026 · Stato: approvato il 30 dicembre 2026
+
+Legenda: **[deciso]** l'ha scelto il committente · **[proposta]** è una scelta di Claude, correggibile.
+
+## 1. Perché esiste
+
+Un omaggio da fan a Kid Yugi (Francesco Stasi, Massafra, 2001) che faccia capire la sua musica a chi si ferma alla superficie e che, in parte, funzioni da archivio con le fonti. **[deciso]**
+
+- **Pubblico:** chi lo scopre oggi e chi lo segue da anni. **[deciso]**
+- **Riesce se:** chi non lo conosce arriva in fondo alla storia e ascolta un brano; un fan trova almeno un riferimento o una fonte che non conosceva. **[proposta]**
+
+### Fallisce se
+- sembra un template o un sito "fatto dall'AI" **[deciso]**
+- usa i cliché del rap (graffiti, catene, neon, fiamme) **[deciso]**
+- presenta muri di testo **[deciso]**
+- attribuisce a Kid Yugi cose che non ha detto **[proposta]**
+- può essere scambiato per il sito ufficiale **[proposta]**
+
+### Fuori dal progetto
+Testi completi delle canzoni, versione inglese, commenti, account, newsletter, pannello di modifica, ricerca interna, statistiche di visita, dominio personalizzato.
+
+## 2. Struttura **[deciso]**
+
+| Pagina | Indirizzo | Contenuto |
+|---|---|---|
+| Home | `/` | Chi è, in breve, e ingressi alle sezioni |
+| Storia | `/storia/` | Racconto a capitoli con timeline laterale |
+| Musica | `/musica/` | Tutto il catalogo in ordine di uscita |
+| The Globe | `/musica/the-globe/` | 12 tracce (2022) |
+| Quarto di bue | `/musica/quarto-di-bue/` | 7 tracce (2023) |
+| I nomi del diavolo | `/musica/i-nomi-del-diavolo/` | 14 tracce (2024), più 8 della deluxe *Tutti i nomi del diavolo* |
+| Anche gli eroi muoiono | `/musica/anche-gli-eroi-muoiono/` | 16 tracce (2026), più 6 della deluxe *Post mortem* |
+| Singoli | `/musica/singoli/` | Brani fuori dagli album: *Yung 3P 2*, *Hal 9000*, *Minaccia*; anche *EP 5/3* |
+| Appare anche in | `/musica/appare-anche-in/` | Feat principali: "Appare anche in X, di Y" |
+| Riferimenti | `/riferimenti/` | Libri, film, teatro, miti e storia, collegati ai brani |
+| Massafra e Taranto | `/massafra-e-taranto/` | Luoghi e contesto, compresa l'acciaieria |
+| Parole sue | `/parole-sue/` | Interviste, podcast, documentari, frasi brevi |
+| Premi e tour | `/premi-e-tour/` | Certificazioni, numeri uno, date |
+
+Sono circa **66 schede brano**, più i feat. I conteggi vengono da Wikipedia: vanno ricontrollati su Spotify, soprattutto le deluxe. La tracklist di *EP 5/3* (con Real Talk) è da verificare. Le versioni alternative dello stesso brano (es. *Ex angelo* senza Sfera Ebbasta) stanno nella scheda dell'originale. **[proposta]**
+
+I nomi delle pagine sono provvisori e potranno cambiare con la proposta visiva scelta.
+
+## 3. Contenuti
+
+### Storia
+- Racconto a capitoli e timeline insieme. **[deciso]**
+- Narrativo e giornalistico, con la voce di un fan. **[deciso]** Affetto sì, ma ogni fatto resta documentato.
+- Copre tutta la storia. **[deciso]** Capitoli di partenza **[proposta]**:
+  1. Massafra
+  2. Saints Mob, prima di essere Kid Yugi
+  3. *Grammelot* e *The Globe*
+  4. Il 2023: *Quarto di bue* e *Paradiso artificiale*
+  5. *I nomi del diavolo*
+  6. L'anti-idolo: successo, critiche, contraddizioni
+  7. *Anche gli eroi muoiono*
+  8. Palasport e *Post mortem*
+- Ogni capitolo è spezzato da date, frasi brevi e pause visive. Si può saltare da uno all'altro.
+- **Vita privata:** solo ciò che ha raccontato lui in pubblico. **[deciso]** La relazione riportata dai giornali resta fuori, salvo sue dichiarazioni.
+- **Polemiche:** incluse, con equilibrio e con le fonti. **[deciso]** Un'accusa resta un'accusa, e si riporta la sua replica quando esiste.
+
+### Scheda brano: lo stesso livello per tutti **[deciso]**
+- titolo, numero di traccia, data, feat, produttore, durata
+- significato e temi: circa 120-180 parole **[proposta]**
+- riferimenti, collegati alla pagina Riferimenti
+- pulsante "Ascolta su Spotify" **[deciso]**
+- link al testo su Genius o Musixmatch **[deciso]**
+- fonti
+
+Se nessuna fonte spiega il brano, la scheda porta l'etichetta **"interpretazione nostra"**. **[proposta]**
+Se un brano offre poco materiale, la scheda resta più corta: non si riempie con frasi vuote. **[proposta]**
+
+### Feat principali
+Criterio **[proposta]**: brano decisivo per la carriera, risultato in classifica, oppure artista di primo piano. Partenza: *Paradiso artificiale* (Tedua), *Gotham* (Shiva), *Cvlt* (Salmo e Noyz Narcos), *Tutto fuori controllo* (Mace), *Mezze verità* (Lazza), *Bianca* (Rrari dal Tacco), *Pietà* (Artie 5ive), *Fellini* (Ernia), *Olè* (Geolier), *Kopi Luwak* (TY1 con Marracash). Voce breve, non scheda intera.
+
+### Testi scritti
+Tutto in italiano. **[deciso]** Ogni testo passa dalla skill humanizer **[deciso]**, poi si ricontrolla che la revisione non abbia cambiato i fatti.
+
+## 4. Fonti
+
+**Ordine di affidabilità:** parole sue (documentari, interviste, post) → dati ufficiali (FIMI, Spotify, etichetta) → stampa → Wikipedia, usata per orientarsi e non come unica prova.
+
+- Note cliccabili nel testo, che portano alla fonte precisa; per i video, al minuto. **[deciso]**
+- Fonti in conflitto: vince quella ufficiale. Se il dubbio resta, il sito lo dice. Esempio già trovato: Wikipedia assegna a *I nomi del diavolo* sia 5 sia 6 dischi di platino, in due pagine diverse.
+- Ogni fonte ha titolo, autore o testata, data, link e data di consultazione.
+
+**Fonti principali [deciso]:** il documentario *Genesi e Ascesa di un Anti-Idolo*, dal canale KidYugiVEVO, regia di Alessio Mariano:
+- [Parte 1](https://youtu.be/YHLgpc1mESM), circa 42 minuti, 14 gennaio 2026
+- [Parte 2](https://youtu.be/nlwMgfnFtto), circa 46 minuti, 4 febbraio 2026
+
+Al primo controllo non risultano sottotitoli. Se è confermato, serve trascrivere l'audio sul PC, con strumenti da installare solo dopo un sì. Le trascrizioni sono appunti di lavoro e non vanno nella repo, che è pubblica.
+
+## 5. Diritti
+
+- **Testi delle canzoni:** nessun testo completo e nessuna strofa. Le schede spiegano con parole nuove.
+- **Frasi da interviste:** meno di 15 parole, al massimo una per fonte, sempre con link. Il resto si parafrasa.
+- **Copertine:** visibili solo nel player ufficiale di Spotify.
+- **Foto:** grafica originale più foto con licenza libera. **[deciso]** Ne esiste già una sua in concerto, luglio 2026, [CC0 su Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kid_Yugi.jpg). Autore e licenza di ogni foto sono riportati nel sito.
+- **Le 11 immagini fornite dal committente** stanno in `materiali/riferimenti-visivi/`, cartella esclusa dalla repo pubblica. La 1 è proprio la foto CC0 e si pubblica. Le altre (copertine ufficiali, tavola © Sergio Bonelli Editore, foto di concerti e un ritratto di autore non indicato) guidano lo stile. **[proposta]** Entrano nel sito solo con il permesso di chi ne ha i diritti.
+- Le foto si possono ritagliare o virare di colore, non alterare nel volto, nel corpo o nella scena.
+- **Footer:** "Sito non ufficiale, fatto da fan". **[deciso]**
+
+## 6. Approcci considerati
+
+| Approccio | Pro | Contro |
+|---|---|---|
+| **A. Astro: scelto** | Un brano si scrive una volta e compare ovunque; pagine veloci | Serve una pubblicazione automatica su GitHub |
+| B. HTML a mano | Il più semplice da pubblicare | Menu e dati ripetuti in ogni pagina; errori facili con 66 brani |
+| C. WordPress o simili | Pannello per modificare i testi | Non gira su GitHub Pages |
+
+**[deciso]** A.
+
+## 7. Come è fatto **[proposta]**
+
+- **Contenuti separati dal codice:** brani, album, capitoli, riferimenti e fonti sono file di testo in cartelle distinte. Un controllo all'avvio blocca la pubblicazione se manca un campo obbligatorio o se un brano cita una fonte o un riferimento inesistente.
+- **JavaScript minimo:** solo per timeline, player e movimenti utili. I contenuti si leggono anche senza.
+- **Player Spotify nella pagina dell'album [deciso]:** si carica solo al clic. Così la pagina resta leggera e Spotify non riceve dati prima che il visitatore lo voglia.
+- **Documentari e interviste:** link esterni, senza video incorporati.
+- **Aggiornamenti:** li fa Claude su richiesta. **[deciso]**
+- **Pubblicazione:** GitHub Pages dalla repo `paucech/all-of-ky`, su `https://paucech.github.io/all-of-ky/`. **[deciso]** Tutti i link interni tengono conto del prefisso `/all-of-ky/`.
+
+## 8. Aspetto
+
+Direzione: **teatro**, con sipario, atti e scene. **[deciso]** Si definisce dopo il corpo del sito. **[deciso]**
+
+**Spunti dalle immagini fornite [proposta]:** platea di velluto rosso e una sola luce sul palco (*The Globe*); figure in posa come in un quadro barocco, trono e ossa; bara, rose bianche e pugnale, con una sola rosa rossa; canne d'organo e gargoyle del palco; giallo, viola e lettere a stencil del fumetto *Logos*. Il filo comune è la messa in scena. Nero e rosso sono la base ovvia: almeno due proposte su cinque devono partire da altro.
+
+A struttura funzionante arrivano **5 proposte visive** **[deciso]**, applicate alle stesse due schermate con contenuti veri: home e una pagina album. **[proposta]** Devono differire per composizione, caratteri e idea di teatro, non solo per i colori. Si possono usare strumenti esterni **[deciso]**; quelli da installare o a pagamento si chiedono prima.
+
+Prima si lavora su computer, poi su telefono. **[deciso]** Entrambi devono essere curati prima della pubblicazione. Le animazioni sono ammesse, e rispettano chi le ha disattivate nel sistema.
+
+## 9. Ordine di lavoro
+
+| Fase | Risultato | Serve il tuo sì |
+|---|---|---|
+| 1. Ricerca | Archivio fonti, cronologia, catalogo verificato | |
+| 2. Prova | Un capitolo e l'album *The Globe* completi | Sì: tono e livello delle schede |
+| 3. Testi | Tutti i capitoli, le schede e le sezioni | |
+| 4. Struttura | Sito navigabile, senza stile | Sì |
+| 5. Aspetto | 5 proposte, poi quella scelta su tutto il sito | Sì: scelta |
+| 6. Telefono | Versione mobile curata | Sì |
+| 7. Pubblicazione | Sito online | Sì, prima di mandare online |
+
+Per leggere la prova in pagina, una struttura minima senza stile si costruisce già nella fase 2; la fase 4 la completa.
+
+La fase 2 serve a correggere il tono su un album, non su 66 schede già scritte. Nessuna scadenza. **[deciso]**
+
+## 10. Quando è finito
+
+- Tutte le pagine della sezione 2 esistono e hanno contenuti definitivi.
+- Ogni brano ha scheda, link a Spotify e link al testo, aperti e controllati uno per uno.
+- Ogni fatto non banale ha una nota; nessuna nota è rotta.
+- Nessun testo di canzone nel sito.
+- Funziona su computer e telefono, da tastiera e con contrasto leggibile.
+- Nessun link interno rotto all'indirizzo pubblico.
+
+## 11. Rischi e punti aperti
+
+- **Sottotitoli dei documentari** assenti: la ricerca dipende dalla trascrizione.
+- **Post social:** Instagram e TikTok possono richiedere l'accesso, e i post cancellati non si recuperano. Si usa ciò che è pubblico o riportato dalla stampa.
+- **Accesso a GitHub:** `gh` non è collegato su questo PC. La repo è pubblica e vuota, Pages è spento: serviranno il tuo accesso e l'attivazione.
+- **Foto libere:** quella trovata è una sola; il resto sarà soprattutto grafica originale.
