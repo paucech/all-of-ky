@@ -5,21 +5,25 @@ import { ancora, dataEstesa } from '../lib/testo';
 
 interface Props {
   brano: CollectionEntry<'brani'>;
+  numerata: boolean;
   riferimenti: CollectionEntry<'riferimenti'>[];
   fonti: CollectionEntry<'fonti'>[];
 }
-const { brano, riferimenti, fonti } = Astro.props;
+const { brano, numerata, riferimenti, fonti } = Astro.props;
 const b = brano.data;
 const { Content } = await render(brano);
 const citati = riferimenti.filter((r) => b.riferimenti.includes(r.id));
 const usate = fonti.filter((f) => b.fonti.includes(f.id));
 const sito = new URL(b.testo).hostname.includes('genius') ? 'Genius' : 'Musixmatch';
+const [servizio, ascolta] = b.spotify
+  ? ['Spotify', `https://open.spotify.com/track/${b.spotify}`]
+  : ['Apple Music', b.ascolta];
 ---
 <article id={ancora(brano.id)}>
-  <h3>{b.traccia}. {b.titolo}</h3>
+  <h3>{numerata && `${b.traccia}. `}{b.titolo}</h3>
   <dl>
     {b.feat.length > 0 && <><dt>Con</dt><dd>{b.feat.join(', ')}</dd></>}
-    <dt>Produzione</dt><dd>{b.produttori.join(', ')}</dd>
+    {b.produttori.length > 0 && <><dt>Produzione</dt><dd>{b.produttori.join(', ')}</dd></>}
     <dt>Durata</dt><dd>{b.durata}</dd>
     <dt>Uscita</dt><dd><time datetime={b.data}>{dataEstesa(b.data)}</time></dd>
   </dl>
@@ -38,7 +42,7 @@ const sito = new URL(b.testo).hostname.includes('genius') ? 'Genius' : 'Musixmat
     </>
   )}
   <p>
-    <a href={`https://open.spotify.com/track/${b.spotify}`} aria-label={`Ascolta su Spotify: ${b.titolo}`}>Ascolta su Spotify</a>
+    <a href={ascolta} aria-label={`Ascolta su ${servizio}: ${b.titolo}`}>Ascolta su {servizio}</a>
     <a href={b.testo} aria-label={`Leggi il testo su ${sito}: ${b.titolo}`}>Leggi il testo su {sito}</a>
   </p>
   {usate.length > 0 && (

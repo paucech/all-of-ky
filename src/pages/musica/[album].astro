@@ -15,29 +15,39 @@ const { album } = Astro.props;
 const { brani, fonti, riferimenti } = await caricaContenuti();
 const { Content } = await render(album);
 const usate = fonti.filter((f) => album.data.fonti.includes(f.id));
-const edizioni = [
-  ['originale', 'Tracce'],
-  ['deluxe', 'Tracce della deluxe'],
-].map(([edizione, titolo]) => ({
-  titolo,
-  tracce: brani
+const { deluxe, spotify, tipo } = album.data;
+const raccolta = tipo === 'raccolta';
+const Elenco = raccolta ? 'ul' : 'ol';
+const tracce = (edizione: string) =>
+  brani
     .filter((b) => b.data.album === album.id && b.data.edizione === edizione)
-    .sort((x, y) => x.data.traccia - y.data.traccia),
-})).filter((e) => e.tracce.length);
+    .sort((x, y) => (raccolta ? x.data.data.localeCompare(y.data.data) : x.data.traccia - y.data.traccia));
+const edizioni = [
+  { titolo: 'Tracce', tracce: tracce('originale') },
+  { titolo: deluxe?.titolo ?? 'Tracce della deluxe', deluxe, tracce: tracce('deluxe') },
+].filter((e) => e.tracce.length);
 ---
 <Base titolo={album.data.titolo}>
   <h1>{album.data.titolo}</h1>
-  <p>{album.data.tipo === 'ep' ? 'EP' : 'Album'}, <time datetime={album.data.data}>{dataEstesa(album.data.data)}</time></p>
+  {album.data.data && (
+    <p>{tipo === 'ep' ? 'EP' : 'Album'}, <time datetime={album.data.data}>{dataEstesa(album.data.data)}</time></p>
+  )}
   <Content />
-  <PlayerSpotify id={album.data.spotify} titolo={album.data.titolo} />
-  {edizioni.map(({ titolo, tracce }) => (
+  {spotify && <PlayerSpotify id={spotify} titolo={album.data.titolo} />}
+  {edizioni.map(({ titolo, tracce, deluxe }) => (
     <section>
       <h2>{titolo}</h2>
-      <ol>
+      {deluxe && (
+        <>
+          <p>Edizione deluxe, <time datetime={deluxe.data}>{dataEstesa(deluxe.data)}</time></p>
+          <PlayerSpotify id={deluxe.spotify} titolo={deluxe.titolo} />
+        </>
+      )}
+      <Elenco>
         {tracce.map((b) => <li><a href={`#${ancora(b.id)}`}>{b.data.titolo}</a></li>)}
-      </ol>
-      {tracce.map((b) => <SchedaBrano brano={b} riferimenti={riferimenti} fonti={fonti} />)}
+      </Elenco>
+      {tracce.map((b) => <SchedaBrano brano={b} numerata={!raccolta} riferimenti={riferimenti} fonti={fonti} />)}
     </section>
   ))}
-  {usate.length > 0 && <section><h2>Fonti sull'album</h2><Fonti fonti={usate} /></section>}
+  {usate.length > 0 && <section><h2>{raccolta ? 'Fonti' : "Fonti sull'album"}</h2><Fonti fonti={usate} /></section>}
 </Base>

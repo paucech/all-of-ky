@@ -330,5 +330,126 @@
     "nome": "Neorealismo",
     "tipo": "film",
     "nota": "Il cinema italiano del dopoguerra girato per strada, spesso con attori non professionisti."
+  },
+  {
+    "id": "vikings",
+    "nome": "Ivar il Senz'ossa",
+    "tipo": "storia",
+    "anno": "IX secolo",
+    "nota": "Capo vichingo delle saghe nordiche, con le gambe che non lo reggevano. La serie *Vikings* ne ha fatto uno dei suoi personaggi più feroci."
+  },
+  {
+    "id": "westeros",
+    "nome": "Il trono di spade",
+    "tipo": "libro",
+    "autore": "George R.R. Martin",
+    "anno": "dal 1996",
+    "nota": "La saga fantasy da cui è nata la serie tv. Westeros è il continente dove le casate si ammazzano per la corona."
+  },
+  {
+    "id": "inception",
+    "nome": "Inception",
+    "tipo": "film",
+    "autore": "Christopher Nolan",
+    "anno": "2010",
+    "nota": "Una banda entra nei sogni delle persone, e poi in sogni dentro altri sogni, fino a non sapere più dove si trova."
+  },
+  {
+    "id": "hal-9000",
+    "nome": "HAL 9000",
+    "tipo": "film",
+    "autore": "Stanley Kubrick",
+    "anno": "1968",
+    "nota": "Il computer di bordo di *2001: Odissea nello spazio*. È gentile, ragionevole, e a un certo punto comincia a uccidere l'equipaggio."
+  },
+  {
+    "id": "fight-club",
+    "nome": "Fight Club",
+    "tipo": "film",
+    "autore": "David Fincher",
+    "anno": "1999",
+    "nota": "Dal romanzo di Chuck Palahniuk. Uomini annoiati si picchiano negli scantinati per sentirsi vivi, guidati da un certo Tyler Durden."
+  },
+  {
+    "id": "il-divo",
+    "nome": "Il divo",
+    "tipo": "film",
+    "autore": "Paolo Sorrentino",
+    "anno": "2008",
+    "nota": "Giulio Andreotti raccontato come una maschera immobile, circondata da morti e misteri."
+  },
+  {
+    "id": "montagna-incantata",
+    "nome": "La montagna incantata",
+    "tipo": "libro",
+    "autore": "Thomas Mann",
+    "anno": "1924",
+    "nota": "Un giovane va a trovare il cugino in un sanatorio per tre settimane e ci resta sette anni."
+  },
+  {
+    "id": "dylan-dog",
+    "nome": "Dylan Dog",
+    "tipo": "libro",
+    "autore": "Tiziano Sclavi",
+    "anno": "dal 1986",
+    "nota": "L'indagatore dell'incubo, il fumetto Bonelli che Yugi leggeva da bambino."
+  },
+  {
+    "id": "p2",
+    "nome": "La P2",
+    "tipo": "storia",
+    "anno": "anni Settanta e Ottanta",
+    "nota": "Loggia massonica segreta guidata da Licio Gelli. Negli elenchi trovati nel 1981 c'erano politici, militari, editori."
+  },
+  {
+    "id": "shinigami",
+    "nome": "Gli shinigami",
+    "tipo": "mito",
+    "nota": "Gli dèi della morte della tradizione giapponese moderna, resi famosi dal manga *Death Note*."
+  },
+  {
+    "id": "pokemon",
+    "nome": "Pokémon",
+    "tipo": "altro",
+    "anno": "dal 1996",
+    "nota": "Il videogioco giapponese in cui si catturano e si allenano creature. Gengar, Dragonite e Charizard sono tra le più forti della prima generazione."
+  },
+  {
+    "id": "maestro-margherita",
+    "nome": "Il maestro e Margherita",
+    "tipo": "libro",
+    "autore": "Michail Bulgakov",
+    "anno": "1967",
+    "nota": "Il diavolo arriva nella Mosca sovietica sotto il nome di Woland, con un seguito che comprende un gatto enorme. Uscì quasi trent'anni dopo la morte dell'autore."
+  },
+  {
+    "id": "donnie-darko",
+    "nome": "Donnie Darko",
+    "tipo": "film",
+    "autore": "Richard Kelly",
+    "anno": "2001",
+    "nota": "Un ragazzo vede un uomo vestito da coniglio che gli annuncia la fine del mondo."
+  },
+  {
+    "id": "beowulf",
+    "nome": "Beowulf e Grendel",
+    "tipo": "libro",
+    "anno": "tra VIII e XI secolo",
+    "nota": "Il più antico poema epico in lingua inglese. L'eroe Beowulf affronta il mostro Grendel, che di notte divora i guerrieri."
+  },
+  {
+    "id": "karamazov",
+    "nome": "I fratelli Karamazov",
+    "tipo": "libro",
+    "autore": "Fëdor Dostoevskij",
+    "anno": "1880",
+    "nota": "L'ultimo romanzo di Dostoevskij: tre fratelli, un padre odioso e il suo assassinio."
+  },
+  {
+    "id": "burroughs",
+    "nome": "William Burroughs",
+    "tipo": "libro",
+    "anno": "1914-1997",
+    "nota": "Lo scrittore del *Pasto nudo*, che della dipendenza dall'eroina ha fatto un romanzo smontato a pezzi."
   }
 ]
