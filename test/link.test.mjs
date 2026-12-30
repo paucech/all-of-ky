@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { linkRotti } from '../scripts/link.mjs';
+import { asterischi, linkRotti } from '../scripts/link.mjs';
 
 const sito = async (html) => {
   const d = await mkdtemp(join(tmpdir(), 'ky-'));
@@ -25,4 +25,8 @@ test('maiuscole sbagliate', async () => assert.equal((await sito('<img src="/all
 test('ancora nella stessa pagina', async () => {
   assert.deepEqual(await sito('<p id="qui"></p><a href="#qui">x</a>'), []);
   assert.equal((await sito('<a href="#altrove">x</a>')).length, 1);
+});
+test('asterischi del corsivo rimasti nel testo', () => {
+  assert.deepEqual(asterischi('<li>esce *The Globe*</li><script>a *b* c</script>'), ['*The Globe*']);
+  assert.deepEqual(asterischi('<li>esce <em>The Globe</em></li>'), []);
 });

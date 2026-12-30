@@ -2,7 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { caricaContenuti } from '../../lib/contenuti';
-import { ancora } from '../../lib/testo';
+import { ancora, corsivo } from '../../lib/testo';
 
 export async function getStaticPaths() {
   const { capitoli } = await caricaContenuti();
@@ -23,7 +23,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <details>
     <summary>Le date del capitolo</summary>
     <ul>
-      {eventi.map((e) => <li>{e.data}: {e.testo}</li>)}
+      {eventi.map((e) => <li>{e.data}: <Fragment set:html={corsivo(e.testo)} /></li>)}
     </ul>
   </details>
   <Content />

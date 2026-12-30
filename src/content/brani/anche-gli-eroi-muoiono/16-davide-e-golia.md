@@ -13,7 +13,7 @@ riferimenti: ["davide-golia", "sisifo"]
 fonti: ["billboard-2026", "newsic-eroi", "rapteratura-eroi"]
 interpretazione: false
 ---
-Il disco era cominciato con un uomo diviso in due e finisce allo stesso modo, solo che adesso le due parti hanno un nome. Ognuno di noi, dice Yugi, è insieme Davide e Golia. Nel conflitto non ci siamo finiti dentro, il conflitto siamo noi.
+Il disco era cominciato con un uomo diviso in due e finisce allo stesso modo, solo che adesso le due parti hanno un nome. Ognuno di noi, dice Yugi, è insieme Davide e Golia, e il conflitto ce lo portiamo dentro.
 
 È un'altra strofa lunga senza ritornello, come "Il ferro di Čechov" e "Lucifero", che chiudevano gli altri due album. Per un bel pezzo ogni verso è un'immagine di qualcosa di piccolo che si mette contro qualcosa di enorme. Un filo d'erba e la mietitrebbia, un vitello nel mattatoio, un sasso che rotola in salita. Poi il mondo si allarga, il male cambia forma, dalla bomba atomica allo stress. E poi si restringe di colpo su di lui, sulla fama, sul fatto che nonostante tutto non cambia niente.
 

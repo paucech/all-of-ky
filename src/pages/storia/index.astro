@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { caricaContenuti } from '../../lib/contenuti';
-import { ancora } from '../../lib/testo';
+import { ancora, corsivo } from '../../lib/testo';
 
 const { capitoli } = await caricaContenuti();
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
@@ -15,7 +15,7 @@ capitoli.sort((a, b) => a.data.ordine - b.data.ordine);
         <h2><a href={`${base}storia/${ancora(c.id)}/`}>{c.data.titolo}</a></h2>
         <p>{c.data.periodo}</p>
         <ul>
-          {c.data.eventi.map((e) => <li>{e.data}: {e.testo}</li>)}
+          {c.data.eventi.map((e) => <li>{e.data}: <Fragment set:html={corsivo(e.testo)} /></li>)}
         </ul>
       </li>
     ))}

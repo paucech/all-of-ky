@@ -6,9 +6,9 @@ interface Props {
 const { id, titolo } = Astro.props;
 ---
 <div data-player={id} data-titolo={titolo}>
-  <p><a href={`https://open.spotify.com/album/${id}`}>Ascolta l'album su Spotify</a></p>
+  <p><a href={`https://open.spotify.com/album/${id}`} aria-label={`Ascolta l'album su Spotify: ${titolo}`}>Ascolta l'album su Spotify</a></p>
   <p data-carica hidden>
-    <button type="button">Carica il player</button>
+    <button type="button" aria-label={`Carica il player: ${titolo}`}>Carica il player</button>
     Il player si collega a Spotify solo dopo il clic.
   </p>
 </div>

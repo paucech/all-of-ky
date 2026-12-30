@@ -6,7 +6,7 @@ const { riferimenti, concerti, certificazioni } = await caricaContenuti();
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const ingressi = [
   ['Storia', 'storia/', "Otto capitoli, dalla bancarella del padre all'autopsia di Post mortem."],
-  ['Musica', 'musica/', 'Una pagina per disco e una scheda per ogni brano, con Spotify e il link al testo.'],
+  ['Musica', 'musica/', 'Una pagina per disco e una scheda per ogni brano, con il link per ascoltarlo e quello al testo.'],
   ['Riferimenti', 'riferimenti/', `Dostoevskij, Tsukamoto, i Pokémon: ${riferimenti.length} citazioni e le canzoni in cui stanno.`],
   ['Massafra e Taranto', 'massafra-e-taranto/', "Le gravine, via Muro, l'Ilva che si vede dal balcone."],
   ['Parole sue', 'parole-sue/', 'Le interviste, i podcast e i documentari, con quello che ci trovi dentro.'],
@@ -19,8 +19,8 @@ const ingressi = [
   <p>
     Kid Yugi si chiama Francesco Stasi, è nato nel 2001 e viene da Massafra, in provincia di Taranto. Da ragazzino
     faceva freestyle col nome di Abisso. Voleva scrivere romanzi. Il primo album, <cite>The Globe</cite>, se l'è pagato
-    da solo nel 2022, dopo qualche anno a Bari a studiare Lettere. Con il secondo, <cite>I nomi del diavolo</cite>, ha venduto più
-    cd e vinili di chiunque altro in Italia nel 2024. Il terzo si intitola <cite>Anche gli eroi muoiono</cite> e l'ha
+    da solo nel 2022, dopo tre anni a Bari, dove si era iscritto a Lettere. Il secondo, <cite>I nomi del diavolo</cite>, è
+    stato il disco più venduto in Italia nel 2024 tra cd, vinili e cassette. Il terzo si intitola <cite>Anche gli eroi muoiono</cite> e l'ha
     portato nei palazzetti. A Massafra ci abita ancora.
   </p>
   <p>

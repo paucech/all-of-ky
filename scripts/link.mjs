@@ -32,8 +32,18 @@ export async function linkRotti(cartella, base) {
   return rotti;
 }
 
+/** Corsivi Markdown stampati come testo: "*The Globe*" */
+export const asterischi = (html) =>
+  html.replace(/<(script|style)[\s\S]*?<\/\1>/g, '').replace(/<[^>]*>/g, '\n').match(/\*[^*\n]+\*/g) ?? [];
+
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const rotti = await linkRotti('dist', '/all-of-ky');
   console.log(rotti.length ? `Link rotti:\n${rotti.join('\n')}` : 'Nessun link rotto');
-  process.exitCode = rotti.length ? 1 : 0;
+  const stelle = [];
+  for (const f of await readdir('dist', { recursive: true })) {
+    if (!f.endsWith('.html')) continue;
+    for (const a of asterischi(await readFile(join('dist', f), 'utf8'))) stelle.push(`${f}: ${a}`);
+  }
+  if (stelle.length) console.log(`Asterischi nel testo:\n${stelle.join('\n')}`);
+  process.exitCode = rotti.length || stelle.length ? 1 : 0;
 }

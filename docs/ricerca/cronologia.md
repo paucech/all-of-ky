@@ -30,7 +30,7 @@ Una riga per fatto, con l'ID della fonte in `src/data/fonti.json`. Le righe che 
 | 2023-02 | Partecipa a *Real Talk* con quattro inediti | rockol-2023, wikipedia |
 | 2023-03-02 | Esce "Minaccia" | wikipedia |
 | 2023-05-11 | Esce *Quarto di bue* con Night Skinny | fimi |
-| 2023-06-01 | Esce "Paradiso artificiale" di Tedua, con Baby Gang e Kid Yugi | fimi |
+| 2023-06-02 | Esce "Paradiso artificiale" di Tedua, con Baby Gang e Kid Yugi | fimi |
 | 2023-06-15 | Esce "Massafghanistan" | wikipedia |
 | 2023 | Prima edizione del memorial per Simone Mellone, poi Fi Fest: 18.000 euro donati | fifest-billboard |
 | 2023-09-23 | Apre il Marrageddon a Milano | wikipedia |

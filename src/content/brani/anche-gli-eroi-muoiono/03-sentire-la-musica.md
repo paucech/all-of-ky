@@ -17,4 +17,4 @@ A chi parla? Per *Sky TG24* a una persona, qualcuno arrivato in una vita silenzi
 
 La strofa più bella passa in rassegna i generi come se fossero caratteri: triste come il blues, imprevedibile come il jazz, più vicina a Dio quando è gospel. Si diverte, e si sente. La paura è che un giorno si faccia silenzio.
 
-A noi piace pensare che parli della musica, perché allora risponde a "Lucifero". Là spiegava per tre minuti tutti i motivi per cui non rappa. Qui dice che prima di lei non sentiva niente. È stata il singolo della deluxe e a metà novembre 2026 era prima in classifica da tre settimane.
+A noi piace pensare che parli della musica, perché allora risponde a "Lucifero". Là spiegava per tre minuti tutti i motivi per cui non rappa. Qui dice che prima di lei non sentiva niente. È stata il singolo della deluxe e il 20 novembre 2026 era prima in classifica da tre settimane.

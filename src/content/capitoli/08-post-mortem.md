@@ -95,7 +95,7 @@ Per ora di sicuro c'è una data sola. Il 19 giugno 2027 suona a Rho, alla Fiera 
 [^08-post-mortem-autopsia]: [Post mortem e Logos](https://www.allmusicitalia.it/news/kid-yugi-post-mortem-deluxe-logos-fumetto.html), All Music Italia, 30 settembre 2026.
 [^08-post-mortem-deluxe]: [Kid Yugi diventa un fumetto](https://www.buonasera24.it/news/cultura-spettacoli/930258/kid-yugi-diventa-un-fumetto-per-sergio-bonelli-editore.html), Buonasera24, 1 ottobre 2026.
 [^08-post-mortem-rapologia]: [La recensione di Post mortem](https://www.rapologia.it/kid-yugi-anche-gli-eroi-muoiono-post-mortem/), Rapologia, 30 ottobre 2026.
-[^08-post-mortem-sentire]: [Sentire la musica è per la terza settimana il singolo più venduto](https://www.lacasadelrap.com/2026/11/13/kid-yugi-e-primo-in-classifica-album-e-singoli-con-anche-gli-eroi-muoiono-post-mortem/), La Casa del Rap, 13 novembre 2026.
+[^08-post-mortem-sentire]: [Sentire la musica è per la terza settimana il singolo più venduto](https://www.lacasadelrap.com/2026/11/20/kid-yugi-e-primo-in-classifica-album-e-singoli-con-anche-gli-eroi-muoiono-post-mortem/), La Casa del Rap, 20 novembre 2026.
 [^08-post-mortem-open]: [Le recensioni della settimana](https://www.open.online/2026/11/01/francesca-michielin-giuse-the-lizia-lucio-corsi-pezzali-sangiovanni-recensioni/5/), Open, 1 novembre 2026.
 [^08-post-mortem-classifica]: [Classifiche FIMI, settimana 45](https://www.allmusicitalia.it/classifiche/classifiche-vendita/classifiche-fimi-settimana-45-2026-album-singoli.html), All Music Italia, 6 novembre 2026.
 [^08-post-mortem-platino]: [Certificazioni FIMI, settimana 45](https://www.allmusicitalia.it/classifiche/certificazioni/certificazioni-fimi-settimana-45-2026-kid-yugi-artie-5ive.html), All Music Italia, 9 novembre 2026.
