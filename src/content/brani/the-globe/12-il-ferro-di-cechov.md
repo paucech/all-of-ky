@@ -10,11 +10,11 @@ durata: "3:11"
 spotify: 0fNKABHyuS6JHqmQyZv3fM
 testo: https://genius.com/Kid-yugi-il-ferro-di-cechov-lyrics
 riferimenti: ["pistola-cechov", "occam", "grand-guignol", "dubliners", "neorealismo"]
-fonti: ["billboard-2022", "rockol-2023"]
+fonti: ["billboard-2022", "rockol-2023", "rockol-2024", "wikipedia"]
 interpretazione: false
 ---
 Čechov diceva che una pistola mostrata in scena prima o poi deve sparare. Yugi la chiama "ferro", come si chiama un'arma per strada, e la fa sparare all'ultima traccia: tre minuti senza ritornello in cui smette di recitare.
 
-Si presenta come anti-idolo. A Billboard ha spiegato che il divismo dei rapper non gli piace, perché chi fa rap rappresenta il posto da cui viene senza essere migliore di chi ci abita. Infatti qui fa i nomi: gli amici di sempre, il gruppo che si è sciolto, chi lo ha tradito. Prende in giro il ragazzo che si faceva chiamare Abisso e si credeva profondo. Racconta gli anni del liceo passati senza dormire e la dipendenza da cui dice di essersi fermato in tempo.
+Si presenta come anti-idolo. A Billboard ha spiegato che il divismo dei rapper non gli piace, perché chi fa rap rappresenta il posto da cui viene senza essere migliore di chi ci abita. Infatti qui fa i nomi: gli amici di sempre, il gruppo che si è sciolto, chi lo ha tradito. Prende in giro anche sé stesso da ragazzo, quando rappava con il nome di Abisso. Racconta gli anni del liceo passati senza dormire e la dipendenza da cui dice di essersi fermato in tempo.
 
-La paura che lo muove è morire senza lasciare niente. L'ultima parte è una lunga catena di "finché" che prende velocità mentre la base si chiude attorno alla voce.
+La paura che lo muove è morire senza lasciare niente: due anni dopo, a Rockol, dirà che fa rap per questo. L'ultima parte è costruita su una sola parola ripetuta all'inizio di ogni frase, come un elenco che non vuole finire.

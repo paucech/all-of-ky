@@ -17,4 +17,4 @@ Il numero nel titolo c'è perché è una serie. "Yung 3P 2" risale al 2020 e agl
 
 È anche la traccia meno teatrale dell'album. Racconta il giro dello spaccio con il gergo americano dell'hustler mescolato a Massafra, e il ritornello insiste su contanti, clienti e diffidenza. Il divertimento sta negli incastri: Lady Macbeth con le mani sporche di sangue accanto a Lilith, il Vangelo di Giovanni usato per parlare di una casa dove si vende, Casper e Pac-Man poche barre più in là.
 
-A noi resta in testa un dettaglio domestico, le tapparelle, usate per raccontare l'ansia. Per un attimo la posa da duro si incrina e si vede uno chiuso in casa che controlla chi passa.
+A noi resta in testa un dettaglio domestico, minuscolo, usato per raccontare l'ansia. Per un attimo la posa da duro si incrina e si vede uno chiuso in casa che controlla chi passa.

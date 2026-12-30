@@ -11,7 +11,7 @@ spotify: 1r2uK7MHJbvR8ygrTIsUrX
 testo: https://genius.com/Kid-yugi-dem-lyrics
 riferimenti: ["deus-ex-machina", "cronenberg", "akira", "giro-del-mondo"]
 fonti: ["billboard-2022", "rockol-2024"]
-interpretazione: false
+interpretazione: true
 ---
 Tre ragazzi di tre città diverse, Massafra, Milano e Padova, nello stesso pezzo tre settimane prima dell'album. Kid Yugi pensa che "DEM" abbia smosso qualcosa: a Billboard l'ha paragonata a una tessera di domino che cade. Artie 5ive e Tony Boy per lui sono i fratelli con cui ha iniziato il percorso, e da allora li ritroviamo in quasi tutti i suoi dischi.
 

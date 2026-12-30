@@ -11,7 +11,7 @@ spotify: 6wbdxf7e1hcqP1NTpwPQbL
 testo: https://genius.com/Kid-yugi-hybris-lyrics
 riferimenti: ["hybris", "globe-theatre", "grandi-antichi", "kintsugi", "lodio", "austerlitz-waterloo"]
 fonti: ["billboard-2022", "rockol-2023"]
-interpretazione: false
+interpretazione: true
 ---
 Il primo album di Kid Yugi comincia con una parola greca che vuol dire superbia. Quando Billboard gli ha chiesto quale fosse la sua, ha risposto che il mercato andava in una direzione e lui aveva preso quella opposta, per vedere se riusciva a fare la stessa strada.
 

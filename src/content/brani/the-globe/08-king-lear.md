@@ -10,7 +10,7 @@ durata: "2:31"
 spotify: 5W2l32XVGfXq6S9mWG8OKI
 testo: https://genius.com/Kid-yugi-king-lear-lyrics
 riferimenti: ["re-lear", "gogol-cappotto", "arancia-meccanica"]
-fonti: ["rockol-2023", "billboard-2022"]
+fonti: ["rockol-2023", "billboard-2022", "allmusic-globe", "wikipedia"]
 interpretazione: true
 ---
 Re Lear è il sovrano di Shakespeare che regala il regno alle figlie sbagliate e finisce solo in mezzo alla tempesta. Kid Yugi ne prende il nome per il quarto singolo, uscito a giugno 2022. La trama della tragedia nel testo non c'è: restano la corona e l'idea di un re messo male.

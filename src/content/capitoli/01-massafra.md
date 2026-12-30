@@ -50,7 +50,7 @@ La prima volta che ha sentito suo quel problema è stata grazie a una canzone. E
 
 Il rap arriva dal Nord con un parente. Francesco ha otto anni quando un cugino, che scende da Torino, gli fa sentire Marracash. A dodici, alle medie, scopre i Club Dogo.[^01-massafra-dogo] Un amico più piccolo racconta che di rap ha sentito parlare per la prima volta proprio da lui quando gli raccontò che in classe avevano ascoltato un pezzo di Guè.[^01-massafra-gue]
 
-Su chi fosse il suo preferito le versioni cambiano. Nel 2022 ha detto Guè, da sempre.[^01-massafra-scuola] Nel 2024 ha detto che per tantissimi anni era stato Noyz Narcos, e che senza i suoi dischi non avrebbe fatto il rapper.[^01-massafra-dogo] A noi piace credere a tutte e due. In casa, comunque, non girava solo rap: è cresciuto anche con i CCCP, e ha ascoltato molto Guccini.[^01-massafra-orsa]
+Su chi fosse il suo preferito le versioni cambiano. Nel 2022 ha detto Guè, da sempre.[^01-massafra-scuola] Nel 2024 ha detto che per tantissimi anni era stato Noyz Narcos, e che senza i suoi dischi non avrebbe fatto il rapper.[^01-massafra-dogo] A noi piace credere a tutte e due. Comunque non ascoltava solo rap: è cresciuto anche con i CCCP, e ha ascoltato molto Guccini.[^01-massafra-orsa]
 
 A Massafra c'era chi il rap lo ascoltava, ma una scena vera non esisteva.[^01-massafra-ciccio] C'erano però le gare di freestyle. Alcune le organizzava Ginko, uno del giro, e nel documentario ammettono che in paese li prendevano in giro tutti.[^01-massafra-contest] Francesco era piuttosto timido. Sul palco, dice chi c'era, diventava un'altra persona.[^01-massafra-palco]
 
