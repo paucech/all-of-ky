@@ -1233,5 +1233,67 @@
     "url": "https://tg24.sky.it/spettacolo/musica/2026/10/30/kid-yugi-sentire-la-musica",
     "consultata": "2026-12-30",
     "tipo": "articolo"
+  },
+  {
+    "id": "rockit-cvlt",
+    "titolo": "Nessuno può fare un disco rap come Salmo e Noyz Narcos",
+    "testata": "Rockit",
+    "data": "2023-10-30",
+    "url": "https://www.rockit.it/articolo/oggi-tutti-possono-fare-disco-rap-ma-nessuno-puo-farlo-come-salmo-noyz-narcos",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rockit-maya",
+    "titolo": "Mace, MĀYĀ: la recensione",
+    "testata": "Rockit",
+    "data": "2024-04-05",
+    "url": "https://www.rockit.it/recensione/67458/mace-my",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "velvet-gotham",
+    "titolo": "Hit parade, le nuove uscite subito in vetta",
+    "testata": "VelvetMag",
+    "data": "2024-09-16",
+    "url": "https://velvetmag.it/2024/09/16/hit-parade-le-nuove-uscita-subito-in-vetta-alla-classifica",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "eroicafenice-locura",
+    "titolo": "Locura di Lazza, recensione dell'album",
+    "testata": "Eroica Fenice",
+    "data": "2024-11-08",
+    "url": "https://www.eroicafenice.com/musica/locura-di-lazza-recensione-dellalbum",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "sky-ernia",
+    "titolo": "Ernia racconta Per soldi e per amore",
+    "testata": "Sky TG24",
+    "data": "2025-09-17",
+    "url": "https://tg24.sky.it/spettacolo/musica/2025/09/17/ernia-per-soldi-e-per-amore-album",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "rockol-geolier",
+    "titolo": "Geolier, Tutto è possibile: la recensione",
+    "testata": "Rockol",
+    "url": "https://www.rockol.it/recensioni-musicali/album/12059/geolier-tutto-e-possibile",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rapologia-kopi",
+    "titolo": "TY1, Kid Yugi e Marracash, Kopi Luwak",
+    "testata": "Rapologia",
+    "data": "2026-10-09",
+    "url": "https://www.rapologia.it/ty1-kid-yugi-marracash-kopi-luwak-testo/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
   }
 ]

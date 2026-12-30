@@ -1,7 +1,7 @@
 ---
 import { render, type CollectionEntry } from 'astro:content';
 import Fonti from './Fonti.astro';
-import { ancora, dataEstesa } from '../lib/testo';
+import { ancora, corsivo, dataEstesa } from '../lib/testo';
 
 interface Props {
   brano: CollectionEntry<'brani'>;
@@ -35,7 +35,7 @@ const [servizio, ascolta] = b.spotify
       <ul>
         {citati.map(({ data: r }) => (
           <li>
-            <strong>{r.nome}</strong>{[r.autore, r.anno].filter(Boolean).map((x) => `, ${x}`)}. {r.nota}
+            <strong>{r.nome}</strong>{[r.autore, r.anno].filter(Boolean).map((x) => `, ${x}`)}. <Fragment set:html={corsivo(r.nota)} />
           </li>
         ))}
       </ul>
