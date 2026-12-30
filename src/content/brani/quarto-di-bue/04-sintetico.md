@@ -17,4 +17,4 @@ All'EP mancava il pezzo più aperto. Yugi e gli altri passarono una giornata sul
 
 È quella d'amore, e di allegro non ha molto. Lui riesce a dire ti amo solo quando ha preso qualcosa, e lo sa. Tra una separazione e una crisi d'astinenza le parole sono le stesse, un giorno senza di lei sembra un secolo. Nella seconda strofa c'è un elenco lunghissimo di cose che quella persona è, tutte a coppie di contrari, e più va avanti più si capisce che non ne verrà a capo.
 
-Tony Boy canta il ritornello con la voce stanca di chi guarda nel vuoto in metropolitana. I due si conoscevano da "DEM" e qui trovano il registro che poi li porterà a "Mostro". È diventata disco di platino nel 2024. Dell'EP ci è riuscita soltanto un'altra, "Porto il commerciale".
+Nel ritornello Tony Boy guarda nel vuoto in metropolitana. I due si conoscevano da "DEM" e qui trovano il registro che poi li porterà a "Mostro". È diventata disco di platino nel 2024. Dell'EP ci è riuscita soltanto un'altra, "Porto il commerciale".

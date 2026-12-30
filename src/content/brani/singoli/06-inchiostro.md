@@ -13,7 +13,7 @@ riferimenti: []
 fonti: ["realtalk-2023", "spotify-ep53", "atem-2025"]
 interpretazione: true
 ---
-Se di Real Talk dovete tenerne una, secondo noi è questa. Dura un minuto e ventidue secondi, la base di Pellerito resta indietro e lui smette di fare il duro.
+Se di Real Talk dovete tenerne una, secondo noi è questa. Dura un minuto e ventidue secondi, su una base di Pellerito, e lui smette di fare il duro.
 
 Il polpo ha tre cuori e l'inchiostro. Yugi si paragona a lui e così si presenta: uno con troppi sentimenti, che per difendersi scrive. Da lì in poi chiede aiuto a tutti, al cielo, alla terra, agli uomini, a una donna, e ognuno gli risponde con un disastro. Neanche la droga consola più. C'è una catena di piccole perdite, il sonno, il fiato, il resto, detta con la calma di chi ha già fatto i conti.
 

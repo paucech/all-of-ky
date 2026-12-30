@@ -13,7 +13,7 @@ riferimenti: ["faust", "cime-tempestose", "wukong", "libretto-rosso"]
 fonti: ["realtalk-2023", "spotify-ep53"]
 interpretazione: true
 ---
-L'ultima delle quattro è un giro d'onore. La base di Swan corre e Yugi ci salta sopra cambiando suono di continuo, con parole tronche inglesi, una manciata di versi in dialetto e poi una fila di parole difficilissime che sembrano prese dal ricettario di uno stregone.
+L'ultima delle quattro è un giro d'onore. Sulla base di Swan Yugi cambia lingua di continuo, con parole tronche inglesi, una manciata di versi in dialetto e poi una fila di parole difficilissime che sembrano prese dal ricettario di uno stregone.
 
 I libri sono buttati dentro senza complimenti. *Cime tempestose* sta accanto all'FBI, il dottor Faust fa rima con il dottor House, e alla fine il pezzo si paragona al *Libretto rosso* di Mao. Metà Bart, metà Milhouse, dice di sé, cioè il teppista e lo sfigato con gli occhiali. È una delle descrizioni più precise che abbia dato.
 

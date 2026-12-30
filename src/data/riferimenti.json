@@ -597,5 +597,140 @@
     "autore": "Mao Zedong",
     "anno": "1964",
     "nota": "Le citazioni di Mao in formato tascabile, stampate in centinaia di milioni di copie e agitate in piazza durante la Rivoluzione culturale."
+  },
+  {
+    "id": "avvocato-diavolo",
+    "nome": "L'avvocato del diavolo",
+    "tipo": "film",
+    "autore": "Taylor Hackford",
+    "anno": "1997",
+    "nota": "Un giovane avvocato che non perde mai finisce a lavorare per Al Pacino, che è il diavolo e si fa chiamare John Milton."
+  },
+  {
+    "id": "signore-mosche",
+    "nome": "Il signore delle mosche",
+    "tipo": "libro",
+    "autore": "William Golding",
+    "anno": "1954",
+    "nota": "Un gruppo di ragazzini naufraga su un'isola senza adulti e in poco tempo diventa una tribù di assassini. Il titolo traduce il nome Belzebù."
+  },
+  {
+    "id": "eva-genesi",
+    "nome": "Eva e il frutto proibito",
+    "tipo": "libro",
+    "autore": "Genesi",
+    "nota": "La prima donna della Bibbia mangia dall'albero della conoscenza su consiglio del serpente. Che fosse una mela lo ha aggiunto la tradizione."
+  },
+  {
+    "id": "otello",
+    "nome": "Otello",
+    "tipo": "teatro",
+    "autore": "William Shakespeare",
+    "anno": "1603-1604 circa",
+    "nota": "Un generale si lascia convincere che la moglie Desdemona lo tradisca, e la uccide. Era innocente."
+  },
+  {
+    "id": "martin-eden",
+    "nome": "Martin Eden",
+    "tipo": "libro",
+    "autore": "Jack London",
+    "anno": "1909",
+    "nota": "Un marinaio poverissimo si istruisce da solo per diventare scrittore. Quando ci riesce, del successo non sa più che farsene."
+  },
+  {
+    "id": "pulp-fiction",
+    "nome": "Pulp Fiction",
+    "tipo": "film",
+    "autore": "Quentin Tarantino",
+    "anno": "1994",
+    "nota": "Gangster, chiacchiere e tempo in disordine. Mia Wallace è la moglie del boss, quella dell'overdose."
+  },
+  {
+    "id": "psycho",
+    "nome": "Psycho",
+    "tipo": "film",
+    "autore": "Alfred Hitchcock",
+    "anno": "1960",
+    "nota": "Norman Bates gestisce un motel con la madre. Marion, interpretata da Janet Leigh, ci si ferma una notte."
+  },
+  {
+    "id": "misery",
+    "nome": "Misery",
+    "tipo": "libro",
+    "autore": "Stephen King",
+    "anno": "1987",
+    "nota": "Una fan salva il suo scrittore preferito da un incidente e poi non lo lascia più andare via."
+  },
+  {
+    "id": "silfidi",
+    "nome": "La Sylphide",
+    "tipo": "teatro",
+    "autore": "Filippo Taglioni",
+    "anno": "1832",
+    "nota": "Balletto romantico: uno spirito dell'aria fa innamorare un uomo alla vigilia delle nozze. Finisce male per tutti e due."
+  },
+  {
+    "id": "caino-abele",
+    "nome": "Caino e Abele",
+    "tipo": "libro",
+    "autore": "Genesi",
+    "nota": "I primi due fratelli della Bibbia, e il primo omicidio."
+  },
+  {
+    "id": "abraxas",
+    "nome": "Abraxas",
+    "tipo": "mito",
+    "nota": "Divinità degli gnostici, con la testa di gallo e le gambe di serpente. Tiene insieme il bene e il male."
+  },
+  {
+    "id": "aspettando-godot",
+    "nome": "Aspettando Godot",
+    "tipo": "teatro",
+    "autore": "Samuel Beckett",
+    "anno": "1953",
+    "nota": "Vladimiro ed Estragone, detti Didi e Gogo, aspettano un tale che non arriva. Il capolavoro del teatro dell'assurdo."
+  },
+  {
+    "id": "montecristo",
+    "nome": "Il conte di Montecristo",
+    "tipo": "libro",
+    "autore": "Alexandre Dumas",
+    "anno": "1844-1846",
+    "nota": "Edmond Dantès, incarcerato innocente nel castello d'If, evade, trova un tesoro e si vendica con molta calma."
+  },
+  {
+    "id": "paganini",
+    "nome": "Niccolò Paganini",
+    "tipo": "musica",
+    "anno": "1782-1840",
+    "nota": "Suonava il violino così bene che la gente lo credeva in affari con il diavolo. Di lui si dice che non ripetesse mai un brano a richiesta."
+  },
+  {
+    "id": "fiori-del-male",
+    "nome": "I fiori del male",
+    "tipo": "libro",
+    "autore": "Charles Baudelaire",
+    "anno": "1857",
+    "nota": "La raccolta di poesie che portò in letteratura la città, il vizio e la noia. All'epoca fu processata."
+  },
+  {
+    "id": "signore-anelli",
+    "nome": "Il Signore degli Anelli",
+    "tipo": "libro",
+    "autore": "J.R.R. Tolkien",
+    "anno": "1954-1955",
+    "nota": "Un anello corrompe chiunque lo tenga. Gollum lo chiama il suo tesoro, Sauron lo cerca con un occhio di fuoco."
+  },
+  {
+    "id": "sette-peccati",
+    "nome": "I sette vizi capitali",
+    "tipo": "storia",
+    "nota": "Superbia, avarizia, lussuria, invidia, gola, ira, accidia: l'elenco dei mali da cui, per la Chiesa, nascono tutti gli altri."
+  },
+  {
+    "id": "prometeo",
+    "nome": "Prometeo",
+    "tipo": "mito",
+    "nota": "Ruba il fuoco agli dèi per darlo agli uomini. Zeus lo incatena a una roccia, dove ogni giorno un'aquila gli mangia il fegato."
   }
 ]
