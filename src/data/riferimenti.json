@@ -732,5 +732,116 @@
     "nome": "Prometeo",
     "tipo": "mito",
     "nota": "Ruba il fuoco agli dèi per darlo agli uomini. Zeus lo incatena a una roccia, dove ogni giorno un'aquila gli mangia il fegato."
+  },
+  {
+    "id": "sigfrido",
+    "nome": "Sigfrido",
+    "tipo": "mito",
+    "nota": "L'eroe germanico che uccide il drago e si bagna nel suo sangue per diventare invulnerabile. Gli resta scoperto un punto sulla schiena."
+  },
+  {
+    "id": "billy-the-kid",
+    "nome": "Billy the Kid",
+    "tipo": "storia",
+    "anno": "1859-1881",
+    "nota": "Il fuorilegge più famoso del West, morto a ventun anni e diventato leggenda subito dopo."
+  },
+  {
+    "id": "your-name",
+    "nome": "Your Name.",
+    "tipo": "film",
+    "autore": "Makoto Shinkai",
+    "anno": "2016",
+    "nota": "Anime: un ragazzo e una ragazza si scambiano i corpi, si cercano e intanto si dimenticano l'uno dell'altra."
+  },
+  {
+    "id": "sic-bassi-maestro",
+    "nome": "S.I.C.",
+    "tipo": "musica",
+    "autore": "Bassi Maestro",
+    "anno": "2002",
+    "nota": "Un classico dell'hip hop italiano, con un giro di pianoforte che si riconosce subito. Ne esiste un remix con Fabri Fibra."
+  },
+  {
+    "id": "ovidio-metamorfosi",
+    "nome": "Le metamorfosi",
+    "tipo": "libro",
+    "autore": "Ovidio",
+    "anno": "I secolo d.C.",
+    "nota": "Duecentocinquanta storie di dèi e uomini che si trasformano in piante, animali, stelle."
+  },
+  {
+    "id": "bronx-film",
+    "nome": "Bronx",
+    "tipo": "film",
+    "autore": "Robert De Niro",
+    "anno": "1993",
+    "nota": "Un ragazzo del Bronx cresce diviso tra il padre, che guida l'autobus, e Sonny, il boss del quartiere."
+  },
+  {
+    "id": "matrix",
+    "nome": "Matrix",
+    "tipo": "film",
+    "autore": "Lana e Lilly Wachowski",
+    "anno": "1999",
+    "nota": "Un programmatore scopre che il mondo in cui vive è una simulazione costruita dalle macchine."
+  },
+  {
+    "id": "loki",
+    "nome": "Loki",
+    "tipo": "mito",
+    "nota": "Il dio nordico degli inganni. Cambia forma quando vuole e aiuta gli altri dèi finché decide di rovinarli."
+  },
+  {
+    "id": "crono",
+    "nome": "Crono",
+    "tipo": "mito",
+    "nota": "Il titano che divorava i figli appena nati per paura che uno di loro lo cacciasse dal trono. Per i romani era Saturno."
+  },
+  {
+    "id": "medico-peste",
+    "nome": "Il medico della peste",
+    "tipo": "storia",
+    "anno": "XVII secolo",
+    "nota": "Tunica cerata e maschera con il becco pieno di erbe. L'incisione più famosa lo chiama dottor Schnabel, cioè dottor Becco."
+  },
+  {
+    "id": "dillinger",
+    "nome": "John Dillinger",
+    "tipo": "storia",
+    "anno": "1903-1934",
+    "nota": "Rapinatore di banche americano, il primo nemico pubblico dell'FBI. Lo uccisero all'uscita di un cinema."
+  },
+  {
+    "id": "mangiatori-patate",
+    "nome": "I mangiatori di patate",
+    "tipo": "arte",
+    "autore": "Vincent van Gogh",
+    "anno": "1885",
+    "nota": "Una famiglia di contadini a cena sotto una lampada, con le facce del colore della terra."
+  },
+  {
+    "id": "quattrocento-colpi",
+    "nome": "I quattrocento colpi",
+    "tipo": "film",
+    "autore": "François Truffaut",
+    "anno": "1959",
+    "nota": "Un ragazzino trascurato finisce in riformatorio e scappa verso il mare."
+  },
+  {
+    "id": "cannibal-holocaust",
+    "nome": "Cannibal Holocaust",
+    "tipo": "film",
+    "autore": "Ruggero Deodato",
+    "anno": "1980",
+    "nota": "Una troupe sparisce in Amazzonia e se ne ritrovano le pellicole. Fu sequestrato, e il regista dovette dimostrare che gli attori erano vivi."
+  },
+  {
+    "id": "evangelion",
+    "nome": "Neon Genesis Evangelion",
+    "tipo": "film",
+    "autore": "Hideaki Anno",
+    "anno": "1995-1996",
+    "nota": "Serie animata: ragazzini depressi pilotano giganti contro creature chiamate Angeli."
   }
 ]
