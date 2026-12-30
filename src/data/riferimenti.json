@@ -100,7 +100,7 @@
     "id": "grammelot",
     "nome": "Grammelot",
     "tipo": "teatro",
-    "nota": "Recitare con suoni che imitano una lingua senza dire parole vere. In Italia lo ha reso famoso Dario Fo con Mistero buffo."
+    "nota": "Recitare con suoni che imitano una lingua senza dire parole vere. In Italia lo ha reso famoso Dario Fo con *Mistero buffo*."
   },
   {
     "id": "zanni",
@@ -257,7 +257,7 @@
     "tipo": "film",
     "autore": "Federico Fellini",
     "anno": "1954-1970",
-    "nota": "Clown e artisti girovaghi tornano in tutto il suo cinema, da La strada a I clowns."
+    "nota": "Clown e artisti girovaghi tornano in tutto il suo cinema, da *La strada* a *I clowns*."
   },
   {
     "id": "grand-guignol",

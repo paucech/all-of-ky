@@ -10,6 +10,7 @@ interface Props {
   fonti: CollectionEntry<'fonti'>[];
 }
 const { brano, numerata, riferimenti, fonti } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const b = brano.data;
 const { Content } = await render(brano);
 const citati = riferimenti.filter((r) => b.riferimenti.includes(r.id));
@@ -33,9 +34,9 @@ const [servizio, ascolta] = b.spotify
     <>
       <h4>Riferimenti</h4>
       <ul>
-        {citati.map(({ data: r }) => (
+        {citati.map(({ id, data: r }) => (
           <li>
-            <strong>{r.nome}</strong>{[r.autore, r.anno].filter(Boolean).map((x) => `, ${x}`)}. <Fragment set:html={corsivo(r.nota)} />
+            <a href={`${base}riferimenti/#${id}`}>{r.nome}</a>{[r.autore, r.anno].filter(Boolean).map((x) => `, ${x}`)}. <Fragment set:html={corsivo(r.nota)} />
           </li>
         ))}
       </ul>

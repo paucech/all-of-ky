@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import { caricaContenuti } from '../lib/contenuti';
+import { ancora, corsivo } from '../lib/testo';
+
+const { riferimenti, brani } = await caricaContenuti();
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const tipi = {
+  libro: 'Libri e fumetti',
+  film: 'Film, serie e cartoni',
+  teatro: 'Teatro e danza',
+  mito: 'Miti e leggende',
+  storia: 'Storia',
+  musica: 'Musica',
+  arte: 'Arte',
+  altro: 'Tutto il resto',
+};
+const gruppi = Object.entries(tipi).map(([tipo, titolo]) => ({
+  tipo,
+  titolo,
+  voci: riferimenti.filter((r) => r.data.tipo === tipo).sort((x, y) => x.data.nome.localeCompare(y.data.nome, 'it')),
+}));
+---
+<Base titolo="Riferimenti">
+  <h1>Riferimenti</h1>
+  <p>
+    {riferimenti.length} cose che Kid Yugi nomina o ruba nelle sue canzoni, e i brani in cui le trovi.
+    Dove lui non ha spiegato una citazione, l'abbiamo riconosciuta noi.
+  </p>
+  <ul>
+    {gruppi.map((g) => <li><a href={`#${g.tipo}`}>{g.titolo}</a> ({g.voci.length})</li>)}
+  </ul>
+  {gruppi.map((g) => (
+    <section id={g.tipo}>
+      <h2>{g.titolo}</h2>
+      {g.voci.map(({ id, data: r }) => (
+        <article id={id}>
+          <h3>{r.nome}</h3>
+          {(r.autore || r.anno) && <p>{[r.autore, r.anno].filter(Boolean).join(', ')}</p>}
+          <p set:html={corsivo(r.nota)} />
+          <p>
+            In {brani
+              .filter((b) => b.data.riferimenti.includes(id))
+              .map((b, i) => <>{i > 0 && ', '}<a href={`${base}musica/${b.data.album}/#${ancora(b.id)}`}>{b.data.titolo}</a></>)}
+          </p>
+        </article>
+      ))}
+    </section>
+  ))}
+</Base>
