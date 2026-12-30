@@ -843,5 +843,259 @@
     "autore": "Hideaki Anno",
     "anno": "1995-1996",
     "nota": "Serie animata: ragazzini depressi pilotano giganti contro creature chiamate Angeli."
+  },
+  {
+    "id": "catari",
+    "nome": "La crociata contro i catari",
+    "tipo": "storia",
+    "anno": "1209-1229",
+    "nota": "Il papa bandì una crociata contro gli eretici del sud della Francia. A Béziers, racconta un cronista, si uccisero tutti lasciando a Dio il compito di riconoscere i suoi."
+  },
+  {
+    "id": "quei-bravi-ragazzi",
+    "nome": "Quei bravi ragazzi",
+    "tipo": "film",
+    "autore": "Martin Scorsese",
+    "anno": "1990",
+    "nota": "Ascesa e crollo di un gruppo di mafiosi di Brooklyn, con Robert De Niro e Joe Pesci."
+  },
+  {
+    "id": "huckleberry-finn",
+    "nome": "Le avventure di Huckleberry Finn",
+    "tipo": "libro",
+    "autore": "Mark Twain",
+    "anno": "1884",
+    "nota": "Un ragazzino scappa di casa e scende il Mississippi su una zattera insieme a Jim, uno schiavo in fuga."
+  },
+  {
+    "id": "gavrilo-princip",
+    "nome": "Gavrilo Princip",
+    "tipo": "storia",
+    "anno": "1914",
+    "nota": "Lo studente che a Sarajevo uccise l'arciduca Francesco Ferdinando. Da quello sparo cominciò la Prima guerra mondiale."
+  },
+  {
+    "id": "harry-potter",
+    "nome": "Harry Potter",
+    "tipo": "libro",
+    "autore": "J.K. Rowling",
+    "anno": "1997-2007",
+    "nota": "La scuola di magia, il ragazzo sopravvissuto e Lord Voldemort, il cattivo di cui nessuno vuole pronunciare il nome."
+  },
+  {
+    "id": "berserker",
+    "nome": "I berserker",
+    "tipo": "mito",
+    "nota": "Guerrieri norreni vestiti di pelle d'orso che combattevano in trance, posseduti dalla furia di Odino."
+  },
+  {
+    "id": "giselle",
+    "nome": "Giselle",
+    "tipo": "teatro",
+    "autore": "Jean Coralli e Jules Perrot",
+    "anno": "1841",
+    "nota": "Balletto: una contadina muore d'amore e torna tra gli spiriti che costringono gli uomini a danzare fino alla morte."
+  },
+  {
+    "id": "ricomincio-da-tre",
+    "nome": "Ricomincio da tre",
+    "tipo": "film",
+    "autore": "Massimo Troisi",
+    "anno": "1981",
+    "nota": "Gaetano lascia Napoli per Firenze e spiega che tre cose buone nella vita le ha fatte, quindi da zero non riparte."
+  },
+  {
+    "id": "de-andre",
+    "nome": "Fabrizio De André",
+    "tipo": "musica",
+    "anno": "1940-1999",
+    "nota": "Il cantautore genovese che ha dato voce a prostitute, ladri, zingari e perdenti."
+  },
+  {
+    "id": "kubla-khan",
+    "nome": "Kubla Khan",
+    "tipo": "libro",
+    "autore": "Samuel Taylor Coleridge",
+    "anno": "1816",
+    "nota": "Una poesia che l'autore diceva di aver sognato sotto l'effetto dell'oppio e di non aver potuto finire perché qualcuno bussò alla porta."
+  },
+  {
+    "id": "gilgamesh",
+    "nome": "L'epopea di Gilgamesh",
+    "tipo": "mito",
+    "anno": "III-II millennio a.C.",
+    "nota": "Il poema più antico che ci sia rimasto. Morto l'amico Enkidu, il re di Uruk parte a cercare l'immortalità e torna a mani vuote."
+  },
+  {
+    "id": "brecht",
+    "nome": "Il teatro epico di Brecht",
+    "tipo": "teatro",
+    "autore": "Bertolt Brecht",
+    "anno": "XX secolo",
+    "nota": "Il pubblico non deve commuoversi e basta. Deve accorgersi di essere a teatro e ragionare su quello che vede."
+  },
+  {
+    "id": "sartre-nobel",
+    "nome": "Il Nobel rifiutato da Sartre",
+    "tipo": "storia",
+    "autore": "Jean-Paul Sartre",
+    "anno": "1964",
+    "nota": "Vinse il premio per la letteratura e disse di no: uno scrittore, secondo lui, non deve farsi trasformare in un'istituzione."
+  },
+  {
+    "id": "will-hunting",
+    "nome": "Will Hunting",
+    "tipo": "film",
+    "autore": "Gus Van Sant",
+    "anno": "1997",
+    "nota": "L'uomo delle pulizie dell'università è un genio della matematica, e ha paura di esserlo."
+  },
+  {
+    "id": "chuck-norris",
+    "nome": "Chuck Norris",
+    "tipo": "film",
+    "nota": "Campione di karate, poi duro del cinema e di *Walker Texas Ranger*. Su internet è diventato l'uomo a cui riesce tutto."
+  },
+  {
+    "id": "tristano-isotta",
+    "nome": "Tristano e Isotta",
+    "tipo": "mito",
+    "anno": "XII secolo",
+    "nota": "Per errore bevono un filtro e si innamorano, ma lei è promessa al re, zio di lui. Muoiono tutti e due."
+  },
+  {
+    "id": "gheddafi",
+    "nome": "Muʿammar Gheddafi",
+    "tipo": "storia",
+    "anno": "1942-2011",
+    "nota": "Colonnello, prese il potere in Libia nel 1969 e lo tenne per quarantadue anni. Fu ucciso durante la rivolta del 2011."
+  },
+  {
+    "id": "bene-male-nietzsche",
+    "nome": "Al di là del bene e del male",
+    "tipo": "libro",
+    "autore": "Friedrich Nietzsche",
+    "anno": "1886",
+    "nota": "La morale, sostiene, l'hanno inventata gli uomini. Chi è abbastanza forte se ne costruisce una propria."
+  },
+  {
+    "id": "idi-marzo",
+    "nome": "Le idi di marzo",
+    "tipo": "storia",
+    "anno": "44 a.C.",
+    "nota": "Il giorno in cui Giulio Cesare fu ucciso in Senato con ventitré pugnalate."
+  },
+  {
+    "id": "bullet-ballet",
+    "nome": "Bullet Ballet",
+    "tipo": "film",
+    "autore": "Shin'ya Tsukamoto",
+    "anno": "1998",
+    "nota": "Tokyo in bianco e nero: un uomo perde la fidanzata, si ossessiona per una pistola e finisce in mezzo a una banda di ragazzi."
+  },
+  {
+    "id": "trainspotting",
+    "nome": "Trainspotting",
+    "tipo": "film",
+    "autore": "Danny Boyle",
+    "anno": "1996",
+    "nota": "Un gruppo di amici e l'eroina, a Edimburgo. Dal romanzo di Irvine Welsh."
+  },
+  {
+    "id": "tesi-aprile",
+    "nome": "Le Tesi di aprile",
+    "tipo": "storia",
+    "autore": "Lenin",
+    "anno": "1917",
+    "nota": "Il programma con cui Lenin, appena tornato in Russia, chiese tutto il potere per i soviet."
+  },
+  {
+    "id": "dune",
+    "nome": "Dune",
+    "tipo": "libro",
+    "autore": "Frank Herbert",
+    "anno": "1965",
+    "nota": "Un ragazzo di buona famiglia finisce nel deserto e viene scambiato per il messia. Lisan al-Gaib è uno dei suoi titoli."
+  },
+  {
+    "id": "astolfo",
+    "nome": "Astolfo sulla Luna",
+    "tipo": "libro",
+    "autore": "Ludovico Ariosto",
+    "anno": "1516",
+    "nota": "Nell'*Orlando furioso* il paladino Orlando impazzisce per amore. L'amico Astolfo vola sulla Luna, dove finiscono le cose perdute, e ne riporta il senno in un'ampolla."
+  },
+  {
+    "id": "davide-golia",
+    "nome": "Davide e Golia",
+    "tipo": "libro",
+    "autore": "Primo libro di Samuele",
+    "nota": "Un pastorello con la fionda abbatte il gigante dei Filistei. Poi diventa re."
+  },
+  {
+    "id": "sisifo",
+    "nome": "Sisifo",
+    "tipo": "mito",
+    "nota": "Condannato a spingere un masso in cima a una salita. Ogni volta il masso rotola giù e lui ricomincia."
+  },
+  {
+    "id": "banda-di-idioti",
+    "nome": "Una banda di idioti",
+    "tipo": "libro",
+    "autore": "John Kennedy Toole",
+    "anno": "1980",
+    "nota": "Ignatius J. Reilly, grasso, coltissimo e insopportabile, contro tutta New Orleans. Il titolo viene da una frase di Swift sui geni e gli stupidi che si alleano contro di loro."
+  },
+  {
+    "id": "eschilo",
+    "nome": "Eschilo",
+    "tipo": "teatro",
+    "anno": "525-456 a.C. circa",
+    "nota": "Il più antico dei tragici greci di cui ci resti qualcosa. *Orestea*, *Persiani*, *Sette contro Tebe*."
+  },
+  {
+    "id": "hiroo-onoda",
+    "nome": "Hiroo Onoda",
+    "tipo": "storia",
+    "anno": "1944-1974",
+    "nota": "Soldato giapponese che continuò a combattere nella giungla filippina per ventinove anni dopo la resa, perché nessuno gliel'aveva detto in modo convincente."
+  },
+  {
+    "id": "sindona",
+    "nome": "Michele Sindona",
+    "tipo": "storia",
+    "anno": "1920-1986",
+    "nota": "Banchiere legato alla mafia e alla P2. Morì in carcere per un caffè al cianuro."
+  },
+  {
+    "id": "grande-gatsby",
+    "nome": "Il grande Gatsby",
+    "tipo": "libro",
+    "autore": "Francis Scott Fitzgerald",
+    "anno": "1925",
+    "nota": "Un uomo ricchissimo dà feste enormi sperando che una sera ci capiti la donna che ama."
+  },
+  {
+    "id": "sandinisti",
+    "nome": "I sandinisti",
+    "tipo": "storia",
+    "anno": "1979",
+    "nota": "Il movimento che in Nicaragua rovesciò la dittatura dei Somoza, sostenuta per decenni dagli Stati Uniti."
+  },
+  {
+    "id": "ken-guerriero",
+    "nome": "Ken il guerriero",
+    "tipo": "film",
+    "autore": "Buronson e Tetsuo Hara",
+    "anno": "1983-1988",
+    "nota": "Manga e anime: in un mondo distrutto dall'atomica un maestro di arti marziali fa esplodere i prepotenti toccandoli."
+  },
+  {
+    "id": "miglio-verde",
+    "nome": "Il miglio verde",
+    "tipo": "libro",
+    "autore": "Stephen King",
+    "anno": "1996",
+    "nota": "Nel braccio della morte arriva un gigante buono che guarisce le persone con le mani."
   }
 ]
