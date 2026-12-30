@@ -1,13 +1,18 @@
-import { readdir, readFile, stat } from 'node:fs/promises';
-import { join, sep } from 'node:path';
+import { readdir, readFile } from 'node:fs/promises';
+import { join, relative, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 /** Link e immagini interni che non portano a un file o a un'ancora esistente. */
 export async function linkRotti(cartella, base) {
-  const file = (await readdir(cartella, { recursive: true })).filter((f) => f.endsWith('.html'));
+  // Elenco invece di stat(): Windows ignora le maiuscole, GitHub Pages no.
+  const tutti = (await readdir(cartella, { recursive: true, withFileTypes: true }))
+    .filter((f) => f.isFile())
+    .map((f) => relative(cartella, join(f.parentPath, f.name)).split(sep).join('/'));
+  const file = tutti.filter((f) => f.endsWith('.html'));
+  const percorsi = new Set(tutti.map((f) => `${base}/${f}`));
   const pagine = new Map();
   for (const f of file) {
-    const url = `${base}/${f.split(sep).join('/')}`.replace(/index\.html$/, '');
+    const url = `${base}/${f}`.replace(/index\.html$/, '');
     pagine.set(url, await readFile(join(cartella, f), 'utf8'));
   }
   const haAncora = (html, id) => html.includes(`id="${id}"`);
@@ -20,19 +25,11 @@ export async function linkRotti(cartella, base) {
       const ancora = decodeURIComponent(u.hash.slice(1));
       const ok = pagine.has(percorso)
         ? !ancora || haAncora(pagine.get(percorso), ancora)
-        : percorso.startsWith(`${base}/`) && (await eFile(join(cartella, percorso.slice(base.length))));
+        : percorsi.has(percorso);
       if (!ok) rotti.push(`${url} → ${link}`);
     }
   }
   return rotti;
-}
-
-async function eFile(percorso) {
-  try {
-    return (await stat(percorso)).isFile();
-  } catch {
-    return false;
-  }
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {

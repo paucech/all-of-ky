@@ -1,5 +1,7 @@
+import { ancora } from './testo.ts';
+
 /** Restituisce un messaggio per ogni incoerenza tra i contenuti. */
-export function controlla({ album, brani, capitoli, fonti, riferimenti }) {
+export function controlla({ album, brani, capitoli, fonti, riferimenti, pagine = [], feat = [], concerti = [] }) {
   const errori = [];
   const ids = (voci) => new Set(voci.map((v) => v.id));
   const idAlbum = ids(album);
@@ -9,9 +11,14 @@ export function controlla({ album, brani, capitoli, fonti, riferimenti }) {
     for (const id of usati) if (!noti.has(id)) errori.push(`${voce.id}: ${tipo} inesistente "${id}"`);
   };
 
-  for (const a of album) mancanti(a, 'fonte', a.data.fonti, idFonti);
+  for (const v of [...album, ...feat, ...concerti]) mancanti(v, 'fonte', v.data.fonti, idFonti);
+  for (const f of fonti) {
+    const parole = f.data.frase?.testo.split(/\s+/).length ?? 0;
+    if (parole > 14) errori.push(`${f.id}: frase di ${parole} parole, il massimo è 14`);
+  }
 
   const tracce = new Map();
+  const ancore = new Map();
   for (const b of brani) {
     const d = b.data;
     mancanti(b, 'album', [d.album], idAlbum);
@@ -19,17 +26,20 @@ export function controlla({ album, brani, capitoli, fonti, riferimenti }) {
     mancanti(b, 'riferimento', d.riferimenti, idRiferimenti);
     if (!d.fonti.length && !d.interpretazione)
       errori.push(`${b.id}: senza fonti serve "interpretazione: true"`);
+    if (!d.spotify && !d.ascolta) errori.push(`${b.id}: manca "spotify" o "ascolta"`);
+    const qui = `${d.album}#${ancora(b.id)}`;
+    if (ancore.has(qui)) errori.push(`${b.id}: stessa ancora di ${ancore.get(qui)}`);
+    else ancore.set(qui, b.id);
     const posto = `${d.album}, ${d.edizione}, traccia ${d.traccia}`;
     if (tracce.has(posto)) errori.push(`${b.id}: stesso posto di ${tracce.get(posto)} (${posto})`);
     else tracce.set(posto, b.id);
   }
 
   const urlFonti = new Set(fonti.map((f) => senzaMinuto(f.data.url)));
-  for (const c of capitoli) {
+  for (const c of [...capitoli, ...pagine]) {
     const note = new Map([...c.body.matchAll(/^\[\^([^\]]+)\]:(.*)$/gm)].map((m) => [m[1], m[2]]));
-    const richiami = new Set([...c.body.matchAll(/\[\^([^\]]+)\](?!:)/g)].map((m) => m[1]));
+    const richiami = new Set([...c.body.matchAll(/^\[\^[^\]]+\]:|\[\^([^\]]+)\]/gm)].map((m) => m[1]).filter(Boolean));
     for (const e of new Set([...note.keys(), ...richiami])) {
-      // Più capitoli stanno nella stessa pagina: senza prefisso gli ancoraggi coincidono.
       if (!e.startsWith(`${c.id}-`)) errori.push(`${c.id}: la nota [^${e}] deve iniziare con "${c.id}-"`);
       if (!note.has(e)) errori.push(`${c.id}: nota [^${e}] richiamata ma non scritta`);
       if (!richiami.has(e)) errori.push(`${c.id}: nota [^${e}] scritta ma mai richiamata`);

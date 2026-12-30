@@ -4,7 +4,7 @@ import { controlla } from '../src/lib/controlli.mjs';
 
 const fonte = { id: 'doc-1', data: { url: 'https://youtu.be/YHLgpc1mESM' } };
 const brano = (id, extra = {}) => ({ id, body: '', data: {
-  album: 'the-globe', edizione: 'originale', traccia: 1,
+  album: 'the-globe', edizione: 'originale', traccia: 1, spotify: 'x',
   riferimenti: [], fonti: ['doc-1'], interpretazione: false, ...extra } });
 const capitolo = (body) => ({ id: '01-massafra', body, data: {} });
 const prova = (x) => controlla({ album: [{ id: 'the-globe', data: { fonti: [] } }], brani: [], capitoli: [], fonti: [fonte], riferimenti: [], ...x });
@@ -34,3 +34,22 @@ test('etichetta senza il nome del capitolo', () => unErrore(prova({ capitoli: [c
   'Testo.[^1]\n\n[^1]: [Documentario](https://youtu.be/YHLgpc1mESM)')] }), '01-massafra', '[^1]'));
 test('nota richiamata ma non scritta', () => unErrore(prova({ capitoli: [capitolo(
   'Testo.[^01-massafra-1]')] }), '01-massafra', '[^01-massafra-1]'));
+test('richiamo seguito da due punti', () => assert.deepEqual(prova({ capitoli: [capitolo(
+  'Ecco[^01-massafra-1]: testo.\n\n[^01-massafra-1]: [Doc](https://youtu.be/YHLgpc1mESM)')] }), []));
+test('stessa ancora nello stesso album', () => unErrore(prova({ brani: [
+  brano('the-globe/01-hybris'), brano('the-globe/02-hybris', { traccia: 2 })] }), '01-hybris', '02-hybris'));
+test('brano senza alcun link di ascolto', () => {
+  unErrore(prova({ brani: [brano('a', { spotify: undefined })] }), 'a', 'ascolta');
+  assert.deepEqual(prova({ brani: [brano('a', { spotify: undefined, ascolta: 'https://music.apple.com/x' })] }), []);
+});
+test('frase di 15 parole', () => {
+  const con = (n) => prova({ fonti: [{ ...fonte, data: { ...fonte.data, frase: { testo: 'a '.repeat(n).trim() } } }] });
+  unErrore(con(15), 'doc-1', '15 parole');
+  assert.deepEqual(con(14), []);
+});
+test('le pagine hanno gli stessi controlli dei capitoli', () => unErrore(prova({ pagine: [{ id: 'premi-e-tour', data: {},
+  body: 'Testo.[^premi-e-tour-1]' }] }), 'premi-e-tour'));
+test('fonte inesistente in un feat', () => unErrore(
+  prova({ feat: [{ id: 'cvlt', data: { fonti: ['x'] } }] }), 'cvlt', '"x"'));
+test('fonte inesistente in un concerto', () => unErrore(
+  prova({ concerti: [{ id: 'roma', data: { fonti: ['x'] } }] }), 'roma', '"x"'));
