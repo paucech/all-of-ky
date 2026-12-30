@@ -6,7 +6,8 @@
     "data": "2026-01-14",
     "url": "https://www.youtube.com/watch?v=YHLgpc1mESM",
     "consultata": "2026-12-30",
-    "tipo": "documentario"
+    "tipo": "documentario",
+    "sintesi": "Il documentario ufficiale, prima parte. Parlano soprattutto gli amici e chi lavora con lui: la bancarella del padre, i contest, i Saints Mob, il post che fa esplodere Grammelot, fino ai tre Fabrique esauriti."
   },
   {
     "id": "doc-2",
@@ -15,7 +16,8 @@
     "data": "2026-02-04",
     "url": "https://www.youtube.com/watch?v=nlwMgfnFtto",
     "consultata": "2026-12-30",
-    "tipo": "documentario"
+    "tipo": "documentario",
+    "sintesi": "La seconda parte segue la lavorazione di Anche gli eroi muoiono: il blocco dei primi mesi, New York, la scelta degli ospiti, lo scatto nella bara. E il motivo per cui resta a Massafra."
   },
   {
     "id": "wikipedia",
@@ -33,7 +35,8 @@
     "data": "2022-11-23",
     "url": "https://billboard.it/interviste/kid-yugi-intervista/2022/11/2397609/",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Una delle prime interviste, cinque giorni dopo l'uscita di The Globe. La scuola, l'università mollata, il teatro di Shakespeare e un disco che si è pagato da solo."
   },
   {
     "id": "allmusic-globe",
@@ -60,7 +63,11 @@
     "data": "2023-11-20",
     "url": "https://billboard.it/top-story/kid-yugi-nerissima-serpe-tony-boy-artie-5ive-intervista/2023/11/20142465/",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Con Nerissima Serpe, Tony Boy e Artie 5ive, per la copertina di Billboard. Racconta la famiglia, l'adolescenza irrequieta e il chiodo fisso per la morte.",
+    "frase": {
+      "testo": "I veri ricchi li ho visti a Milano."
+    }
   },
   {
     "id": "rollingstone-2024",
@@ -70,7 +77,8 @@
     "data": "2024-03-01",
     "url": "https://www.rollingstone.it/musica/interviste-musica/kid-yugi-e-il-gran-ballo-di-satana-dentro-lilva-di-taranto/872841/",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Il giorno dei Nomi del diavolo. Si parla dell'Ilva, del nonno che gli regalò Delitto e castigo e di che cosa cambia tra Milano e Massafra."
   },
   {
     "id": "rockol-2024",
@@ -79,7 +87,11 @@
     "data": "2024-03-01",
     "url": "https://www.rockol.it/news-742834/kid-yugi-faccio-rap-perche-ho-paura-di-non-lasciare-niente-intervista",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Da dove viene il titolo dei Nomi del diavolo, le canzoni d'amore, il cugino di Torino che gli fece sentire Marracash.",
+    "frase": {
+      "testo": "L'hip hop è l'amore della mia vita."
+    }
   },
   {
     "id": "billboard-2024",
@@ -89,7 +101,11 @@
     "data": "2024-03-01",
     "url": "https://billboard.it/interviste/kid-yugi-i-nomi-del-diavolo-nuovo-album-intervista/2024/03/01155134/",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Il Signore delle mosche come punto di partenza, un anno e mezzo di scrittura e la disillusione su soldi e successo.",
+    "frase": {
+      "testo": "Io di mio sono una persona abbastanza timida."
+    }
   },
   {
     "id": "ansa-2024",
@@ -146,7 +162,8 @@
     "data": "2024-12-09",
     "url": "https://outpump.com/kid-yugi-ci-racconta-la-deluxe-e-la-collaborazione-con-jd/",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Per l'uscita di Tutti i nomi del diavolo. Risponde a chi lo considera un prodotto dell'industria, spiega il rapporto difficile con la fama e annuncia una pausa."
   },
   {
     "id": "rebelmag-2024",
@@ -221,7 +238,11 @@
     "data": "2026-01-28",
     "url": "https://billboard.it/top-story/kid-yugi-anche-gli-eroi-muoiono/2026/01/28202067/",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "La presentazione di Anche gli eroi muoiono: la finta meritocrazia, i CCCP, le aspettative degli altri.",
+    "frase": {
+      "testo": "The Globe l'ho scritto che ero un emerito sconosciuto."
+    }
   },
   {
     "id": "buonasera24",
@@ -241,7 +262,11 @@
     "data": "2026-01-31",
     "url": "https://www.ilfoglio.it/musica/2026/01/31/news/kid-yugi-il-paradosso-del-rapper-che-voleva-essere-nessuno-8595589/",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Il funerale del personaggio, Pavese e Dostoevskij, i monaci esorcisti che gli scrivono. Su Sanremo dice di non averlo capito.",
+    "frase": {
+      "testo": "La strada è il luogo più ipocrita che io abbia mai visto."
+    }
   },
   {
     "id": "alanews-bsmt",
@@ -332,7 +357,8 @@
     "data": "2026-03-16",
     "url": "https://www.youtube.com/watch?v=mUxE7pDD9_g",
     "consultata": "2026-12-30",
-    "tipo": "podcast"
+    "tipo": "podcast",
+    "sintesi": "Quasi un'ora e mezza con Gianluca Gazzoli, e c'è quasi tutto: il primo nome d'arte, la bancarella, The Globe, il Fi Fest, l'Ilva vista dal balcone."
   },
   {
     "id": "ilpost-ilva",
@@ -359,7 +385,8 @@
     "data": "2024-03-26",
     "url": "https://www.youtube.com/watch?v=oSn0cT-Do-M",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Davanti a un pubblico, tre settimane dopo I nomi del diavolo. Racconta il disco brano per brano, la piazzetta, le medie e il compagno che mise Guè sulla lavagna."
   },
   {
     "id": "takeaway-2023",
@@ -368,7 +395,8 @@
     "data": "2023-07-16",
     "url": "https://www.youtube.com/watch?v=SG5V5mTMZaA",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "A tavola con Noyz Narcos. I concerti pagati con una birra calda, Renato Zero in pullman a otto anni, la provincia, e la storia dell'elefante e della capra."
   },
   {
     "id": "gq-2026",
@@ -377,7 +405,8 @@
     "data": "2026-01-27",
     "url": "https://www.youtube.com/watch?v=F-uqRBs-u1o",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Risponde alle domande di GQ nella settimana del terzo disco. Rino Gaetano in casa e i lutti che spiegano perché scrive tanto della morte."
   },
   {
     "id": "bestat-2017",
@@ -395,7 +424,8 @@
     "data": "2024-12-07",
     "url": "https://www.youtube.com/watch?v=_uCHIRaLuQk",
     "consultata": "2026-12-30",
-    "tipo": "podcast"
+    "tipo": "podcast",
+    "sintesi": "Qui Yugi non c'è. Ginko e Ill Santo, gli amici della crew, raccontano i contest, i primi concerti e come si sono divisi i compiti."
   },
   {
     "id": "esse-berry-2026",
@@ -404,7 +434,8 @@
     "data": "2026-12-25",
     "url": "https://www.youtube.com/watch?v=gm_GKaZ0k4s",
     "consultata": "2026-12-30",
-    "tipo": "documentario"
+    "tipo": "documentario",
+    "sintesi": "Berry ricostruisce tutta la storia con gli amici, Damir Ivic e Gianluca Muto. Yugi compare solo in spezzoni di altre interviste."
   },
   {
     "id": "genius-saintsmob",
@@ -467,7 +498,8 @@
     "data": "2024-09-30",
     "url": "https://www.youtube.com/watch?v=wbphtfPwS18",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Parlano Ciro Buccolieri di Thaurus, Junior K e Lorenzo Prestia: il link arrivato da un amico, la telefonata all'etichetta, la fatica per trovare una base a Lucifero."
   },
   {
     "id": "grammelot-video",
@@ -512,7 +544,8 @@
     "data": "2024-12-12",
     "url": "https://www.youtube.com/watch?v=Po4YQM-5rQs",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Intervista a Tony Boy. Nel suo ricordo DEM nasce a due, lui e Yugi, e Artie 5ive arriva dopo."
   },
   {
     "id": "spigola-2023",
@@ -521,7 +554,8 @@
     "data": "2023-10-20",
     "url": "https://www.youtube.com/watch?v=NfhrB21FKBo",
     "consultata": "2026-12-30",
-    "tipo": "podcast"
+    "tipo": "podcast",
+    "sintesi": "Ciro Buccolieri racconta come trovò Yugi: guardò un video e dieci minuti dopo era già al telefono."
   },
   {
     "id": "realtalk-2023",
@@ -548,7 +582,8 @@
     "data": "2023-11-25",
     "url": "https://billboard.it/interviste/night-skinny-intervista/2023/11/25143192/",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Intervista a Night Skinny, che parla anche dei tre giorni in cui hanno fatto Quarto di bue."
   },
   {
     "id": "quotidiano-cammelli",
@@ -665,7 +700,8 @@
     "data": "2023-11-24",
     "url": "https://www.rockol.it/news-740820/nerissima-serpe-rap-crudo-che-arriva-dalla-campagna-intervista",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Intervista a Nerissima Serpe. Di Yugi, Tony Boy e Artie 5ive dice che erano amici prima che colleghi."
   },
   {
     "id": "allmusic-preordini",
@@ -800,7 +836,8 @@
     "data": "2024-05-04",
     "url": "https://www.lacasadelrap.com/2024/05/04/kid-yugi-64-bars-intervista/",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Tutta sulle 64 barre da censura: il testo e la base nati insieme in studio, la quartina più difficile, l'intesa con Depha Beat."
   },
   {
     "id": "ondarock-2024",
@@ -863,7 +900,8 @@
     "data": "2026-01-27",
     "url": "https://www.ilfattoquotidiano.it/2026/01/27/mi-metto-in-una-bara-per-esorcizzare-le-aspettative-nei-miei-confronti-ora-la-gente-mi-considera-un-supereroe-ma-non-sono-gesu-cristo-parla-kid-yugi/8270902/",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "La bara in copertina, il coltello, Davide e Golia, e perché nei testi mette Craxi e Andreotti invece dei politici di oggi."
   },
   {
     "id": "rapteratura-eroi",
@@ -1214,7 +1252,8 @@
     "data": "2026-01-28",
     "url": "https://www.rollingstone.it/musica/storie-musica/kid-yugi-anche-gli-eroi-muoiono-e-anche-i-rapper-ascoltano-i-cccp/1017936/",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Dalla conferenza stampa di Anche gli eroi muoiono: Ferretti che apre il disco, Guccini ascoltato mentre scriveva, Pirandello citato a memoria."
   },
   {
     "id": "allmusic-64terrore",
@@ -1277,7 +1316,8 @@
     "data": "2025-09-17",
     "url": "https://tg24.sky.it/spettacolo/musica/2025/09/17/ernia-per-soldi-e-per-amore-album",
     "consultata": "2026-12-30",
-    "tipo": "intervista"
+    "tipo": "intervista",
+    "sintesi": "Intervista a Ernia. Spiega come Yugi è finito su Fellini: aveva due proposte da fargli, e la scelta l'ha stupito."
   },
   {
     "id": "rockol-geolier",
@@ -1293,6 +1333,62 @@
     "testata": "Rapologia",
     "data": "2026-10-09",
     "url": "https://www.rapologia.it/ty1-kid-yugi-marracash-kopi-luwak-testo/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fai-scala",
+    "titolo": "Santuario Madonna della Scala",
+    "testata": "FAI, I Luoghi del Cuore",
+    "url": "https://fondoambiente.it/luoghi/santuario-madonna-della-scala",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fai-candelora",
+    "titolo": "Chiesa rupestre della Candelora",
+    "testata": "FAI, I Luoghi del Cuore",
+    "url": "https://fondoambiente.it/luoghi/chiesa-rupestre-della-candelora",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "italia-massafra",
+    "titolo": "Massafra",
+    "testata": "Italia.it",
+    "url": "https://www.italia.it/it/puglia/massafra",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "newsic-intervista-2026",
+    "titolo": "Da Dostoevskij a Guccini, gli eroi comuni di Francesco",
+    "testata": "Newsic",
+    "data": "2026-01-29",
+    "url": "https://www.newsic.it/intervista-kid-yugi-da-dostoevskij-a-guccini-gli-eroi-comuni-di-francesco/",
+    "consultata": "2026-12-30",
+    "tipo": "intervista",
+    "sintesi": "L'eroe che diventa un uomo comune, il rumore delle macchine e quello degli uomini, i libri che legge meno di quanto vorrebbe.",
+    "frase": {
+      "testo": "Combattere non è un atto eroico, è una condizione umana."
+    }
+  },
+  {
+    "id": "growing-up-italian-2025",
+    "titolo": "Kid Yugi talks about his young music career, Massafra and Growing Up Italian",
+    "testata": "Growing Up Italian su YouTube",
+    "data": "2025-03-29",
+    "url": "https://www.youtube.com/watch?v=6-NZLlCUemE",
+    "consultata": "2026-12-30",
+    "tipo": "podcast",
+    "sintesi": "In inglese, ospite di un podcast americano insieme a Ciro Buccolieri. Massafra spiegata a chi non sa dov'è, e il mercato con il padre."
+  },
+  {
+    "id": "quotidianosud-processo",
+    "titolo": "Ex Ilva, le prime svolte del processo a Potenza",
+    "testata": "Il Quotidiano del Sud",
+    "data": "2026-05-23",
+    "url": "https://www.quotidianodelsud.it/basilicata/potenza/cronache/giudiziaria/2026/05/23/ex-ilva-vendola-fuori-dal-processo-ambiente-svenduto",
     "consultata": "2026-12-30",
     "tipo": "articolo"
   }

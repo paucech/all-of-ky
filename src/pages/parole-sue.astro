@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import { caricaContenuti } from '../lib/contenuti';
+import { dataEstesa } from '../lib/testo';
+
+const { fonti } = await caricaContenuti();
+const voci = fonti
+  .filter((f) => ['documentario', 'intervista', 'podcast'].includes(f.data.tipo))
+  .sort((a, b) => (b.data.data ?? '').localeCompare(a.data.data ?? ''));
+---
+<Base titolo="Parole sue">
+  <h1>Parole sue</h1>
+  <p>Interviste, podcast e documentari, dal più recente. In qualcuno parla chi lavora con lui, e lo diciamo.</p>
+  {voci.map(({ id, data: f }) => (
+    <article id={id}>
+      <h2><a href={f.url}>{f.titolo}</a></h2>
+      <p>{f.testata}{f.data && `, ${dataEstesa(f.data)}`}</p>
+      <p>{f.sintesi}</p>
+      {f.frase && <blockquote>{f.frase.testo}{f.frase.minuto && ` (${f.frase.minuto})`}</blockquote>}
+    </article>
+  ))}
+</Base>

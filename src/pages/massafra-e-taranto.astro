@@ -1,0 +1,13 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { caricaContenuti } from '../lib/contenuti';
+
+const { pagine } = await caricaContenuti();
+const pagina = pagine.find((p) => p.id === 'massafra-e-taranto')!;
+const { Content } = await render(pagina);
+---
+<Base titolo={pagina.data.titolo}>
+  <h1>{pagina.data.titolo}</h1>
+  <Content />
+</Base>
