@@ -1,5 +1,6 @@
 ---
 import { render, type CollectionEntry } from 'astro:content';
+import Fonti from './Fonti.astro';
 import { ancora, dataEstesa } from '../lib/testo';
 
 interface Props {
@@ -43,11 +44,7 @@ const sito = new URL(b.testo).hostname.includes('genius') ? 'Genius' : 'Musixmat
   {usate.length > 0 && (
     <>
       <h4>Fonti</h4>
-      <ul>
-        {usate.map(({ data: f }) => (
-          <li><a href={f.url}>{f.titolo}</a>, {f.testata}{f.data && `, ${dataEstesa(f.data)}`}</li>
-        ))}
-      </ul>
+      <Fonti fonti={usate} />
     </>
   )}
 </article>

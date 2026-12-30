@@ -1,1 +1,334 @@
-[]
+[
+  {
+    "id": "globe-theatre",
+    "nome": "Globe Theatre",
+    "tipo": "teatro",
+    "anno": "1599",
+    "nota": "Il teatro londinese della compagnia di Shakespeare. Era scoperto al centro, con il pubblico in piedi attorno al palco."
+  },
+  {
+    "id": "hybris",
+    "nome": "Hybris",
+    "tipo": "mito",
+    "nota": "Nella tragedia greca è la superbia di chi oltrepassa i limiti degli uomini. Di solito attira la punizione degli dèi."
+  },
+  {
+    "id": "grandi-antichi",
+    "nome": "I Grandi Antichi",
+    "tipo": "libro",
+    "autore": "H.P. Lovecraft",
+    "anno": "anni Venti e Trenta",
+    "nota": "Divinità mostruose, più vecchie del genere umano, inventate da Lovecraft. La più famosa è Cthulhu, dal volto pieno di tentacoli."
+  },
+  {
+    "id": "kintsugi",
+    "nome": "Kintsugi",
+    "tipo": "arte",
+    "nota": "Tecnica giapponese per riparare la ceramica rotta con lacca e polvere d'oro. La crepa resta in vista."
+  },
+  {
+    "id": "lodio",
+    "nome": "L'odio",
+    "tipo": "film",
+    "autore": "Mathieu Kassovitz",
+    "anno": "1995",
+    "nota": "Ventiquattr'ore di tre ragazzi della periferia di Parigi dopo una notte di scontri con la polizia."
+  },
+  {
+    "id": "austerlitz-waterloo",
+    "nome": "Austerlitz e Waterloo",
+    "tipo": "storia",
+    "anno": "1805 e 1815",
+    "nota": "La vittoria più celebre di Napoleone e la sconfitta che chiuse la sua carriera."
+  },
+  {
+    "id": "kabuki",
+    "nome": "Kabuki",
+    "tipo": "teatro",
+    "nota": "Teatro giapponese nato nel Seicento, con trucco pesante, costumi vistosi e recitazione molto stilizzata."
+  },
+  {
+    "id": "arancia-meccanica",
+    "nome": "Arancia meccanica",
+    "tipo": "libro",
+    "autore": "Anthony Burgess",
+    "anno": "1962",
+    "nota": "La storia di Alex e dei suoi \"drughi\", violenti per gioco. Kubrick ne ha tratto il film del 1971."
+  },
+  {
+    "id": "sfinge",
+    "nome": "L'enigma della Sfinge",
+    "tipo": "mito",
+    "nota": "Il mostro che uccideva chi non risolveva il suo indovinello. Edipo rispose \"l'uomo\" e la sconfisse."
+  },
+  {
+    "id": "enigma",
+    "nome": "Enigma",
+    "tipo": "storia",
+    "nota": "La macchina con cui i tedeschi cifravano i messaggi nella Seconda guerra mondiale. Alan Turing fu tra i matematici che la violarono."
+  },
+  {
+    "id": "dylan-nobel",
+    "nome": "Il Nobel a Bob Dylan",
+    "tipo": "musica",
+    "anno": "2016",
+    "nota": "Dylan è stato il primo cantautore a vincere il Nobel per la letteratura."
+  },
+  {
+    "id": "gimmick",
+    "nome": "Gimmick",
+    "tipo": "altro",
+    "nota": "Nel wrestling è il personaggio assegnato a un lottatore: nome, costume, carattere."
+  },
+  {
+    "id": "balla-coi-lupi",
+    "nome": "Balla coi lupi",
+    "tipo": "film",
+    "autore": "Kevin Costner",
+    "anno": "1990",
+    "nota": "Un tenente nordista si avvicina a una tribù Lakota e finisce per cambiare parte."
+  },
+  {
+    "id": "springfield",
+    "nome": "Springfield",
+    "tipo": "altro",
+    "autore": "Matt Groening",
+    "anno": "1989",
+    "nota": "La città dei Simpson, cresciuta attorno a una centrale nucleare gestita male."
+  },
+  {
+    "id": "grammelot",
+    "nome": "Grammelot",
+    "tipo": "teatro",
+    "nota": "Recitare con suoni che imitano una lingua senza dire parole vere. In Italia lo ha reso famoso Dario Fo con Mistero buffo."
+  },
+  {
+    "id": "zanni",
+    "nome": "Gli zanni",
+    "tipo": "teatro",
+    "nota": "I servi della commedia dell'arte, affamati e imbroglioni. Arlecchino viene da lì."
+  },
+  {
+    "id": "gummo",
+    "nome": "Gummo",
+    "tipo": "film",
+    "autore": "Harmony Korine",
+    "anno": "1997",
+    "nota": "Frammenti di vita in una cittadina dell'Ohio devastata da un tornado. Il bambino che mangia spaghetti nella vasca è la sua scena più nota."
+  },
+  {
+    "id": "futurismo",
+    "nome": "Futurismo",
+    "tipo": "arte",
+    "autore": "Filippo Tommaso Marinetti",
+    "anno": "1909",
+    "nota": "Avanguardia italiana innamorata di velocità, macchine e rumore."
+  },
+  {
+    "id": "macbeth",
+    "nome": "Macbeth",
+    "tipo": "teatro",
+    "autore": "William Shakespeare",
+    "anno": "circa 1606",
+    "nota": "Lady Macbeth spinge il marito a uccidere il re, poi non riesce più a togliersi il sangue dalle mani."
+  },
+  {
+    "id": "lilith",
+    "nome": "Lilith",
+    "tipo": "mito",
+    "nota": "Demone di origine mesopotamica. Nella tradizione ebraica diventa la prima moglie di Adamo, quella che rifiuta di obbedirgli."
+  },
+  {
+    "id": "vangelo-giovanni",
+    "nome": "Vangelo di Giovanni",
+    "tipo": "libro",
+    "nota": "Si apre con il Verbo, la parola di Dio, che si fa uomo."
+  },
+  {
+    "id": "sturm-und-drang",
+    "nome": "Sturm und Drang",
+    "tipo": "libro",
+    "anno": "anni Settanta del Settecento",
+    "nota": "\"Tempesta e impeto\": movimento di giovani scrittori tedeschi, tra cui Goethe e Schiller, che mettevano il sentimento sopra le regole. Prepara il Romanticismo."
+  },
+  {
+    "id": "marx-oppio",
+    "nome": "L'oppio dei popoli",
+    "tipo": "libro",
+    "autore": "Karl Marx",
+    "anno": "1844",
+    "nota": "La formula con cui Marx descrive la religione: sollievo per chi soffre e insieme anestetico."
+  },
+  {
+    "id": "lebowski",
+    "nome": "Il grande Lebowski",
+    "tipo": "film",
+    "autore": "Joel ed Ethan Coen",
+    "anno": "1998",
+    "nota": "Un nullafacente di Los Angeles viene scambiato per un milionario e trascinato in un rapimento."
+  },
+  {
+    "id": "mishima",
+    "nome": "Yukio Mishima",
+    "tipo": "storia",
+    "nota": "Scrittore giapponese. Nel 1970 si uccise con il rito dei samurai dopo aver occupato una base militare a Tokyo."
+  },
+  {
+    "id": "wu-tang",
+    "nome": "Wu-Tang Clan",
+    "tipo": "musica",
+    "anno": "dal 1992",
+    "nota": "Collettivo rap di New York, crudo e pieno di citazioni dai film di kung fu."
+  },
+  {
+    "id": "re-lear",
+    "nome": "Re Lear",
+    "tipo": "teatro",
+    "autore": "William Shakespeare",
+    "anno": "circa 1606",
+    "nota": "Un vecchio re divide il regno tra le figlie che lo adulano e caccia l'unica sincera. Perde tutto, anche la ragione."
+  },
+  {
+    "id": "gogol-cappotto",
+    "nome": "Il cappotto",
+    "tipo": "libro",
+    "autore": "Nikolaj Gogol'",
+    "anno": "1842",
+    "nota": "Un impiegato povero risparmia per un cappotto nuovo e glielo rubano subito. È uno dei racconti fondativi della letteratura russa moderna."
+  },
+  {
+    "id": "deus-ex-machina",
+    "nome": "Deus ex machina",
+    "tipo": "teatro",
+    "nota": "Nel teatro greco, il dio calato in scena con una macchina per risolvere la trama all'ultimo."
+  },
+  {
+    "id": "giro-del-mondo",
+    "nome": "Il giro del mondo in ottanta giorni",
+    "tipo": "libro",
+    "autore": "Jules Verne",
+    "anno": "1872",
+    "nota": "Phileas Fogg scommette di circumnavigare la Terra in meno di tre mesi."
+  },
+  {
+    "id": "cronenberg",
+    "nome": "Il cinema di David Cronenberg",
+    "tipo": "film",
+    "autore": "David Cronenberg",
+    "nota": "Horror in cui la minaccia viene dal corpo, che si ammala, muta e si deforma."
+  },
+  {
+    "id": "akira",
+    "nome": "Akira",
+    "tipo": "altro",
+    "autore": "Katsuhiro Ōtomo",
+    "anno": "1982",
+    "nota": "Manga e poi film: in una Tokyo del futuro un ragazzo acquista poteri telecinetici che non controlla."
+  },
+  {
+    "id": "living-theatre",
+    "nome": "Paradise Now",
+    "tipo": "teatro",
+    "autore": "Julian Beck e Judith Malina",
+    "anno": "1968",
+    "nota": "Spettacolo del Living Theatre in cui gli attori scendevano tra il pubblico e lo invitavano a fare la rivoluzione."
+  },
+  {
+    "id": "saul",
+    "nome": "Saul",
+    "tipo": "libro",
+    "nota": "Il primo re di Israele nella Bibbia. Perde il favore di Dio e muore in battaglia."
+  },
+  {
+    "id": "parche",
+    "nome": "Le Parche",
+    "tipo": "mito",
+    "nota": "Le tre dee romane del destino. Filano la vita di ciascuno e decidono quando tagliare il filo."
+  },
+  {
+    "id": "petit",
+    "nome": "Philippe Petit",
+    "tipo": "storia",
+    "nota": "Funambolo francese. Nel 1974 camminò su un cavo teso tra le Torri Gemelle."
+  },
+  {
+    "id": "fellini-circo",
+    "nome": "Il circo di Fellini",
+    "tipo": "film",
+    "autore": "Federico Fellini",
+    "anno": "1954-1970",
+    "nota": "Clown e artisti girovaghi tornano in tutto il suo cinema, da La strada a I clowns."
+  },
+  {
+    "id": "grand-guignol",
+    "nome": "Grand Guignol",
+    "tipo": "teatro",
+    "anno": "1897",
+    "nota": "Teatro di Parigi specializzato in brevi spettacoli dell'orrore, con sangue finto e delitti in scena."
+  },
+  {
+    "id": "ritorno-al-futuro",
+    "nome": "Ritorno al futuro",
+    "tipo": "film",
+    "autore": "Robert Zemeckis",
+    "anno": "1985",
+    "nota": "Un ragazzo degli anni Ottanta finisce nel 1955 e suona il rock a un ballo scolastico che non è pronto a sentirlo."
+  },
+  {
+    "id": "nuovo-cinema-paradiso",
+    "nome": "Nuovo Cinema Paradiso",
+    "tipo": "film",
+    "autore": "Giuseppe Tornatore",
+    "anno": "1988",
+    "nota": "L'amicizia tra un bambino siciliano e il proiezionista del cinema del paese."
+  },
+  {
+    "id": "american-beauty",
+    "nome": "American Beauty",
+    "tipo": "film",
+    "autore": "Sam Mendes",
+    "anno": "1999",
+    "nota": "La crisi di una famiglia borghese americana, con un ragazzo che filma la bellezza nelle cose qualunque."
+  },
+  {
+    "id": "truman-show",
+    "nome": "The Truman Show",
+    "tipo": "film",
+    "autore": "Peter Weir",
+    "anno": "1998",
+    "nota": "Un uomo scopre che la sua vita è un programma televisivo e tutti gli altri sono attori."
+  },
+  {
+    "id": "entanglement",
+    "nome": "Entanglement",
+    "tipo": "altro",
+    "nota": "In fisica quantistica, il legame tra due particelle che resta anche a grande distanza."
+  },
+  {
+    "id": "pistola-cechov",
+    "nome": "La pistola di Čechov",
+    "tipo": "teatro",
+    "autore": "Anton Čechov",
+    "nota": "Regola di scrittura: se in scena c'è un'arma, prima o poi deve sparare. Quello che non serve va tolto."
+  },
+  {
+    "id": "occam",
+    "nome": "Il rasoio di Occam",
+    "tipo": "altro",
+    "nota": "Tra due spiegazioni, partire dalla più semplice. Prende il nome da un frate inglese del Trecento."
+  },
+  {
+    "id": "dubliners",
+    "nome": "Gente di Dublino",
+    "tipo": "libro",
+    "autore": "James Joyce",
+    "anno": "1914",
+    "nota": "Quindici racconti di vite bloccate nella stessa città."
+  },
+  {
+    "id": "neorealismo",
+    "nome": "Neorealismo",
+    "tipo": "film",
+    "nota": "Il cinema italiano del dopoguerra girato per strada, spesso con attori non professionisti."
+  }
+]

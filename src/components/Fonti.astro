@@ -1,0 +1,14 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { dataEstesa } from '../lib/testo';
+
+interface Props {
+  fonti: CollectionEntry<'fonti'>[];
+}
+const { fonti } = Astro.props;
+---
+<ul>
+  {fonti.map(({ data: f }) => (
+    <li><a href={f.url}>{f.titolo}</a>, {f.testata}{f.data && `, ${dataEstesa(f.data)}`}</li>
+  ))}
+</ul>
