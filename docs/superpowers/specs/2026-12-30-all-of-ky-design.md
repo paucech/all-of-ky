@@ -26,7 +26,7 @@ Testi completi delle canzoni, versione inglese, commenti, account, newsletter, p
 | Pagina | Indirizzo | Contenuto |
 |---|---|---|
 | Home | `/` | Chi è, in breve, e ingressi alle sezioni |
-| Storia | `/storia/` | Racconto a capitoli con timeline laterale |
+| Storia | `/storia/` | Indice dei capitoli con la timeline completa; ogni capitolo ha la sua pagina, per esempio `/storia/massafra/` **[deciso, 30 dicembre 2026]** |
 | Musica | `/musica/` | Tutto il catalogo in ordine di uscita |
 | The Globe | `/musica/the-globe/` | 12 tracce (2022) |
 | Quarto di bue | `/musica/quarto-di-bue/` | 7 tracce (2023) |

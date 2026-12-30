@@ -1,0 +1,37 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { caricaContenuti } from '../../lib/contenuti';
+import { ancora } from '../../lib/testo';
+
+export async function getStaticPaths() {
+  const { capitoli } = await caricaContenuti();
+  capitoli.sort((a, b) => a.data.ordine - b.data.ordine);
+  return capitoli.map((c, i) => ({
+    params: { capitolo: ancora(c.id) },
+    props: { capitolo: c, precedente: capitoli[i - 1], successivo: capitoli[i + 1] },
+  }));
+}
+const { capitolo, precedente, successivo } = Astro.props;
+const { titolo, periodo, eventi } = capitolo.data;
+const { Content } = await render(capitolo);
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<Base titolo={titolo}>
+  <h1>{titolo}</h1>
+  <p>{periodo}</p>
+  <details>
+    <summary>Le date del capitolo</summary>
+    <ul>
+      {eventi.map((e) => <li>{e.data}: {e.testo}</li>)}
+    </ul>
+  </details>
+  <Content />
+  <nav aria-label="Capitoli">
+    <ul>
+      {precedente && <li>Capitolo precedente: <a href={`${base}storia/${ancora(precedente.id)}/`}>{precedente.data.titolo}</a></li>}
+      {successivo && <li>Capitolo successivo: <a href={`${base}storia/${ancora(successivo.id)}/`}>{successivo.data.titolo}</a></li>}
+      <li><a href={`${base}storia/`}>Tutta la storia</a></li>
+    </ul>
+  </nav>
+</Base>

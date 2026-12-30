@@ -28,7 +28,7 @@ Anni dopo toccherà a lui. Dopo una serata in discoteca, in un paesino del Sud, 
 
 Per capire quella voce che si rompe bisogna sapere da dove era partito il pullman.
 
-### Il contorno di qualcosa
+## Il contorno di qualcosa
 
 Nelle guide turistiche Massafra è un posto bellissimo. Attorno si aprono le gravine, che sono canyon scavati nella roccia. Ci sono un castello, una trentina di chiese rupestri e un carnevale antico con i carri.[^01-massafra-guida]
 
@@ -38,7 +38,7 @@ La noia, forse, si sopporta. Quello che lui non sopportava era l'ignoranza porta
 
 Uno degli amici che nel documentario raccontano quegli anni la mette in un altro modo. Dice che la provincia ti accorcia gli orizzonti, e che tra loro del futuro non si parlava. Non riuscivano nemmeno a immaginarselo.[^01-massafra-provincia]
 
-### Il sabato sera, la pizza e un film
+## Il sabato sera, la pizza e un film
 
 Il padre, Davide, ha una bancarella al mercato e vende intimo. La madre fa l'infermiera in ospedale. Una famiglia molto umile, dice lui, senza farne un dramma.[^01-massafra-padre] Gli amici avevano i genitori in campagna o all'Ilva, stavano tutti più o meno allo stesso modo, e per vedere dei ricchi veri ha dovuto aspettare Milano.[^01-massafra-famiglia]
 
@@ -50,7 +50,7 @@ Il primo concerto della sua vita è stato Renato Zero, che per il padre è il nu
 
 Di quello che fa lui con la musica, invece, in casa non si è mai parlato. I suoi non l'hanno spinto e non l'hanno ostacolato: vivi e lascia vivere. Con quello che c'è nei testi, preferirebbe quasi che non lo ascoltassero. Il padre però non si perde un pezzo e, dice Francesco, capisce tutto.[^01-massafra-genitori] Oggi i clienti si presentano alla bancarella a chiedere un video di saluti per un figlio o un nipote, e Francesco torna a casa con quindici saluti da registrare.[^01-massafra-padre]
 
-### Sembrava un analfabeta
+## Sembrava un analfabeta
 
 Francesco cominciò la scuola un anno prima del dovuto, grazie a un pianto. All'asilo era amico di quelli più grandi, e quando loro finirono e passarono alle elementari lui si mise a piangere. La madre pensò che a quel punto tanto valeva mandarci anche lui.[^01-massafra-primina]
 
@@ -64,7 +64,7 @@ La scuola superiore cominciò con un anno di istituto tecnico in un paese vicino
 
 Su di lui gira anche una leggenda, quella del rapper che voleva fare il bibliotecario. L'hanno scritta anche i giornali,[^01-massafra-ansa] e nel documentario la racconta un amico.[^01-massafra-bibliotecario] Quando Gazzoli gli ha chiesto se fosse vera, Francesco l'ha smontata. Lo diceva per scherzo, nei periodi in cui aveva la vita sottosopra e avrebbe voluto soltanto silenzio. Una libreria, però, un giorno gli piacerebbe aprirla sul serio.[^01-massafra-libreria]
 
-### Il mostro dal balcone
+## Il mostro dal balcone
 
 L'Ilva la vede dal balcone. La vedeva da casa dei genitori e la vede da quella in cui oggi abita da solo.[^01-massafra-balcone] È l'acciaieria di Taranto, la più estesa d'Europa, e quando nacque nel 1965 l'Italia ne andava fiera. Nel 2012 il tribunale ne sequestrò una parte e scrisse che quelle emissioni portavano malattie e morte.[^01-massafra-ilva] Francesco aveva undici anni.
 
@@ -72,7 +72,7 @@ A fargliela sentire vicina è stata una canzone. Si chiama "Fume Scure", è in d
 
 C'è una frase che al bar, dalle sue parti, torna in ogni discussione sulla fabbrica: vivere o mangiare. Lui a lavorare là dentro non ci ha mai pensato.[^01-massafra-nonno]
 
-### In mezzo a due mondi
+## In mezzo a due mondi
 
 A casa c'erano i libri, i film e gli anime. Fuori c'era altro. Francesco dice di essersi sempre trovato a cavallo di due mondi, con gli amici che stavano in strada da una parte e quelli che considera molto più intelligenti di lui dall'altra.[^01-massafra-scuola] Negli ambienti che frequentava crescendo è capitato tante volte che a qualcuno succedesse qualcosa di brutto, per il tipo di vita che aveva scelto. Il fascino di quella vita lo ha sentito anche lui, e lo ammette. Oggi pensa che farsene un vanto sia da stupidi.[^01-massafra-strada]
 
@@ -80,7 +80,7 @@ La violenza che ha visto lo ha segnato, e anche la morte. A ventidue anni ha rac
 
 Quando Rolling Stone gli ha chiesto se avesse amici morti o ammalati per colpa dell'acciaieria, ha risposto che un po' tutto quello che fa è dedicato a loro.[^01-massafra-nonno] E a Rockol, che voleva sapere perché fa rap, ha detto che ha paura di morire e di non lasciare niente.[^01-massafra-cugino]
 
-### Abisso
+## Abisso
 
 Il rap era arrivato da Torino, insieme a un cugino. Il nonno era salito lassù per lavorare alla Fiat, poi era tornato in Puglia con il padre di Francesco, mentre uno zio era rimasto.[^01-massafra-torino] Il cugino aveva undici anni quando gli fece sentire l'album *Marracash*, Francesco forse otto.[^01-massafra-cugino] Gli piacque, però era troppo piccolo per andarsi a cercare il resto su internet.[^01-massafra-torino]
 
