@@ -522,5 +522,383 @@
     "url": "https://www.youtube.com/watch?v=NfhrB21FKBo",
     "consultata": "2026-12-30",
     "tipo": "podcast"
+  },
+  {
+    "id": "realtalk-2023",
+    "titolo": "Kid Yugi | Real Talk",
+    "testata": "Real Talk su YouTube",
+    "data": "2023-02-21",
+    "url": "https://www.youtube.com/watch?v=i2gtVeOGcA8",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "rapologia-realtalk",
+    "titolo": "Kid Yugi ospite di Real Talk",
+    "testata": "Rapologia",
+    "data": "2023-02-23",
+    "url": "https://www.rapologia.it/kid-yugi-real-talk/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "billboard-skinny-2023",
+    "titolo": "Night Skinny, l'intervista",
+    "testata": "Billboard Italia",
+    "data": "2023-11-25",
+    "url": "https://billboard.it/interviste/night-skinny-intervista/2023/11/25143192/",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "quotidiano-cammelli",
+    "titolo": "Kid Yugi, il rapper trasforma la città con cammelli e dromedari per il video del nuovo singolo",
+    "testata": "Quotidiano di Puglia",
+    "data": "2023-06-07",
+    "url": "https://www.quotidianodipuglia.it/taranto/kid_yugi_rapper_massafra_video_cammelli_dromedari-7448756.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "viviwebtv-massafghanistan",
+    "titolo": "Massafghanistan, è online il nuovo singolo del rapper massafrese Kid Yugi",
+    "testata": "ViviWebTv",
+    "data": "2023-06-16",
+    "url": "https://www.viviwebtv.it/articolo/massafghanistan-e-online-il-nuovo-singolo-del-rapper-massafrese-kid-yugi_96779",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rockit-marrageddon",
+    "titolo": "Marrageddon è l'apogeo del rap italiano",
+    "testata": "Rockit",
+    "data": "2023-09-25",
+    "url": "https://www.rockit.it/articolo/marrageddon-e-l-apogeo-del-rap-italiano",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fatto-marrageddon",
+    "titolo": "Marrageddon, Fabri Fibra e Salmo scaldano 85mila fan immersi nella pioggia e nel fango",
+    "testata": "Il Fatto Quotidiano",
+    "data": "2023-09-24",
+    "url": "https://www.ilfattoquotidiano.it/2023/09/24/marrageddon-fabri-fibra-e-salmo-scaldano-85mila-fan-immersi-nella-pioggia-e-nel-fango-per-aprire-le-danze-di-marracash/7302284/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rollingstone-marrageddon",
+    "titolo": "Il Marrageddon ha fatto la storia (o quasi)",
+    "testata": "Rolling Stone Italia",
+    "data": "2023-09-24",
+    "url": "https://www.rollingstone.it/musica/live/il-marrageddon-ha-fatto-la-storia-o-quasi/789640/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "radiolaser-2023",
+    "titolo": "Presentato a Massafra il primo memorial Simone Mellone",
+    "testata": "Radio Laser",
+    "data": "2023-09-13",
+    "url": "https://www.radiolaser.it/taranto-13-settembre-2023-presentato-a-massafra-il-primo-memorial-simone-mellone/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "lojonio-2023",
+    "titolo": "Memorial Mellone, fondi consegnati alla Asl",
+    "testata": "Lo Jonio",
+    "data": "2023-10-06",
+    "url": "https://www.lojonio.it/memorial-mellone-fondi-consegnati-alla-asl/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fifest-billboard-2025",
+    "titolo": "Il Fi Fest torna a Massafra",
+    "testata": "Billboard Italia",
+    "data": "2025-09-08",
+    "url": "https://billboard.it/eventi/fi-fest-torna-a-massafra/2025/09/08193248/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "spotify-ep53",
+    "titolo": "EP 5/3 (Real Talk)",
+    "testata": "Spotify",
+    "data": "2023-12-08",
+    "url": "https://open.spotify.com/album/0ehvmKwfQpweBfpBA6dESZ",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "thaurus-estate-2023",
+    "titolo": "Calendario eventi, luglio 2023",
+    "testata": "Thaurus",
+    "data": "2023-07-10",
+    "url": "https://www.thaurus.it/eventi/2023-07-10/?scope=all&limit=&mo=7&yr=2023",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "thaurus-gennaio-2023",
+    "titolo": "Calendario eventi, gennaio 2023",
+    "testata": "Thaurus",
+    "data": "2023-01-10",
+    "url": "https://www.thaurus.it/eventi/2023-01-10/?scope=all&limit=&mo=1&yr=2023",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "thaurus-aprile-2023",
+    "titolo": "Calendario eventi, aprile 2023",
+    "testata": "Thaurus",
+    "data": "2023-04-10",
+    "url": "https://www.thaurus.it/eventi/2023-04-10/?scope=all&limit=&mo=4&yr=2023",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "rockol-nerissima-2023",
+    "titolo": "Nerissima Serpe: \"Rap crudo che arriva dalla campagna\"",
+    "testata": "Rockol",
+    "data": "2023-11-24",
+    "url": "https://www.rockol.it/news-740820/nerissima-serpe-rap-crudo-che-arriva-dalla-campagna-intervista",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "allmusic-preordini",
+    "titolo": "Kid Yugi annuncia l'uscita del suo nuovo album I nomi del diavolo",
+    "testata": "All Music Italia",
+    "data": "2024-02-29",
+    "url": "https://www.allmusicitalia.it/artista-del-mese/kid-yugi-annuncia-luscita-del-suo-nuovo-album-i-nomi-del-diavolo.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rollingstone-global-2024",
+    "titolo": "I nomi del diavolo di Kid Yugi è primo nella classifica delle novità global di Spotify",
+    "testata": "Rolling Stone Italia",
+    "data": "2024-03-05",
+    "url": "https://www.rollingstone.it/musica/news-musica/i-nomi-del-diavolo-di-kid-yugi-e-primo-nella-classifica-delle-novita-global-di-spotify/874030/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "allmusic-fimi-10-2024",
+    "titolo": "Classifiche di vendita FIMI, settimana 10 del 2024",
+    "testata": "All Music Italia",
+    "data": "2024-03-08",
+    "url": "https://www.allmusicitalia.it/classifiche/classifiche-vendita/classifiche-di-vendita-fimi-10-2024-classifiche-di-vendita-universal-al-comando-con-kid-yugi-e-lazza.html",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "billboard-fabrique-annuncio",
+    "titolo": "Kid Yugi al Fabrique di Milano",
+    "testata": "Billboard Italia",
+    "data": "2024-03-27",
+    "url": "https://billboard.it/eventi/kid-yugi-fabrique-milano/2024/03/27156807/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "sentireascoltare-fabrique",
+    "titolo": "Kid Yugi live al Fabrique di Milano",
+    "testata": "SentireAscoltare",
+    "data": "2024-10-11",
+    "url": "https://www.sentireascoltare.com/concerti/kid-yugi-live-al-fabrique-di-milano/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rockol-fabrique",
+    "titolo": "Kid Yugi al Fabrique di Milano: scaletta, ospiti e recensione",
+    "testata": "Rockol",
+    "data": "2024-10-07",
+    "url": "https://www.rockol.it/news-747197/kid-yugi-al-fabrique-di-milano-scaletta-ospiti-recensione-e-mostri",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "billboard-fabrique",
+    "titolo": "Kid Yugi, il concerto al Fabrique di Milano",
+    "testata": "Billboard Italia",
+    "data": "2024-10-07",
+    "url": "https://billboard.it/top-story/kid-yugi-concerto-fabrique-milano/2024/10/07170866/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "billboard-teaser-2024",
+    "titolo": "Kid Yugi annuncia il nuovo album I nomi del diavolo",
+    "testata": "Billboard Italia",
+    "data": "2024-02-15",
+    "url": "https://billboard.it/musica/hiphop/kid-yugi-annuncia-il-nuovo-album-i-nomi-del-diavolo/2024/02/15154148/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "billboard-tracklist-2024",
+    "titolo": "Kid Yugi, tracklist e featuring del nuovo album",
+    "testata": "Billboard Italia",
+    "data": "2024-02-22",
+    "url": "https://billboard.it/musica/hiphop/kid-yugi-tracklist-e-featuring-nuovo-album/2024/02/22154661/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rockol-recensione-2024",
+    "titolo": "Kid Yugi, I nomi del diavolo: la recensione",
+    "testata": "Rockol",
+    "data": "2024-08-09",
+    "url": "https://www.rockol.it/recensioni-musicali/album/11146/kid-yugi-i-nomi-del-diavolo",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "billboard-deluxe-2024",
+    "titolo": "Kid Yugi, la tracklist di Tutti i nomi del diavolo",
+    "testata": "Billboard Italia",
+    "data": "2024-10-30",
+    "url": "https://billboard.it/musica/hiphop/kid-yugi-tracklist-tutti-i-nomi-del-diavolo/2024/10/30173275/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "ladige-2024",
+    "titolo": "Hit parade, Kid Yugi in vetta, The Cure debuttano secondi",
+    "testata": "L'Adige / ANSA",
+    "data": "2024-11-08",
+    "url": "https://www.ladige.it/attualita/hit-parade-kid-yugi-in-vetta-the-cure-debuttano-secondi-aysvksrv",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "allmusic-annuale-2024",
+    "titolo": "Classifiche di vendita FIMI del 2024",
+    "testata": "All Music Italia",
+    "data": "2025-01-07",
+    "url": "https://www.allmusicitalia.it/classifiche/annuali/classifica-di-vendita-fimi-2024-universal-music-regina-del-formato-fisico-kid-yugi-lazza-e-taylor-swift-al-vertice.html",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "allmusic-esorcisti-2026",
+    "titolo": "Kid Yugi, Anche gli eroi muoiono: la presentazione a Milano",
+    "testata": "All Music Italia",
+    "data": "2026-01-28",
+    "url": "https://www.allmusicitalia.it/news/kid-yugi-anche-gli-eroi-muoiono-presentazione-milano.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "lacasadelrap-64barre",
+    "titolo": "Kid Yugi, 64 Bars: l'intervista",
+    "testata": "La Casa del Rap",
+    "data": "2024-05-04",
+    "url": "https://www.lacasadelrap.com/2024/05/04/kid-yugi-64-bars-intervista/",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "ondarock-2024",
+    "titolo": "Kid Yugi, I nomi del diavolo: la recensione",
+    "testata": "OndaRock",
+    "data": "2024-03-26",
+    "url": "https://www.ondarock.it/recensioni/2024-kid-yugi-i-nomi-del-diavolo/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rapteratura-nomi",
+    "titolo": "I nomi del diavolo, l'apocalisse di Kid Yugi è in terra",
+    "testata": "Rapteratura",
+    "data": "2024-03-04",
+    "url": "https://rapteratura.it/recensioni/i-nomi-del-diavolo-l-apocalisse-di-kid-yugi-e-in-terra/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rockit-deluxe-2024",
+    "titolo": "Kid Yugi, Tutti i nomi del diavolo: la recensione",
+    "testata": "Rockit",
+    "data": "2024-11-01",
+    "url": "https://www.rockit.it/recensione/69537/kid-yugi-tutti-i-nomi-del-diavolo",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "newsic-2024",
+    "titolo": "Kid Yugi, I nomi del diavolo: la recensione",
+    "testata": "Newsic",
+    "data": "2024-02-29",
+    "url": "https://www.newsic.it/recensione-kid-yugi-i-nomi-del-diavolo",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "atem-2025",
+    "titolo": "Matteo Mirabella, saggio su 34 brani di Kid Yugi",
+    "testata": "ATeM 9/1, Innsbruck University Press",
+    "data": "2025-01-01",
+    "url": "https://atem-journal.com/ATeM/article/download/4112/3351/9593",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "viviwebtv-caparezza",
+    "titolo": "Caparezza elogia Kid Yugi nel podcast di Gazzoli",
+    "testata": "ViviWebTv",
+    "data": "2025-11-06",
+    "url": "https://www.viviwebtv.it/articolo/caparezza-elogia-kid-yugi-nel-podcast-di-gazzoli_106016",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fatto-gennaio-2026",
+    "titolo": "\"Mi metto in una bara per esorcizzare le aspettative nei miei confronti\"",
+    "testata": "Il Fatto Quotidiano",
+    "data": "2026-01-27",
+    "url": "https://www.ilfattoquotidiano.it/2026/01/27/mi-metto-in-una-bara-per-esorcizzare-le-aspettative-nei-miei-confronti-ora-la-gente-mi-considera-un-supereroe-ma-non-sono-gesu-cristo-parla-kid-yugi/8270902/",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "rapteratura-eroi",
+    "titolo": "Anche gli eroi muoiono, Kid Yugi muore",
+    "testata": "Rapteratura",
+    "data": "2026-02-18",
+    "url": "https://rapteratura.it/recensioni/anche-gli-eroi-muoiono-kid-yugi-muore/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "rockol-eroi-2026",
+    "titolo": "Kid Yugi, Anche gli eroi muoiono: la recensione",
+    "testata": "Rockol",
+    "data": "2026-01-30",
+    "url": "https://www.rockol.it/recensioni-musicali/album/11723/kid-yugi-anche-gli-eroi-muoiono",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "open-ottobre-2026",
+    "titolo": "Le reazioni dei rapper alle proteste di Milano",
+    "testata": "Open",
+    "data": "2026-10-19",
+    "url": "https://www.open.online/2026/10/19/proteste-milano-marracash-sayf-ghali-reazioni/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "fifest-buonasera24-2024",
+    "titolo": "Il cuore della musica: 130.000 euro per l'oncoematologia pediatrica",
+    "testata": "Buonasera24",
+    "data": "2024-10-25",
+    "url": "https://www.buonasera24.it/news/cronaca/867093/il-cuore-della-musica-130-000-euro-per-oncoematologia-pediatrica.html",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
   }
 ]
