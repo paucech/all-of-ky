@@ -1,0 +1,31 @@
+---
+interface Props {
+  id: string;
+  titolo: string;
+}
+const { id, titolo } = Astro.props;
+---
+<div data-player={id} data-titolo={titolo}>
+  <p><a href={`https://open.spotify.com/album/${id}`}>Ascolta l'album su Spotify</a></p>
+  <p data-carica hidden>
+    <button type="button">Carica il player</button>
+    Il player si collega a Spotify solo dopo il clic.
+  </p>
+</div>
+
+<script>
+  for (const box of document.querySelectorAll<HTMLElement>('[data-player]')) {
+    const riga = box.querySelector<HTMLElement>('[data-carica]')!;
+    riga.hidden = false;
+    riga.querySelector('button')!.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = `https://open.spotify.com/embed/album/${box.dataset.player}`;
+      f.title = `Player Spotify: ${box.dataset.titolo}`;
+      f.width = '100%';
+      f.height = '480';
+      f.allow = 'encrypted-media; clipboard-write; fullscreen';
+      riga.replaceWith(f);
+      f.focus();
+    });
+  }
+</script>

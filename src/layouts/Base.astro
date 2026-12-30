@@ -1,0 +1,33 @@
+---
+interface Props {
+  titolo: string;
+}
+const { titolo } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const menu = [
+  ['Home', ''],
+  ['The Globe', 'musica/the-globe/'],
+];
+---
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{titolo === 'All of KY' ? titolo : `${titolo} | All of KY`}</title>
+  </head>
+  <body>
+    <a href="#contenuto">Vai al contenuto</a>
+    <nav aria-label="Principale">
+      <ul>
+        {menu.map(([nome, percorso]) => <li><a href={base + percorso}>{nome}</a></li>)}
+      </ul>
+    </nav>
+    <main id="contenuto">
+      <slot />
+    </main>
+    <footer>
+      <p>Sito non ufficiale, fatto da fan</p>
+    </footer>
+  </body>
+</html>
