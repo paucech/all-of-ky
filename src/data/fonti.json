@@ -387,5 +387,140 @@
     "url": "https://www.youtube.com/watch?v=o2BrLXRnthE",
     "consultata": "2026-12-30",
     "tipo": "social"
+  },
+  {
+    "id": "bolla-2024",
+    "titolo": "Y3P, Ginko e Ill Santo, \"Sotto Cassa\"",
+    "testata": "Bolla Podcast su YouTube",
+    "data": "2024-12-07",
+    "url": "https://www.youtube.com/watch?v=_uCHIRaLuQk",
+    "consultata": "2026-12-30",
+    "tipo": "podcast"
+  },
+  {
+    "id": "esse-berry-2026",
+    "titolo": "Kid Yugi non doveva farcela: la vera storia",
+    "testata": "esse su YouTube",
+    "data": "2026-12-25",
+    "url": "https://www.youtube.com/watch?v=gm_GKaZ0k4s",
+    "consultata": "2026-12-30",
+    "tipo": "documentario"
+  },
+  {
+    "id": "genius-saintsmob",
+    "titolo": "SAINTS MOB",
+    "testata": "Genius (scheda scritta dagli utenti)",
+    "data": "2026-12-30",
+    "url": "https://genius.com/artists/Saints-mob",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "archivio-jetset",
+    "titolo": "Ill Santo - Jet Set (caricato il 7/11/2018 sul canale di Kid Yugi)",
+    "testata": "MayB 2Late? su YouTube (archivio di fan)",
+    "data": "2026-03-25",
+    "url": "https://www.youtube.com/watch?v=ShgVLuY493s",
+    "consultata": "2026-12-30",
+    "tipo": "social"
+  },
+  {
+    "id": "archivio-mikky",
+    "titolo": "Kid Yugi x Niceboy Balenci - Mikky Mouse [Saints Mob]",
+    "testata": "Kai's Collection su YouTube (archivio di fan)",
+    "data": "2024-03-05",
+    "url": "https://www.youtube.com/watch?v=uP5ypQjb_Vg",
+    "consultata": "2026-12-30",
+    "tipo": "social"
+  },
+  {
+    "id": "archivio-punkcake",
+    "titolo": "Kid Yugi - Drago Bianco feat. Ill Santo [Saints Mob]",
+    "testata": "Kai's Collection su YouTube (archivio di fan)",
+    "data": "2024-03-03",
+    "url": "https://www.youtube.com/watch?v=o_v7p2XIPVM",
+    "consultata": "2026-12-30",
+    "tipo": "social"
+  },
+  {
+    "id": "yung3p2-video",
+    "titolo": "Yung 3P 2",
+    "testata": "Saints Mob, canale automatico su YouTube",
+    "data": "2020-09-25",
+    "url": "https://www.youtube.com/watch?v=SL7FkK24av0",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "hal9000-video",
+    "titolo": "Kid Yugi - Hal 9000",
+    "testata": "Kid Yugi su YouTube",
+    "data": "2021-03-26",
+    "url": "https://www.youtube.com/watch?v=avvLCByThXY",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "esse-buccolieri-2024",
+    "titolo": "\"Chi ha scoperto Kid Yugi?\" Intervista a Ciro Buccolieri, Junior K e Lorenzo Prestia ad esse",
+    "testata": "MayB 2Late? su YouTube",
+    "data": "2024-09-30",
+    "url": "https://www.youtube.com/watch?v=wbphtfPwS18",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "grammelot-video",
+    "titolo": "Kid Yugi - Grammelot",
+    "testata": "Kid Yugi su YouTube",
+    "data": "2022-02-11",
+    "url": "https://www.youtube.com/watch?v=6uAV6JJDs-A",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "sturm-video",
+    "titolo": "Kid Yugi - Sturm und Drang",
+    "testata": "Kid Yugi su YouTube",
+    "data": "2022-04-15",
+    "url": "https://www.youtube.com/watch?v=DwYtU_Q-1_k",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "kinglear-video",
+    "titolo": "Kid Yugi - King Lear feat. Sosa Priority",
+    "testata": "Kid Yugi su YouTube",
+    "data": "2022-06-17",
+    "url": "https://www.youtube.com/watch?v=A0r1FezpUy0",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "dem-video",
+    "titolo": "Kid Yugi - DEM feat. Tony Boy, Artie 5ive",
+    "testata": "Kid Yugi su YouTube",
+    "data": "2022-10-14",
+    "url": "https://www.youtube.com/watch?v=xDT1-35FE3I",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "outpump-tonyboy-2024",
+    "titolo": "Tony Boy: si può ancora essere fragili",
+    "testata": "Outpump su YouTube",
+    "data": "2024-12-12",
+    "url": "https://www.youtube.com/watch?v=Po4YQM-5rQs",
+    "consultata": "2026-12-30",
+    "tipo": "intervista"
+  },
+  {
+    "id": "spigola-2023",
+    "titolo": "Spigola, puntata 31, con Ciro Buccolieri",
+    "testata": "Spigola su YouTube",
+    "data": "2023-10-20",
+    "url": "https://www.youtube.com/watch?v=NfhrB21FKBo",
+    "consultata": "2026-12-30",
+    "tipo": "podcast"
   }
 ]

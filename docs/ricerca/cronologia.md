@@ -15,14 +15,16 @@ Una riga per fatto, con l'ID della fonte in `src/data/fonti.json`. Le righe che 
 | circa 2014-2018 | Passa le sere in una piazzetta di Massafra, dai 13 ai 17 anni | telebari |
 | anni del liceo | Un anno al tecnico industriale, poi lo scientifico (scienze applicate) a Massafra | billboard-2022 |
 | 2018-2021 | Collettivo Saints Mob; prima si chiama Abisso, poi Lil Killua | wikipedia |
-| 2020-09-25 | Esce "Yung 3P 2" dei Saints Mob | wikipedia |
+| 2020-04-14 | Esce *Punk Cake* dei Saints Mob, sei tracce | archivio-punkcake, genius-saintsmob |
+| 2020-09-25 | Esce "Yung 3P 2" dei Saints Mob | yung3p2-video |
+| 2021-03-26 | Esce il video di "Hal 9000" | hal9000-video |
 | dopo il diploma | Si iscrive a Lettere a Bari e lascia; in tutto vive a Bari tre anni | billboard-2022 |
 | 2022-01 | Viene scattata la copertina di *The Globe* | billboard-2022 |
-| 2022-02 | Esce "Grammelot", primo singolo come Kid Yugi | allmusic-globe, voce-del-galli |
+| 2022-02-11 | Esce "Grammelot" | grammelot-video |
 | 2022-04 | Inizia a lavorare con Underdog Music e Thaurus; esce "Sturm und drang" | allmusic-globe |
 | 2022-05-20 | Esce "Kabuki" | fimi |
-| 2022-06-17 | Esce "King Lear" con Sosa Priority | wikipedia |
-| 2022-10-14 | Esce "DEM" con Tony Boy e Artie 5ive | wikipedia, allmusic-globe (solo il mese) |
+| 2022-06-17 | Esce "King Lear" con Sosa Priority | kinglear-video |
+| 2022-10-14 | Esce "DEM" con Tony Boy e Artie 5ive | dem-video |
 | 2022-11-03 | Esce *The Globe* | allmusic-globe, spotify-globe, fimi |
 | 2022-11-23 | Billboard Italia pubblica la sua prima intervista in assoluto | billboard-2022 |
 | 2023-02 | Partecipa a *Real Talk* con quattro inediti | rockol-2023, wikipedia |
