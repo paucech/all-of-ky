@@ -1,1 +1,1131 @@
-[]
+[
+  {
+    "id": "2022-12-23",
+    "data": "2022-12-23",
+    "nome": "The Globe Tour",
+    "luogo": "Lanificio",
+    "citta": "Roma",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-dicembre-2022"
+    ]
+  },
+  {
+    "id": "2023-01-05",
+    "data": "2023-01-05",
+    "nome": "The Globe Tour",
+    "luogo": "Milk",
+    "citta": "Torino",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-gennaio-2023"
+    ]
+  },
+  {
+    "id": "2023-01-07",
+    "data": "2023-01-07",
+    "nome": "The Globe Tour",
+    "luogo": "Mercato Nuovo",
+    "citta": "Taranto",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-gennaio-2023"
+    ]
+  },
+  {
+    "id": "2023-01-13",
+    "data": "2023-01-13",
+    "nome": "The Globe Tour",
+    "luogo": "DumBO",
+    "citta": "Bologna",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-gennaio-2023"
+    ]
+  },
+  {
+    "id": "2023-01-20",
+    "data": "2023-01-20",
+    "nome": "The Globe Tour",
+    "luogo": "Caribe Club",
+    "citta": "Genova",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-gennaio-2023"
+    ]
+  },
+  {
+    "id": "2023-01-21",
+    "data": "2023-01-21",
+    "nome": "The Globe Tour",
+    "luogo": "Wawa Club",
+    "citta": "Piacenza",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-gennaio-2023"
+    ]
+  },
+  {
+    "id": "2023-02-04",
+    "data": "2023-02-04",
+    "nome": "The Globe Tour",
+    "luogo": "Social Club",
+    "citta": "Brescia",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-febbraio-2023"
+    ]
+  },
+  {
+    "id": "2023-02-11",
+    "data": "2023-02-11",
+    "nome": "The Globe Tour",
+    "luogo": "Villa Pascià",
+    "citta": "Olbia",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-febbraio-2023"
+    ]
+  },
+  {
+    "id": "2023-02-17",
+    "data": "2023-02-17",
+    "nome": "The Globe Tour",
+    "luogo": "Common Ground",
+    "citta": "Napoli",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-febbraio-2023"
+    ]
+  },
+  {
+    "id": "2023-02-24",
+    "data": "2023-02-24",
+    "nome": "The Globe Tour",
+    "luogo": "Soho Disco Club",
+    "citta": "Cagliari",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-febbraio-2023"
+    ]
+  },
+  {
+    "id": "2023-02-25",
+    "data": "2023-02-25",
+    "nome": "The Globe Tour",
+    "luogo": "LIV",
+    "citta": "Bassano del Grappa",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-febbraio-2023"
+    ]
+  },
+  {
+    "id": "2023-03-04",
+    "data": "2023-03-04",
+    "nome": "The Globe Tour",
+    "luogo": "Centro sociale Rivolta",
+    "citta": "Marghera",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-marzo-2023"
+    ]
+  },
+  {
+    "id": "2023-03-11",
+    "data": "2023-03-11",
+    "nome": "The Globe Tour",
+    "luogo": "Dejavu",
+    "citta": "Sant'Egidio alla Vibrata",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-marzo-2023"
+    ]
+  },
+  {
+    "id": "2023-03-17",
+    "data": "2023-03-17",
+    "nome": "The Globe Tour",
+    "luogo": "Jungle Palace",
+    "citta": "Civitavecchia",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-marzo-2023"
+    ]
+  },
+  {
+    "id": "2023-03-25",
+    "data": "2023-03-25",
+    "nome": "The Globe Tour",
+    "luogo": "Cyborg Disco",
+    "citta": "Giove",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-marzo-2023"
+    ]
+  },
+  {
+    "id": "2023-04-07",
+    "data": "2023-04-07",
+    "nome": "The Globe Tour",
+    "luogo": "Together",
+    "citta": "Foligno",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-aprile-2023"
+    ]
+  },
+  {
+    "id": "2023-04-08",
+    "data": "2023-04-08",
+    "nome": "The Globe Tour",
+    "luogo": "Etoile Club",
+    "citta": "Cassinetta di Lugagnano",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-aprile-2023"
+    ]
+  },
+  {
+    "id": "2023-04-10",
+    "data": "2023-04-10",
+    "nome": "The Globe Tour",
+    "luogo": "Cromie Disco",
+    "citta": "Castellaneta",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-aprile-2023"
+    ]
+  },
+  {
+    "id": "2023-06-01",
+    "data": "2023-06-01",
+    "nome": "Summer Tour 2023",
+    "luogo": "Bylla Bong",
+    "citta": "Monopoli",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2023"
+    ]
+  },
+  {
+    "id": "2023-06-02",
+    "data": "2023-06-02",
+    "nome": "Nameless Music Festival",
+    "citta": "Annone di Brianza",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2023"
+    ]
+  },
+  {
+    "id": "2023-06-10",
+    "data": "2023-06-10",
+    "nome": "Summer Tour 2023",
+    "luogo": "Number One",
+    "citta": "Corte Franca",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2023"
+    ]
+  },
+  {
+    "id": "2023-06-17",
+    "data": "2023-06-17",
+    "nome": "Summer Tour 2023",
+    "luogo": "Operà Beach Arena",
+    "citta": "Quartu Sant'Elena",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2023"
+    ]
+  },
+  {
+    "id": "2023-06-22",
+    "data": "2023-06-22",
+    "nome": "Lumen Festival",
+    "citta": "Vicenza",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2023"
+    ]
+  },
+  {
+    "id": "2023-06-25",
+    "data": "2023-06-25",
+    "nome": "Oltre Festival",
+    "citta": "Bologna",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2023"
+    ]
+  },
+  {
+    "id": "2023-06-29",
+    "data": "2023-06-29",
+    "nome": "Campi Beer Festival",
+    "citta": "Campi Bisenzio",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2023"
+    ]
+  },
+  {
+    "id": "2023-07-01",
+    "data": "2023-07-01",
+    "nome": "Summer Tour 2023",
+    "luogo": "Mamamia",
+    "citta": "Senigallia",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-06",
+    "data": "2023-07-06",
+    "nome": "Summer Tour 2023",
+    "luogo": "Sabbie d'Oro Beach",
+    "citta": "Arma di Taggia",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-07",
+    "data": "2023-07-07",
+    "nome": "Summer Tour 2023",
+    "luogo": "Lido Jolly",
+    "citta": "Catania",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-08",
+    "data": "2023-07-08",
+    "nome": "Summer Tour 2023",
+    "luogo": "Miraya Beach Park",
+    "citta": "Catanzaro",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-08-2",
+    "data": "2023-07-08",
+    "nome": "Summer Tour 2023",
+    "luogo": "UB4",
+    "citta": "Soverato",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-12",
+    "data": "2023-07-12",
+    "nome": "Flowers Festival",
+    "citta": "Collegno",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-16",
+    "data": "2023-07-16",
+    "nome": "Wonderlast Festival",
+    "citta": "Gubbio",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-19",
+    "data": "2023-07-19",
+    "nome": "Summer Tour 2023",
+    "luogo": "Acque Minerali",
+    "citta": "Imola",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-20",
+    "data": "2023-07-20",
+    "nome": "Summer Tour 2023",
+    "luogo": "Geko Club",
+    "citta": "San Benedetto del Tronto",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-22",
+    "data": "2023-07-22",
+    "nome": "Summer Tour 2023",
+    "luogo": "Paradise",
+    "citta": "Piacenza",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-28",
+    "data": "2023-07-28",
+    "nome": "Summer Tour 2023",
+    "luogo": "Beky Bay",
+    "citta": "Igea Marina",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-29",
+    "data": "2023-07-29",
+    "nome": "Summer Tour 2023",
+    "luogo": "Barracuda",
+    "citta": "Lido di Spina",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-07-30",
+    "data": "2023-07-30",
+    "nome": "Summer Tour 2023",
+    "luogo": "Parco Gondar",
+    "citta": "Gallipoli",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-estate-2023"
+    ]
+  },
+  {
+    "id": "2023-08-04",
+    "data": "2023-08-04",
+    "nome": "Summer Tour 2023",
+    "luogo": "King's",
+    "citta": "Jesolo",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-agosto-2023"
+    ]
+  },
+  {
+    "id": "2023-08-05",
+    "data": "2023-08-05",
+    "nome": "Summer Tour 2023",
+    "luogo": "Phenomenon",
+    "citta": "Fontaneto d'Agogna",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-agosto-2023"
+    ]
+  },
+  {
+    "id": "2023-08-06",
+    "data": "2023-08-06",
+    "nome": "Summer Tour 2023",
+    "luogo": "Maracuja Club",
+    "citta": "Budoni",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-agosto-2023"
+    ]
+  },
+  {
+    "id": "2023-08-10",
+    "data": "2023-08-10",
+    "nome": "Summer Tour 2023",
+    "luogo": "Praja",
+    "citta": "Gallipoli",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-agosto-2023"
+    ]
+  },
+  {
+    "id": "2023-08-11",
+    "data": "2023-08-11",
+    "nome": "Summer Tour 2023",
+    "luogo": "Kabana",
+    "citta": "Castellaneta Marina",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-agosto-2023"
+    ]
+  },
+  {
+    "id": "2023-08-18",
+    "data": "2023-08-18",
+    "nome": "Summer Tour 2023",
+    "luogo": "Living",
+    "citta": "Misano Adriatico",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-agosto-2023"
+    ]
+  },
+  {
+    "id": "2023-08-26",
+    "data": "2023-08-26",
+    "nome": "Festa di Radio Onda d'Urto",
+    "citta": "Brescia",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-agosto-2023"
+    ]
+  },
+  {
+    "id": "2023-09-01",
+    "data": "2023-09-01",
+    "nome": "Summer Tour 2023",
+    "luogo": "Riva Club",
+    "citta": "Napoli",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-settembre-2023"
+    ]
+  },
+  {
+    "id": "2023-09-02",
+    "data": "2023-09-02",
+    "nome": "Summer Tour 2023",
+    "luogo": "Malè",
+    "citta": "Santa Cesarea Terme",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-settembre-2023"
+    ]
+  },
+  {
+    "id": "2023-09-02-2",
+    "data": "2023-09-02",
+    "nome": "Wallride Festival",
+    "citta": "Altamura",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-settembre-2023"
+    ]
+  },
+  {
+    "id": "2023-09-09",
+    "data": "2023-09-09",
+    "nome": "Summer Tour 2023",
+    "luogo": "Touchè",
+    "citta": "Ravenna",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-settembre-2023"
+    ]
+  },
+  {
+    "id": "2023-09-10",
+    "data": "2023-09-10",
+    "nome": "Invincible Fest",
+    "citta": "Roma",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-settembre-2023"
+    ]
+  },
+  {
+    "id": "2023-09-14",
+    "data": "2023-09-14",
+    "nome": "Poplar Festival",
+    "citta": "Trento",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-settembre-2023"
+    ]
+  },
+  {
+    "id": "2023-09-16",
+    "data": "2023-09-16",
+    "nome": "Summer Tour 2023",
+    "luogo": "Red Clubbing",
+    "citta": "Manerba del Garda",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-settembre-2023"
+    ]
+  },
+  {
+    "id": "2023-09-23",
+    "data": "2023-09-23",
+    "nome": "Summer Tour 2023",
+    "luogo": "Le Fonti di Recoaro",
+    "citta": "Broni",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-settembre-2023"
+    ]
+  },
+  {
+    "id": "2023-09-23-2",
+    "data": "2023-09-23",
+    "nome": "Marrageddon",
+    "luogo": "Ippodromo La Maura",
+    "citta": "Milano",
+    "tipo": "festival",
+    "nota": "Apre il festival",
+    "fonti": [
+      "rockit-marrageddon",
+      "fatto-marrageddon"
+    ]
+  },
+  {
+    "id": "2023-09-24",
+    "data": "2023-09-24",
+    "nome": "Memorial Simone Mellone",
+    "citta": "Massafra",
+    "tipo": "festival",
+    "nota": "La prima edizione del Fi Fest",
+    "fonti": [
+      "radiolaser-2023",
+      "lojonio-2023"
+    ]
+  },
+  {
+    "id": "2023-09-30",
+    "data": "2023-09-30",
+    "nome": "Omi Festival",
+    "citta": "Reggio Emilia",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-settembre-2023"
+    ]
+  },
+  {
+    "id": "2024-06-01",
+    "data": "2024-06-01",
+    "nome": "Meeting del Mare",
+    "citta": "Marina di Camerota",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2024"
+    ]
+  },
+  {
+    "id": "2024-06-01-2",
+    "data": "2024-06-01",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Riva Club",
+    "citta": "Napoli",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2024"
+    ]
+  },
+  {
+    "id": "2024-06-02",
+    "data": "2024-06-02",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Parco Gondar",
+    "citta": "Gallipoli",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2024"
+    ]
+  },
+  {
+    "id": "2024-06-08",
+    "data": "2024-06-08",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Madera Club",
+    "citta": "Castel Goffredo",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2024"
+    ]
+  },
+  {
+    "id": "2024-06-08-2",
+    "data": "2024-06-08",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Number One",
+    "citta": "Corte Franca",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2024"
+    ]
+  },
+  {
+    "id": "2024-06-13",
+    "data": "2024-06-13",
+    "nome": "Oltre Festival",
+    "citta": "Bologna",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2024"
+    ]
+  },
+  {
+    "id": "2024-06-14",
+    "data": "2024-06-14",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Anfiteatro delle Cascine",
+    "citta": "Firenze",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2024"
+    ]
+  },
+  {
+    "id": "2024-06-16",
+    "data": "2024-06-16",
+    "nome": "Nameless Music Festival",
+    "citta": "Annone di Brianza",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2024"
+    ]
+  },
+  {
+    "id": "2024-06-29",
+    "data": "2024-06-29",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Ippodromo Snai San Siro",
+    "citta": "Milano",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2024"
+    ]
+  },
+  {
+    "id": "2024-06-30",
+    "data": "2024-06-30",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Giardini dell'Eden",
+    "citta": "Roma",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-giugno-2024"
+    ]
+  },
+  {
+    "id": "2024-07-06",
+    "data": "2024-07-06",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Dolcevita",
+    "citta": "Pontecagnano Faiano",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-07-06-2",
+    "data": "2024-07-06",
+    "nome": "Un'estate da Belvedere",
+    "citta": "Caserta",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-07-08",
+    "data": "2024-07-08",
+    "nome": "Flowers Festival",
+    "citta": "Collegno",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-07-12",
+    "data": "2024-07-12",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Cayo Blanco",
+    "citta": "Sottomarina",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-07-13",
+    "data": "2024-07-13",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Bylla Bong",
+    "citta": "Monopoli",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-07-14",
+    "data": "2024-07-14",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Praja",
+    "citta": "Gallipoli",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-07-18",
+    "data": "2024-07-18",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "La Isla",
+    "citta": "Isola Sant'Antonio",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-07-19",
+    "data": "2024-07-19",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Doha Club",
+    "citta": "Nocera Scalo",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-07-20",
+    "data": "2024-07-20",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Miraya Beach Park",
+    "citta": "Catanzaro",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-07-20-2",
+    "data": "2024-07-20",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "White Different Club",
+    "citta": "Corigliano Calabro",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-07-21",
+    "data": "2024-07-21",
+    "nome": "Shock Wave Festival",
+    "citta": "Francavilla al Mare",
+    "tipo": "festival",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-07-27",
+    "data": "2024-07-27",
+    "nome": "I nomi del diavolo Summer Tour",
+    "luogo": "Mamamia",
+    "citta": "Senigallia",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "thaurus-luglio-2024"
+    ]
+  },
+  {
+    "id": "2024-09-21",
+    "data": "2024-09-21",
+    "nome": "Fi Fest",
+    "luogo": "Area spettacoli",
+    "citta": "Massafra",
+    "tipo": "festival",
+    "fonti": [
+      "fifest-billboard",
+      "fifest-buonasera24-2024"
+    ]
+  },
+  {
+    "id": "2024-10-06",
+    "data": "2024-10-06",
+    "nome": "La Notte dei Diavoli",
+    "luogo": "Fabrique",
+    "citta": "Milano",
+    "tipo": "tour",
+    "nota": "Tutto esaurito",
+    "fonti": [
+      "billboard-fabrique-annuncio",
+      "sentireascoltare-fabrique"
+    ]
+  },
+  {
+    "id": "2024-10-07",
+    "data": "2024-10-07",
+    "nome": "La Notte dei Diavoli",
+    "luogo": "Fabrique",
+    "citta": "Milano",
+    "tipo": "tour",
+    "nota": "Tutto esaurito",
+    "fonti": [
+      "billboard-fabrique-annuncio",
+      "sentireascoltare-fabrique"
+    ]
+  },
+  {
+    "id": "2024-10-08",
+    "data": "2024-10-08",
+    "nome": "La Notte dei Diavoli",
+    "luogo": "Fabrique",
+    "citta": "Milano",
+    "tipo": "tour",
+    "nota": "Tutto esaurito",
+    "fonti": [
+      "billboard-fabrique-annuncio",
+      "sentireascoltare-fabrique"
+    ]
+  },
+  {
+    "id": "2025-07-09",
+    "data": "2025-07-09",
+    "nome": "Concerto di Lazza",
+    "luogo": "Stadio San Siro",
+    "citta": "Milano",
+    "tipo": "ospite",
+    "fonti": [
+      "rollingstone-lazza-sansiro",
+      "bsmt-2026"
+    ]
+  },
+  {
+    "id": "2025-09-20",
+    "data": "2025-09-20",
+    "nome": "Fi Fest",
+    "luogo": "Area spettacoli",
+    "citta": "Massafra",
+    "tipo": "festival",
+    "fonti": [
+      "fifest-billboard-2025",
+      "bsmt-2026"
+    ]
+  },
+  {
+    "id": "2026-09-20",
+    "data": "2026-09-20",
+    "nome": "Fi Fest",
+    "luogo": "Piazzale del palazzetto Giovanni Paolo II",
+    "citta": "Massafra",
+    "tipo": "ospite",
+    "nota": "In giuria alla gara di freestyle",
+    "fonti": [
+      "viviwebtv-fifest-2026"
+    ]
+  },
+  {
+    "id": "2026-09-27",
+    "data": "2026-09-27",
+    "nome": "Anche gli eroi muoiono Tour",
+    "luogo": "PalaFlorio",
+    "citta": "Bari",
+    "tipo": "tour",
+    "nota": "La data zero, tutto esaurito",
+    "fonti": [
+      "buonasera24-palasport",
+      "allmusic-resa-dei-conti"
+    ]
+  },
+  {
+    "id": "2026-09-30",
+    "data": "2026-09-30",
+    "nome": "Anche gli eroi muoiono Tour",
+    "luogo": "Fiera di Padova",
+    "citta": "Padova",
+    "tipo": "tour",
+    "nota": "Tutto esaurito",
+    "fonti": [
+      "allmusic-resa-dei-conti",
+      "buonasera24-logos"
+    ]
+  },
+  {
+    "id": "2026-10-06",
+    "data": "2026-10-06",
+    "nome": "Anche gli eroi muoiono Tour",
+    "luogo": "Palazzo dello Sport",
+    "citta": "Roma",
+    "tipo": "tour",
+    "nota": "Tutto esaurito",
+    "fonti": [
+      "endofacentury-roma"
+    ]
+  },
+  {
+    "id": "2026-10-08",
+    "data": "2026-10-08",
+    "nome": "Anche gli eroi muoiono Tour",
+    "luogo": "Unipol Forum",
+    "citta": "Assago",
+    "tipo": "tour",
+    "nota": "Tutto esaurito",
+    "fonti": [
+      "fatto-forum"
+    ]
+  },
+  {
+    "id": "2026-10-09",
+    "data": "2026-10-09",
+    "nome": "Anche gli eroi muoiono Tour",
+    "luogo": "Unipol Forum",
+    "citta": "Assago",
+    "tipo": "tour",
+    "nota": "Tutto esaurito",
+    "fonti": [
+      "allmusic-resa-dei-conti"
+    ]
+  },
+  {
+    "id": "2026-10-10",
+    "data": "2026-10-10",
+    "nome": "Anche gli eroi muoiono Tour",
+    "luogo": "Unipol Forum",
+    "citta": "Assago",
+    "tipo": "tour",
+    "nota": "Tutto esaurito",
+    "fonti": [
+      "buonasera24-logos"
+    ]
+  },
+  {
+    "id": "2026-10-13",
+    "data": "2026-10-13",
+    "nome": "Anche gli eroi muoiono Tour",
+    "luogo": "Palapartenope",
+    "citta": "Napoli",
+    "tipo": "tour",
+    "nota": "Data annunciata, tutto esaurito",
+    "fonti": [
+      "buonasera24-logos"
+    ]
+  },
+  {
+    "id": "2026-10-15",
+    "data": "2026-10-15",
+    "nome": "Anche gli eroi muoiono Tour",
+    "luogo": "Mandela Forum",
+    "citta": "Firenze",
+    "tipo": "tour",
+    "nota": "Data annunciata, tutto esaurito",
+    "fonti": [
+      "buonasera24-logos"
+    ]
+  },
+  {
+    "id": "2026-10-23",
+    "data": "2026-10-23",
+    "nome": "Anche gli eroi muoiono Tour",
+    "luogo": "Palazzo dello Sport",
+    "citta": "Roma",
+    "tipo": "tour",
+    "nota": "Ultima data, tutto esaurito",
+    "fonti": [
+      "adnkronos-roma"
+    ]
+  },
+  {
+    "id": "2027-06-19",
+    "data": "2027-06-19",
+    "nome": "La Resa dei Conti",
+    "luogo": "Fiera Milano Live",
+    "citta": "Rho",
+    "tipo": "tour",
+    "nota": "Data annunciata",
+    "fonti": [
+      "allmusic-resa-dei-conti"
+    ]
+  }
+]

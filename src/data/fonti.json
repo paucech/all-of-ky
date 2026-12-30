@@ -36,7 +36,7 @@
     "url": "https://billboard.it/interviste/kid-yugi-intervista/2022/11/2397609/",
     "consultata": "2026-12-30",
     "tipo": "intervista",
-    "sintesi": "Una delle prime interviste, cinque giorni dopo l'uscita di The Globe. La scuola, l'università mollata, il teatro di Shakespeare e un disco che si è pagato da solo."
+    "sintesi": "Una delle prime interviste, venti giorni dopo l'uscita di The Globe. La scuola, l'università mollata, il teatro di Shakespeare e un disco che si è pagato da solo."
   },
   {
     "id": "allmusic-globe",
@@ -1391,5 +1391,86 @@
     "url": "https://www.quotidianodelsud.it/basilicata/potenza/cronache/giudiziaria/2026/05/23/ex-ilva-vendola-fuori-dal-processo-ambiente-svenduto",
     "consultata": "2026-12-30",
     "tipo": "articolo"
+  },
+  {
+    "id": "rollingstone-lazza-sansiro",
+    "titolo": "Lazza ha fatto le cose in grande a San Siro",
+    "testata": "Rolling Stone Italia",
+    "data": "2025-07-10",
+    "url": "https://www.rollingstone.it/musica/live/lazza-ha-fatto-le-cose-in-grande-a-san-siro/996688/",
+    "consultata": "2026-12-30",
+    "tipo": "articolo"
+  },
+  {
+    "id": "thaurus-dicembre-2022",
+    "titolo": "Calendario eventi, dicembre 2022",
+    "testata": "Thaurus",
+    "data": "2022-12-10",
+    "url": "https://www.thaurus.it/eventi/2022-12-10/?scope=all&limit=&mo=12&yr=2022",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "thaurus-febbraio-2023",
+    "titolo": "Calendario eventi, febbraio 2023",
+    "testata": "Thaurus",
+    "data": "2023-02-10",
+    "url": "https://www.thaurus.it/eventi/2023-02-10/?scope=all&limit=&mo=2&yr=2023",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "thaurus-marzo-2023",
+    "titolo": "Calendario eventi, marzo 2023",
+    "testata": "Thaurus",
+    "data": "2023-03-10",
+    "url": "https://www.thaurus.it/eventi/2023-03-10/?scope=all&limit=&mo=3&yr=2023",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "thaurus-giugno-2023",
+    "titolo": "Calendario eventi, giugno 2023",
+    "testata": "Thaurus",
+    "data": "2023-06-10",
+    "url": "https://www.thaurus.it/eventi/2023-06-10/?scope=all&limit=&mo=6&yr=2023",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "thaurus-agosto-2023",
+    "titolo": "Calendario eventi, agosto 2023",
+    "testata": "Thaurus",
+    "data": "2023-08-10",
+    "url": "https://www.thaurus.it/eventi/2023-08-10/?scope=all&limit=&mo=8&yr=2023",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "thaurus-settembre-2023",
+    "titolo": "Calendario eventi, settembre 2023",
+    "testata": "Thaurus",
+    "data": "2023-09-10",
+    "url": "https://www.thaurus.it/eventi/2023-09-10/?scope=all&limit=&mo=9&yr=2023",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "thaurus-giugno-2024",
+    "titolo": "Calendario eventi, giugno 2024",
+    "testata": "Thaurus",
+    "data": "2024-06-10",
+    "url": "https://www.thaurus.it/eventi/2024-06-10/?scope=all&limit=&mo=6&yr=2024",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
+  },
+  {
+    "id": "thaurus-luglio-2024",
+    "titolo": "Calendario eventi, luglio 2024",
+    "testata": "Thaurus",
+    "data": "2024-07-10",
+    "url": "https://www.thaurus.it/eventi/2024-07-10/?scope=all&limit=&mo=7&yr=2024",
+    "consultata": "2026-12-30",
+    "tipo": "dati"
   }
 ]

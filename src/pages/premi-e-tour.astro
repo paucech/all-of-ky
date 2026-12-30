@@ -1,0 +1,61 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { caricaContenuti } from '../lib/contenuti';
+import { dataEstesa } from '../lib/testo';
+
+const { pagine, certificazioni, concerti, fonti } = await caricaContenuti();
+const pagina = pagine.find((p) => p.id === 'premi-e-tour')!;
+const { Content } = await render(pagina);
+const url = Object.fromEntries(fonti.map((f) => [f.id, f.data]));
+const settimana = (s: string) => s.replace(/^(\d+)-0?(\d+)$/, 'settimana $2 del $1');
+const alti = certificazioni.sort(
+  ({ data: a }, { data: b }) =>
+    b.livello.localeCompare(a.livello) || b.quanti - a.quanti || b.settimana.localeCompare(a.settimana),
+);
+const tabelle = [
+  { titolo: 'Album ed EP', voci: alti.filter((c) => c.data.tipo === 'album') },
+  { titolo: 'Singoli', voci: alti.filter((c) => c.data.tipo === 'singolo') },
+];
+const date = concerti.sort((a, b) => b.data.data.localeCompare(a.data.data));
+const anni = [...new Set(date.map((c) => c.data.data.slice(0, 4)))];
+---
+<Base titolo={pagina.data.titolo}>
+  <h1>{pagina.data.titolo}</h1>
+  <Content />
+  <h2 id="certificazioni">Certificazioni</h2>
+  <p>Per ogni titolo, il livello più alto raggiunto e la settimana in cui la FIMI l'ha assegnato.</p>
+  {tabelle.map((t) => (
+    <table>
+      <caption>{t.titolo}</caption>
+      <thead><tr><th scope="col">Titolo</th><th scope="col">Livello</th><th scope="col">Quando</th></tr></thead>
+      <tbody>
+        {t.voci.map(({ data: c }) => (
+          <tr>
+            <th scope="row">{c.titolo}{c.artista && ` (di ${c.artista})`}</th>
+            <td>{c.quanti > 1 ? `${c.quanti} dischi di ${c.livello}` : `disco di ${c.livello}`.replace('di oro', "d'oro")}</td>
+            <td>{settimana(c.settimana)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  ))}
+  <h2 id="concerti">Concerti</h2>
+  <p>
+    Dal più recente. Le date segnate come annunciate vengono dai calendari o dai comunicati:
+    che si sia suonato davvero non l'abbiamo potuto controllare. Mancano quelle prima del 2022, di cui non abbiamo trovato un calendario.
+  </p>
+  {anni.map((anno) => (
+    <section>
+      <h3>{anno}</h3>
+      <ul>
+        {date.filter((c) => c.data.data.startsWith(anno)).map(({ data: c }) => (
+          <li>
+            <time datetime={c.data}>{dataEstesa(c.data)}</time>, <a href={url[c.fonti[0]].url}>{c.nome}</a>
+            {`, ${[c.luogo, c.citta].filter(Boolean).join(', ')}${c.nota ? `. ${c.nota}` : ''}`}
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

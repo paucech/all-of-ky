@@ -1,1 +1,342 @@
-[]
+[
+  {
+    "id": "i-nomi-del-diavolo",
+    "titolo": "I nomi del diavolo",
+    "tipo": "album",
+    "livello": "platino",
+    "quanti": 6,
+    "settimana": "2026-24"
+  },
+  {
+    "id": "anche-gli-eroi-muoiono",
+    "titolo": "Anche gli eroi muoiono",
+    "tipo": "album",
+    "livello": "platino",
+    "quanti": 4,
+    "settimana": "2026-45"
+  },
+  {
+    "id": "the-globe",
+    "titolo": "The Globe",
+    "tipo": "album",
+    "livello": "platino",
+    "quanti": 2,
+    "settimana": "2026-33"
+  },
+  {
+    "id": "quarto-di-bue-ep",
+    "titolo": "Quarto di bue (EP)",
+    "tipo": "album",
+    "livello": "platino",
+    "quanti": 1,
+    "settimana": "2025-10"
+  },
+  {
+    "id": "paradiso-artificiale",
+    "titolo": "Paradiso artificiale",
+    "artista": "Tedua",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 3,
+    "settimana": "2024-46"
+  },
+  {
+    "id": "eva",
+    "titolo": "Eva",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 2,
+    "settimana": "2024-45"
+  },
+  {
+    "id": "bianca",
+    "titolo": "Bianca",
+    "artista": "Rrari dal Tacco",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 1,
+    "settimana": "2026-37"
+  },
+  {
+    "id": "fellini",
+    "titolo": "Fellini",
+    "artista": "Ernia",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 1,
+    "settimana": "2026-35"
+  },
+  {
+    "id": "grammelot",
+    "titolo": "Grammelot",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 1,
+    "settimana": "2024-51"
+  },
+  {
+    "id": "porto-il-commerciale",
+    "titolo": "Porto il commerciale",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 1,
+    "settimana": "2024-51"
+  },
+  {
+    "id": "gotham",
+    "titolo": "Gotham",
+    "artista": "Shiva",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 1,
+    "settimana": "2024-51"
+  },
+  {
+    "id": "il-filmografo",
+    "titolo": "Il filmografo",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 1,
+    "settimana": "2024-47"
+  },
+  {
+    "id": "ex-angelo",
+    "titolo": "Ex angelo",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 1,
+    "settimana": "2024-45"
+  },
+  {
+    "id": "monopolio",
+    "titolo": "Monopolio",
+    "artista": "TY1",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 1,
+    "settimana": "2024-42"
+  },
+  {
+    "id": "lilith",
+    "titolo": "Lilith",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 1,
+    "settimana": "2024-31"
+  },
+  {
+    "id": "sintetico",
+    "titolo": "Sintetico",
+    "tipo": "singolo",
+    "livello": "platino",
+    "quanti": 1,
+    "settimana": "2024-28"
+  },
+  {
+    "id": "kabuki",
+    "titolo": "Kabuki",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2026-48"
+  },
+  {
+    "id": "la-violenza-necessaria",
+    "titolo": "La violenza necessaria",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2026-46"
+  },
+  {
+    "id": "gilgamesh",
+    "titolo": "Gilgamesh",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2026-46"
+  },
+  {
+    "id": "berserker",
+    "titolo": "Berserker",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2026-46"
+  },
+  {
+    "id": "eroina",
+    "titolo": "Eroina",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2026-42"
+  },
+  {
+    "id": "tristano-e-isotta",
+    "titolo": "Tristano e Isotta",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2026-37"
+  },
+  {
+    "id": "amelie",
+    "titolo": "Amelie",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2026-35"
+  },
+  {
+    "id": "babyface",
+    "titolo": "Babyface",
+    "artista": "Shiva",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2026-31"
+  },
+  {
+    "id": "ole",
+    "titolo": "Olè",
+    "artista": "Geolier",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2026-30"
+  },
+  {
+    "id": "pieta",
+    "titolo": "Pietà",
+    "artista": "Artie 5ive",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2026-19"
+  },
+  {
+    "id": "push-it",
+    "titolo": "Push It",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2026-15"
+  },
+  {
+    "id": "terr1",
+    "titolo": "Terr1",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2025-51"
+  },
+  {
+    "id": "donna",
+    "titolo": "Donna",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2025-34"
+  },
+  {
+    "id": "mezze-verita",
+    "titolo": "Mezze verità",
+    "artista": "Lazza",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-51"
+  },
+  {
+    "id": "quarto-di-bue",
+    "titolo": "Quarto di bue",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-51"
+  },
+  {
+    "id": "entro-nel-posto",
+    "titolo": "Entro nel posto",
+    "artista": "Night Skinny",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-50"
+  },
+  {
+    "id": "capra-a-tre-teste",
+    "titolo": "Capra a tre teste",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-47"
+  },
+  {
+    "id": "il-signore-delle-mosche",
+    "titolo": "Il signore delle mosche",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-41"
+  },
+  {
+    "id": "tutto-fuori-controllo",
+    "titolo": "Tutto fuori controllo",
+    "artista": "Mace",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-35"
+  },
+  {
+    "id": "massafghanistan",
+    "titolo": "Massafghanistan",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-31"
+  },
+  {
+    "id": "denaro",
+    "titolo": "Denaro",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-23"
+  },
+  {
+    "id": "paganini",
+    "titolo": "Paganini",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-23"
+  },
+  {
+    "id": "dem",
+    "titolo": "DEM",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-21"
+  },
+  {
+    "id": "cvlt",
+    "titolo": "Cvlt",
+    "artista": "Salmo e Noyz Narcos",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-21"
+  },
+  {
+    "id": "il-ferro-di-cechov",
+    "titolo": "Il ferro di Čechov",
+    "tipo": "singolo",
+    "livello": "oro",
+    "quanti": 1,
+    "settimana": "2024-20"
+  }
+]
