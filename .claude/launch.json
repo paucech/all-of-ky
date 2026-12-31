@@ -1,6 +1,7 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "all-of-ky", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 4321 }
+    { "name": "all-of-ky", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 4321 },
+    { "name": "anteprima", "runtimeExecutable": "npm", "runtimeArgs": ["run", "preview", "--", "--port", "4323"], "port": 4323 }
   ]
 }

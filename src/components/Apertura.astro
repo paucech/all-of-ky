@@ -1,0 +1,14 @@
+---
+interface Props {
+  img: string;
+  alt: string;
+  foto?: boolean;
+  punto?: string;
+}
+const { img, alt, foto, punto } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<div class:list={['apertura', { foto }]}>
+  <div class="grana"><img src={`${base}${foto ? 'foto' : 'scene'}/${img}.webp`} alt={alt} style={punto && `object-position:${punto}`} /></div>
+  <div class="titolo"><slot /></div>
+</div>

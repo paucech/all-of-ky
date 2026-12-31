@@ -9,6 +9,8 @@ Kid Yugi nomina casa sua in quasi tutti i dischi. Questa è una guida per chi no
 
 Il nome del paese dovrebbe venire dal latino *massa fracta*, roccia spaccata. Basta affacciarsi dal ponte Garibaldi per crederci: sotto c'è la gravina di San Marco, un canyon che divide Massafra in due.[^massafra-e-taranto-pasolini] Lungo le pareti la gente ha vissuto per secoli dentro le grotte, e nelle grotte ha scavato anche le chiese. Ne restano una trentina, dipinte tra il sesto e il quindicesimo secolo.[^massafra-e-taranto-turista] La più famosa è la Candelora, dove i santi hanno il nome scritto in greco oppure in latino, dipende da chi li ha fatti.[^massafra-e-taranto-candelora]
 
+<p class="figura"><img src="/all-of-ky/foto/massafra.webp" alt="Il castello di Massafra sopra la gravina" loading="lazy" /></p>
+
 In un'altra gravina si scende per centoventicinque gradini fino al santuario della Madonna della Scala. La leggenda racconta che nel Trecento due cerve, inseguite dai cacciatori, si inginocchiarono. In quel punto trovarono un affresco bizantino della Madonna.[^massafra-e-taranto-scala]
 
 Per Yugi e i suoi amici le grotte erano un posto dove stare. Si definisce un ragazzo di piazzetta, e in quelle grotte, dice, ci andavano pure loro.[^massafra-e-taranto-grotte]
@@ -26,6 +28,8 @@ In musica: Massafra diventa la foresta di Sherwood in ["Steppers"](../musica/qua
 ## La ciminiera
 
 Da Massafra l'Ilva si vede bene. Lui la vede dal balcone dei suoi e anche da quello di casa sua.[^massafra-e-taranto-balcone] È il complesso siderurgico più esteso d'Europa, quindici chilometri quadrati, e la inaugurò Aldo Moro nel 1965. Tre anni dopo Paolo VI ci andò a dire la messa di Natale. A Taranto portava migliaia di stipendi e una polvere rossa che si posava dappertutto. Il primo studio sull'aria è del 1971: intorno alla fabbrica le polveri sottili erano dieci volte quelle del resto della città.[^massafra-e-taranto-ilva]
+
+<p class="figura"><img src="/all-of-ky/foto/ilva.webp" alt="L'acciaieria di Taranto dall'alto, con una ciminiera a righe" loading="lazy" /></p>
 
 Nel 2012 il tribunale sequestrò l'area a caldo, scrivendo che le emissioni provocavano malattie e morte. Il processo si chiama "Ambiente svenduto". Nel 2021 finì in primo grado con ventisei condanne per disastro ambientale e altri reati. Poi la sentenza è stata annullata, per un vizio di procedura: tra le parti civili c'erano due giudici onorari di Taranto.[^massafra-e-taranto-processo] Si è ricominciato a Potenza, ma per molte accuse è già scattata la prescrizione. Sui fatti, quindi, una sentenza definitiva non c'è. C'è quella della Corte europea dei diritti dell'uomo, che nel 2019 e nel 2022 ha condannato l'Italia per non aver protetto chi abita lì. Nell'autunno del 2026 la fabbrica era vicina alla chiusura.[^massafra-e-taranto-ilva]
 

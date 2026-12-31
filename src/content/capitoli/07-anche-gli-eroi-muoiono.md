@@ -50,6 +50,8 @@ Tutti Fenomeni è il nome che nessuno si aspetta. Gli altri ospiti hanno una cos
 
 La copertina la scattano come l'aveva pensata all'inizio: lui sdraiato dentro una bara foderata di rosso, coperto di rose bianche, con un pugnale.[^07-anche-gli-eroi-muoiono-pugnale] Il 10 dicembre del 2025 esce il trailer, ed è il suo funerale. Gli invitati stanno intorno alla bara e la voce del monologo è quella di Filippo Timi.[^07-anche-gli-eroi-muoiono-trailer]
 
+<p class="figura stretta"><img src="/all-of-ky/foto/bara.webp" alt="La copertina di Anche gli eroi muoiono: lui nella bara rossa, tra le rose bianche" loading="lazy" /></p>
+
 Un mese e mezzo dopo i giornalisti arrivano alla sede di Universal e trovano la stessa scena montata in una stanza. Ci sono la bara vera, le rose e sedici corone da morto, una per canzone, con il titolo sul nastro.[^07-anche-gli-eroi-muoiono-corone]
 
 Gli chiedono perché farsi seppellire. Per non portare sfortuna a qualcun altro, risponde, e perché secondo lui l'eroe oggi è l'uomo comune, e muore come tutti.[^07-anche-gli-eroi-muoiono-comune] C'entra anche come lo guardano. La gente lo tratta da supereroe e a lui fa male. "L'unico idolo è Gesù", taglia corto.[^07-anche-gli-eroi-muoiono-gesu]

@@ -1,4 +1,5 @@
 ---
+import Apertura from '../components/Apertura.astro';
 import Base from '../layouts/Base.astro';
 import { caricaContenuti } from '../lib/contenuti';
 import { amici, dataEstesa } from '../lib/testo';
@@ -8,15 +9,21 @@ const voci = fonti
   .filter((f) => ['documentario', 'intervista', 'podcast'].includes(f.data.tipo))
   .sort((a, b) => (b.data.data ?? '').localeCompare(a.data.data ?? ''));
 ---
-<Base titolo="Parole sue">
-  <h1>Parole sue</h1>
-  <p>Interviste, podcast e documentari, dal più recente. In qualcuno parla chi lavora con lui, e lo diciamo.</p>
-  {voci.map(({ id, data: f }) => (
-    <article id={id}>
-      <h2><a href={f.url}>{f.titolo}</a></h2>
-      <p>{f.testata}{f.data && `, ${dataEstesa(f.data)}`}</p>
-      <p set:html={amici(f.sintesi ?? '')} />
-      {f.frase && <blockquote>{f.frase.testo}{f.frase.minuto && ` (${f.frase.minuto})`}</blockquote>}
-    </article>
-  ))}
+<Base titolo="Parole sue" descrizione="Le interviste, i podcast e i documentari di Kid Yugi, con quello che ci trovi dentro.">
+  <Apertura img="stanza-parole" alt="Un camerino con lo specchio circondato di lampadine e una sedia vuota">
+    <h1>Parole sue</h1>
+    <p>Interviste, podcast e documentari, dal più recente. In qualcuno parla chi lavora con lui, e lo diciamo.</p>
+  </Apertura>
+  <div class="pieno fila righe">
+    {voci.map(({ id, data: f }) => (
+      <details name="parole" id={id}>
+        <summary>{f.titolo}<span>{f.testata}{f.data && `, ${f.data.slice(0, 4)}`}</span></summary>
+        <div class="dentro-voce">
+          <p set:html={amici(f.sintesi ?? '')} />
+          {f.frase && <blockquote>{f.frase.testo}{f.frase.minuto && ` (${f.frase.minuto})`}</blockquote>}
+          <p class="azioni"><a href={f.url} aria-label={`Apri: ${f.titolo}`}>Apri su {f.testata}</a>{f.data && <time datetime={f.data}>{dataEstesa(f.data)}</time>}</p>
+        </div>
+      </details>
+    ))}
+  </div>
 </Base>

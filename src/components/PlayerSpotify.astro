@@ -2,29 +2,28 @@
 interface Props {
   id: string;
   titolo: string;
+  nome?: string;
 }
-const { id, titolo } = Astro.props;
+const { id, titolo, nome = "l'album" } = Astro.props;
 ---
-<div data-player={id} data-titolo={titolo}>
-  <p><a href={`https://open.spotify.com/album/${id}`} aria-label={`Ascolta l'album su Spotify: ${titolo}`}>Ascolta l'album su Spotify</a></p>
-  <p data-carica hidden>
-    <button type="button" aria-label={`Carica il player: ${titolo}`}>Carica il player</button>
-    Il player si collega a Spotify solo dopo il clic.
-  </p>
-</div>
+<p class="azioni" data-player={id} data-titolo={titolo}>
+  <a href={`https://open.spotify.com/album/${id}`} aria-label={`Ascolta ${nome} su Spotify: ${titolo}`}>Ascolta {nome} su Spotify</a>
+  <button type="button" hidden aria-label={`Ascoltalo qui: ${titolo}`}>Ascoltalo qui</button>
+</p>
 
 <script>
-  for (const box of document.querySelectorAll<HTMLElement>('[data-player]')) {
-    const riga = box.querySelector<HTMLElement>('[data-carica]')!;
-    riga.hidden = false;
-    riga.querySelector('button')!.addEventListener('click', () => {
+  // Il player si collega a Spotify solo dopo il clic.
+  for (const riga of document.querySelectorAll<HTMLElement>('[data-player]')) {
+    const bottone = riga.querySelector('button')!;
+    bottone.hidden = false;
+    bottone.addEventListener('click', () => {
       const f = document.createElement('iframe');
-      f.src = `https://open.spotify.com/embed/album/${box.dataset.player}`;
-      f.title = `Player Spotify: ${box.dataset.titolo}`;
-      f.width = '100%';
-      f.height = '480';
+      f.src = `https://open.spotify.com/embed/album/${riga.dataset.player}`;
+      f.title = `Player Spotify: ${riga.dataset.titolo}`;
+      f.height = '152';
       f.allow = 'encrypted-media; clipboard-write; fullscreen';
-      riga.replaceWith(f);
+      riga.after(f);
+      bottone.remove();
       f.focus();
     });
   }

@@ -98,7 +98,7 @@ Al primo controllo non risultano sottotitoli. Se è confermato, serve trascriver
 
 - **Testi delle canzoni:** nessun testo completo e nessuna strofa. Le schede spiegano con parole nuove.
 - **Frasi da interviste:** meno di 15 parole, al massimo una per fonte, sempre con link. Il resto si parafrasa.
-- **Copertine:** visibili solo nel player ufficiale di Spotify.
+- **Copertine e foto della cartella `immagini da usare/`:** il committente dichiara di avere la licenza per usarle nel sito e nella repo pubblica. **[deciso, 31 dicembre 2026]** Si possono ritagliare, scurire, virare e coprire di grana. Le copertine stanno nella pagina del disco e nei capitoli della storia. Il committente ha chiesto di pubblicare prima di avere tutti i nomi: la pagina Crediti elenca le immagini, dice che alcuni autori mancano e dà un modo per segnalarli. I nomi si aggiungono lì appena arrivano. **[aperto]**
 - **Foto:** grafica originale più foto con licenza libera. **[deciso]** Ne esiste già una sua in concerto, luglio 2026, [CC0 su Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kid_Yugi.jpg). Autore e licenza di ogni foto sono riportati nel sito.
 - **Le 11 immagini fornite dal committente** stanno in `materiali/riferimenti-visivi/`, cartella esclusa dalla repo pubblica. La 1 è proprio la foto CC0 e si pubblica. Le altre (copertine ufficiali, tavola © Sergio Bonelli Editore, foto di concerti e un ritratto di autore non indicato) guidano lo stile. **[proposta]** Entrano nel sito solo con il permesso di chi ne ha i diritti.
 - Le foto si possono ritagliare o virare di colore, non alterare nel volto, nel corpo o nella scena.
@@ -133,6 +133,23 @@ A struttura funzionante arrivano **5 proposte visive** **[deciso]**, applicate a
 
 Prima si lavora su computer, poi su telefono. **[deciso]** Entrambi devono essere curati prima della pubblicazione. Le animazioni sono ammesse, e rispettano chi le ha disattivate nel sistema.
 
+### Aspetto scelto **[deciso, 31 dicembre 2026]**
+
+Parte dalla proposta 1 (la pianta dei posti), rifatta perché sembrava un sito per bambini.
+
+- **Atmosfera:** il teatro vuoto della copertina di *The Globe*. Buio, tra il nero pieno e la penombra rossa. Chi entra sente attesa e inquietudine.
+- **Regole fisse:** non si scorre mai di lato, su nessuno schermo. Le pagine sono corte, sotto i cinque giri di rotella. Unica eccezione: i capitoli della storia.
+- **Teatro:** di provincia, vecchio ma in uso. Velluto consumato, legno segnato, polvere. Niente superfici lisce.
+- **Home, prima schermata:** inquadratura della copertina di *The Globe*: dal corridoio centrale, poltrone grandi in primo piano, palco nero in fondo. Il titolo è sul telo di fondo, centrato, composto come nella copertina: "All of" piccolo sopra, "KY" enorme sotto, con lui davanti tra le due lettere. Lui non deve sembrare incollato: stessa luce, stesso pavimento e stessa grana della sala. Una poltrona per canzone: passandoci sopra un faro la trova, con un cerchio di luce che tocca anche le vicine, e il titolo del brano prende il posto di KY sul telo, con le stesse pieghe e la luce calda. All'apertura una poltrona è già illuminata; nessuna scritta che spiega.
+- **Home, seconda schermata:** poche righe su chi è Kid Yugi e il teatro tagliato in sezione, con tutte le stanze visibili insieme. Musica sul palco, Storia dietro le quinte, Riferimenti nella biblioteca, Massafra e Taranto sul fondale dipinto e con foto vere, Parole sue nel camerino, Premi e tour nel foyer.
+- **Luce:** come nella copertina, un faro caldo dall'alto e il resto nel nero; nessun cono disegnato. Nelle canzoni due soli colori: bianco caldo per i brani intimi, rosso per quelli violenti. Il riflettore si accende all'ingresso e trema ogni tanto. Chi ha le animazioni spente vede tutto fermo, con un pulsante "Accendi le luci". Movimento lento e poco. Nessun suono.
+- **Colori e caratteri:** nero, rosso velluto scuro che si accende solo sotto la luce. Titoli in Bodoni Moda.
+- **Disco:** la locandina è un oggetto vero della scena, appesa a un muro consumato sotto una lampada, solo con copertina, nome e data. Racconto e titoli stanno accanto, fuori dalla carta. Il racconto del disco è di due righe, il resto si apre con un clic. Una canzone alla volta, che cambia sul posto insieme alla luce, con precedente e successiva e un link proprio. Niente poltroncine come indice.
+- **Canzoni:** testo in colonna stretta e caratteri grandi, riferimenti e fonti chiusi. Sul palco c'è la sedia della copertina: vuota nella maggior parte dei brani, con un oggetto appoggiato sopra per una decina, scelti dalle fonti. Gli oggetti sono usati e consumati, con la loro ombra, mai sospesi nel nero.
+- **Storia:** ogni capitolo si apre come un atto, con immagine grande nel buio, poi il racconto con le date a lato.
+- **Menu e pulsanti:** menu sempre visibile e discreto, pulsanti e link sobri.
+- **Telefono:** ha scene verticali sue, non quelle del computer ritagliate. Menu a tutto schermo da un pulsante, una sola cosa per riga, mai testi sovrapposti. Le poltrone non si toccano: le canzoni stanno in un elenco per disco che si apre.
+
 ## 9. Ordine di lavoro
 
 | Fase | Risultato | Serve il tuo sì |
@@ -162,5 +179,5 @@ La fase 2 serve a correggere il tono su un album, non su 66 schede già scritte.
 
 - **Sottotitoli dei documentari** assenti: la ricerca dipende dalla trascrizione.
 - **Post social:** Instagram e TikTok possono richiedere l'accesso, e i post cancellati non si recuperano. Si usa ciò che è pubblico o riportato dalla stampa.
-- **Accesso a GitHub:** `gh` non è collegato su questo PC. La repo è pubblica e vuota, Pages è spento: serviranno il tuo accesso e l'attivazione.
+- **Pubblicazione:** ogni push su `main` rifà controlli e sito con `.github/workflows/pubblica.yml`. Pages va acceso una volta dalle impostazioni della repo, con sorgente "GitHub Actions".
 - **Foto libere:** quella trovata è una sola; il resto sarà soprattutto grafica originale.

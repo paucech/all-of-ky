@@ -1,10 +1,9 @@
 ---
-import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import PlayerSpotify from '../../components/PlayerSpotify.astro';
 import Fonti from '../../components/Fonti.astro';
 import SchedaBrano from '../../components/SchedaBrano.astro';
-import { caricaContenuti } from '../../lib/contenuti';
+import { caricaContenuti, tracceDi } from '../../lib/contenuti';
 import { ancora, dataEstesa } from '../../lib/testo';
 
 export async function getStaticPaths() {
@@ -13,41 +12,116 @@ export async function getStaticPaths() {
 }
 const { album } = Astro.props;
 const { brani, fonti, riferimenti } = await caricaContenuti();
-const { Content } = await render(album);
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const { titolo, data, deluxe, spotify, tipo } = album.data;
 const usate = fonti.filter((f) => album.data.fonti.includes(f.id));
-const { deluxe, spotify, tipo } = album.data;
-const raccolta = tipo === 'raccolta';
-const Elenco = raccolta ? 'ul' : 'ol';
-const tracce = (edizione: string) =>
-  brani
-    .filter((b) => b.data.album === album.id && b.data.edizione === edizione)
-    .sort((x, y) => (raccolta ? x.data.data.localeCompare(y.data.data) : x.data.traccia - y.data.traccia));
-const edizioni = [
-  { titolo: 'Tracce', tracce: tracce('originale') },
-  { titolo: deluxe?.titolo ?? 'Tracce della deluxe', deluxe, tracce: tracce('deluxe') },
-].filter((e) => e.tracce.length);
+const tracce = tracceDi(album, brani);
+const Elenco = tipo === 'raccolta' ? 'ul' : 'ol';
+// Le prime due frasi restano in vista, il resto si apre
+const testo = album.rendered!.html;
+const [, inizio, resto] = testo.match(/^\s*<p>([\s\S]*?\.\s[\s\S]*?\.)\s([\s\S]*)$/) ?? [];
 ---
-<Base titolo={album.data.titolo}>
-  <h1>{album.data.titolo}</h1>
-  {album.data.data && (
-    <p>{tipo === 'ep' ? 'EP' : 'Album'}, <time datetime={album.data.data}>{dataEstesa(album.data.data)}</time></p>
-  )}
-  <Content />
-  {spotify && <PlayerSpotify id={spotify} titolo={album.data.titolo} />}
-  {edizioni.map(({ titolo, tracce, deluxe }) => (
-    <section>
-      <h2>{titolo}</h2>
-      {deluxe && (
-        <>
-          <p>Edizione deluxe, <time datetime={deluxe.data}>{dataEstesa(deluxe.data)}</time></p>
-          <PlayerSpotify id={deluxe.spotify} titolo={deluxe.titolo} />
-        </>
-      )}
-      <Elenco>
-        {tracce.map((b) => <li><a href={`#${ancora(b.id)}`}>{b.data.titolo}</a></li>)}
-      </Elenco>
-      {tracce.map((b) => <SchedaBrano brano={b} numerata={!raccolta} riferimenti={riferimenti} fonti={fonti} />)}
-    </section>
-  ))}
-  {usate.length > 0 && <section><h2>{raccolta ? 'Fonti' : "Fonti sull'album"}</h2><Fonti fonti={usate} /></section>}
+<Base titolo={titolo} descrizione={`${titolo} di Kid Yugi, canzone per canzone: di che cosa parla, chi c'è dentro, dove ascoltarla e dove leggere il testo.`}>
+  <div class="teatro">
+    <div class="fondale">
+      <div class="grana">
+        <picture class="scena muro">
+          <source media="(max-width:860px)" srcset={`${base}scene/muro-${album.id}-tel.webp`} />
+          <img src={`${base}scene/muro-${album.id}.webp`} alt={`Locandina consumata di ${titolo}, appesa a un muro sotto una lampada`} />
+        </picture>
+      </div>
+    </div>
+    <div class="testi">
+      <article class="brano" id="disco">
+        <h1 tabindex="-1">{titolo}</h1>
+        {data && <p class="fatti"><span>{tipo === 'ep' ? 'EP' : 'Album'}, <time datetime={data}>{dataEstesa(data)}</time></span></p>}
+        <div class="corpo">
+          <p class="inizio" set:html={inizio} />
+          <details>
+            <summary>Leggi la storia {tipo === 'raccolta' ? 'dei singoli' : 'del disco'}</summary>
+            <div set:html={`<p>${resto}`} />
+          </details>
+          {usate.length > 0 && <details><summary>Da dove viene</summary><Fonti fonti={usate} /></details>}
+          {spotify && <PlayerSpotify id={spotify} titolo={titolo} />}
+        </div>
+        {['originale', 'deluxe'].map((edizione) => {
+          const voci = tracce.filter((b) => b.data.edizione === edizione);
+          return voci.length > 0 && (
+            <>
+              {edizione === 'deluxe' && deluxe && (
+                <>
+                  <h2 class="disco2">{deluxe.titolo}</h2>
+                  <p>Edizione deluxe, <time datetime={deluxe.data}>{dataEstesa(deluxe.data)}</time></p>
+                  <PlayerSpotify id={deluxe.spotify} titolo={deluxe.titolo} nome="la deluxe" />
+                </>
+              )}
+              <Elenco class="tracce">
+                {voci.map(({ id, data: b }) => (
+                  <li><a href={`#${ancora(id)}`}>{b.titolo}{b.feat.length > 0 && <small>con {b.feat.join(', ')}</small>}</a></li>
+                ))}
+              </Elenco>
+            </>
+          );
+        })}
+      </article>
+      {tracce.map((b, i) => (
+        <SchedaBrano brano={b} disco={titolo} prima={tracce[i - 1]} dopo={tracce[i + 1]} riferimenti={riferimenti} fonti={fonti} />
+      ))}
+    </div>
+  </div>
 </Base>
+
+<script>
+  // Una canzone alla volta, con la sua scena. Senza script restano tutte in fila.
+  const schede = [...document.querySelectorAll<HTMLElement>('.brano')];
+  const fondale = document.querySelector<HTMLElement>('.fondale > div')!;
+  const muro = fondale.firstElementChild as HTMLElement;
+  const durata = document.documentElement.classList.contains('fermo') ? 0 : 950;
+  muro.dataset.brano = 'disco';
+
+  const mostra = (sposta = false) => {
+    const scheda = schede.find((s) => `#${s.id}` === location.hash) ?? schede[0];
+    for (const s of schede) s.hidden = s !== scheda;
+    const vecchia = fondale.lastElementChild as HTMLElement;
+    if (vecchia.dataset.brano !== scheda.id) {
+      let nuova = muro;
+      if (scheda.dataset.img) {
+        nuova = document.createElement('div');
+        nuova.className = 'scena';
+        const img = new Image();
+        img.alt = scheda.dataset.alt!;
+        img.src = scheda.dataset.img;
+        nuova.append(img);
+      }
+      nuova.dataset.brano = scheda.id;
+      nuova.classList.add('via');
+      fondale.append(nuova);
+      nuova.querySelector('img')!.decode().catch(() => {}).then(() => {
+        nuova.offsetWidth;
+        nuova.classList.remove('via');
+        setTimeout(() => {
+          if (vecchia !== fondale.lastElementChild) vecchia.remove();
+        }, durata);
+      });
+    }
+    if (sposta) {
+      scrollTo({ top: 0, behavior: 'instant' });
+      scheda.querySelector<HTMLElement>('h1, h2')!.focus({ preventScroll: true });
+    }
+  };
+
+  for (const a of document.querySelectorAll<HTMLAnchorElement>('.tracce a'))
+    a.addEventListener('pointerenter', () => (new Image().src = document.getElementById(a.hash.slice(1))!.dataset.img!));
+  document.addEventListener('click', (e) => {
+    const a = (e.target as Element).closest<HTMLAnchorElement>('.tracce a, .passa a, .torna');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    history.pushState(0, '', a.hash);
+    mostra(true);
+  });
+  history.scrollRestoration = 'manual';
+  addEventListener('popstate', () => mostra(true));
+  mostra();
+  // Chi arriva da un link a una canzone vede prima la scena, poi il testo
+  if (location.hash) addEventListener('load', () => scrollTo({ top: 0, behavior: 'instant' }));
+</script>

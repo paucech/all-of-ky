@@ -1,4 +1,4 @@
-import { getCollection } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import { controlla } from './controlli.mjs';
 
 /** Unico accesso ai contenuti: se qualcosa non torna, la build si ferma. */
@@ -19,3 +19,13 @@ export async function caricaContenuti() {
   if (errori.length) throw new Error(`Contenuti da correggere:\n- ${errori.join('\n- ')}`);
   return contenuti;
 }
+
+/** I brani di un disco: prima l'edizione originale, poi la deluxe. Le raccolte vanno per data. */
+export const tracceDi = (album: CollectionEntry<'album'>, brani: CollectionEntry<'brani'>[]) =>
+  brani
+    .filter((b) => b.data.album === album.id)
+    .sort((x, y) =>
+      album.data.tipo === 'raccolta'
+        ? x.data.data.localeCompare(y.data.data)
+        : y.data.edizione.localeCompare(x.data.edizione) || x.data.traccia - y.data.traccia,
+    );

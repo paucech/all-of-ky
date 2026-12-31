@@ -66,6 +66,8 @@ Lo stesso 30 ottobre Yugi è a Lucca, a firmare fumetti. Il fumetto è il suo.[^
 
 *Logos* l'ha scritto con Mauro Uzzeo per Sergio Bonelli Editore, cioè la casa di *Dylan Dog*. Il protagonista è lui. Finisce in coma e viene chiamato in un mondo sotterraneo dove le parole possono cambiare la realtà, e proprio per questo gli abitanti sono condannati al silenzio. Lo scambiano per l'Eletto.[^08-post-mortem-logos]
 
+<p class="figura stretta"><img src="/all-of-ky/foto/fumetto.webp" alt="La copertina di Logos, il fumetto su Kid Yugi, disegnata a colori accesi" loading="lazy" /></p>
+
 Al bambino del primo capitolo il nonno insisteva perché leggesse un libro, e lui niente, solo *Dylan Dog*. La Bonelli presenta *Logos* anche come un omaggio a quegli albi.[^08-post-mortem-logos]
 
 ## Il Festival degli altri

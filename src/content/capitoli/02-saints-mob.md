@@ -64,6 +64,8 @@ In paese, intanto, gli occhi addosso ce li hanno tutti. In una realtà piccola, 
 
 Il 14 aprile 2020 Francesco compie diciannove anni e i Saints Mob pubblicano *Punk Cake*.[^02-saints-mob-punkcake] Sono sei tracce, con la copertina disegnata da Ginko.[^02-saints-mob-genius] Dentro c'è "Yung 3P", il primo pezzo di una serie che va avanti ancora adesso. 3P si legge "tre-p", cioè trap, e infatti nel documentario il gruppo diventa Young Trap.[^02-saints-mob-trep] Y3P è anche il nome con cui oggi si presenta tutto il gruppo di amici.[^02-saints-mob-santo]
 
+<p class="figura stretta"><img src="/all-of-ky/foto/punk-cake.webp" alt="La copertina di Punk Cake: una faccia verde acido accanto a una pila di frittelle" loading="lazy" /></p>
+
 Su quel disco Ciccio aveva fatto una specie di scommessa. Un amico se la ricorda bene: diceva che se fosse andato male avrebbe smesso di fare musica. Aggiunge che forse non era nemmeno maggiorenne, e qui la memoria lo tradisce, a meno che la promessa non fosse più vecchia del disco.[^02-saints-mob-smetto] Il documentario ufficiale non dice di quale disco si trattasse. Quello di esse sì, ed era *Punk Cake*.[^02-saints-mob-smetto-berry]
 
 Fuori dalla provincia di Taranto Kid Yugi continuava a non conoscerlo nessuno, e per un po' sembrò che non dovesse succedere niente.[^02-saints-mob-smetto-berry] Secondo i patti avrebbe dovuto smettere. Cinque mesi dopo, il 25 settembre, uscì invece "Yung 3P 2".[^02-saints-mob-yung3p2]
@@ -76,7 +78,7 @@ Più che sciogliersi, a guardarla da oggi, la crew ha cambiato lavoro. Ginko fa 
 
 Prima della fine, il 26 marzo 2021, era uscito un pezzo diverso dagli altri. Si chiama "Hal 9000", come il computer di *2001: Odissea nello spazio*, quello che a metà viaggio si libera dell'equipaggio. In inglese equipaggio si dice *crew*. Sarà un caso.
 
-La base è di Lasaintbruh. Francesco ci rappa da solo, con il nome che porta ancora adesso.[^02-saints-mob-hal] Su Spotify però il brano finì sotto Saints Mob, ed è lì tuttora. A quei tempi, ad aprire la pagina, si vedeva una foto di tutto il gruppo, scattata da Alessio.[^02-saints-mob-foto]
+La base è di Lasaintbruh. Francesco ci rappa da solo, con il nome che porta ancora adesso.[^02-saints-mob-hal] Su Spotify però il brano finì sotto [Saints Mob](https://open.spotify.com/artist/4x4W3gJ1GM6MyUuC1Ajpus), ed è lì tuttora insieme a "Yung 3P 2". A quei tempi, ad aprire la pagina, si vedeva una foto di tutto il gruppo, scattata da Alessio.[^02-saints-mob-foto]
 
 [^02-saints-mob-birra]: [Noyz Narcos e Kid Yugi, Take Away](https://www.youtube.com/watch?v=SG5V5mTMZaA&t=1021), dal minuto 17:01.
 [^02-saints-mob-ginko]: [Y3P, Ginko e Ill Santo, Bolla Podcast](https://www.youtube.com/watch?v=_uCHIRaLuQk&t=223), dal minuto 3:43.

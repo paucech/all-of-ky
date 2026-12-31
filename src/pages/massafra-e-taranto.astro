@@ -1,13 +1,27 @@
 ---
-import { render } from 'astro:content';
+import Apertura from '../components/Apertura.astro';
 import Base from '../layouts/Base.astro';
 import { caricaContenuti } from '../lib/contenuti';
 
 const { pagine } = await caricaContenuti();
 const pagina = pagine.find((p) => p.id === 'massafra-e-taranto')!;
-const { Content } = await render(pagina);
+// Un paragrafo d'apertura, poi un luogo per riga: ogni titolo del testo diventa una voce che si apre
+const [testo, note] = pagina.rendered!.html.split(/(?=<section[^>]*data-footnotes)/);
+const [inizio, ...parti] = testo.split(/(?=<h2 )/);
+const luoghi = parti.map((p) => p.match(/^<h2 id="([^"]+)">(.*?)<\/h2>([\s\S]*)$/)!.slice(1));
 ---
-<Base titolo={pagina.data.titolo}>
-  <h1>{pagina.data.titolo}</h1>
-  <Content />
+<Base titolo={pagina.data.titolo} descrizione="Una guida ai posti che Kid Yugi nomina nelle canzoni: la gravina, via Muro, l'Ilva.">
+  <Apertura foto img="taranto" alt="Taranto vecchia dall'alto, tra i due mari">
+    <h1>{pagina.data.titolo}</h1>
+  </Apertura>
+  <div class="pieno prosa" set:html={inizio} />
+  <div class="pieno fila">
+    {luoghi.map(([id, titolo, corpo]) => (
+      <details name="luoghi" id={id}>
+        <summary><h2 set:html={titolo} /></summary>
+        <div class="dentro-voce prosa" set:html={corpo} />
+      </details>
+    ))}
+  </div>
+  <div class="pieno" set:html={note} />
 </Base>

@@ -1,0 +1,50 @@
+---
+import Apertura from '../components/Apertura.astro';
+import Base from '../layouts/Base.astro';
+
+const copertine = [
+  ['The Globe', 'album, 2022'],
+  ['Quarto di bue', 'EP, 2023'],
+  ['I nomi del diavolo', 'album, 2024'],
+  ['Anche gli eroi muoiono', 'album, 2026'],
+  ['Post mortem', 'edizione deluxe, 2026'],
+  ['Punk Cake', 'dei Saints Mob, 2020. La grafica è di Ginko'],
+  ['Il manifesto del Summer Tour 2026', ''],
+  ['Logos', 'fumetto, 2026, © Sergio Bonelli Editore'],
+];
+const foto = [
+  'I Saints Mob in gruppo',
+  'Kid Yugi di profilo, col cappellino',
+  'Kid Yugi davanti alla parete di fotografie',
+  'Kid Yugi con il cavallo',
+  'Il castello di Massafra',
+  "Taranto vecchia dall'alto",
+  "L'Ilva",
+];
+---
+<Base titolo="Crediti" descrizione="Chi ha fatto le immagini e i testi di All of KY.">
+  <Apertura img="palco-hybris" alt="Una sedia vuota sotto una luce calda" punto="100% 62%">
+    <h1>Crediti</h1>
+  </Apertura>
+  <div class="pieno prosa crediti">
+    <p>All of KY lo fanno dei fan. Non c'entrano Kid Yugi, la sua etichetta o chi gli organizza i concerti.</p>
+    <h2>Le immagini</h2>
+    <p>
+      Copertine, manifesti e fotografie restano di chi li ha fatti. Qui sono ritagliati, scuriti e coperti di grana.
+      I nomi di alcuni fotografi ancora ci mancano: se una foto è tua, o sai di chi è,
+      <a href="https://github.com/paucech/all-of-ky/issues">scrivilo sulla pagina del progetto</a> e la firmiamo, o la togliamo.
+    </p>
+    <ul>{copertine.map(([nome, nota]) => <li><cite>{nome}</cite>{nota && `, ${nota}`}</li>)}</ul>
+    <ul>{foto.map((f) => <li>{f}</li>)}</ul>
+    <h2>Il teatro</h2>
+    <p>
+      La sala, il palco, gli oggetti e le stanze sono modelli 3D fatti per questo sito, a partire dalla copertina
+      di <cite>The Globe</cite>. La figura sul palco viene da lì. I caratteri sono Bodoni Moda e Schibsted Grotesk.
+    </p>
+    <h2>I testi</h2>
+    <p>
+      Storia e schede le abbiamo scritte noi, e ogni pagina elenca le sue fonti. I testi delle canzoni non ci sono,
+      perché appartengono agli autori: per leggerli c'è il link a Genius o a Musixmatch.
+    </p>
+  </div>
+</Base>

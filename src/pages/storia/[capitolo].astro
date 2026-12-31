@@ -1,5 +1,6 @@
 ---
 import { render } from 'astro:content';
+import Apertura from '../../components/Apertura.astro';
 import Base from '../../layouts/Base.astro';
 import { caricaContenuti } from '../../lib/contenuti';
 import { ancora, corsivo } from '../../lib/testo';
@@ -16,22 +17,46 @@ const { capitolo, precedente, successivo } = Astro.props;
 const { titolo, periodo, eventi } = capitolo.data;
 const { Content } = await render(capitolo);
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const nome = ancora(capitolo.id);
+// [descrizione, punto da tenere in vista quando la foto si taglia]
+const foto: Record<string, [string, string?]> = {
+  massafra: ['Il castello di Massafra sopra la gravina'],
+  'saints-mob': ['I cinque Saints Mob stretti in una foto di gruppo', '50% 45%'],
+  'the-globe': ['La copertina di The Globe: lui in piedi sul palco di un teatro vuoto', '50% 60%'],
+  'il-2023': ['La copertina di Quarto di bue, illustrata: lui seduto con una mannaia in mano', '50% 70%'],
+  'i-nomi-del-diavolo': ['La copertina di I nomi del diavolo: lui sul trono, circondato dai dannati', '50% 60%'],
+  'l-anti-idolo': ['Kid Yugi di profilo, col cappellino, di notte', '50% 35%'],
+  'anche-gli-eroi-muoiono': ['Kid Yugi davanti a una parete di fotografie incorniciate', '50% 40%'],
+  'post-mortem': ['La copertina di Post mortem: una bara nera, vuota, in mezzo ai fiori secchi', '50% 30%'],
+};
+const [alt, punto] = foto[nome];
 ---
-<Base titolo={titolo}>
-  <h1>{titolo}</h1>
-  <p>{periodo}</p>
-  <details>
-    <summary>Le date del capitolo</summary>
-    <ul>
-      {eventi.map((e) => <li>{e.data}: <Fragment set:html={corsivo(e.testo)} /></li>)}
-    </ul>
-  </details>
-  <Content />
-  <nav aria-label="Capitoli">
-    <ul>
-      {precedente && <li>Capitolo precedente: <a href={`${base}storia/${ancora(precedente.id)}/`}>{precedente.data.titolo}</a></li>}
-      {successivo && <li>Capitolo successivo: <a href={`${base}storia/${ancora(successivo.id)}/`}>{successivo.data.titolo}</a></li>}
-      <li><a href={`${base}storia/`}>Tutta la storia</a></li>
-    </ul>
-  </nav>
+<Base titolo={titolo} descrizione={`${titolo}, ${periodo}. Un capitolo della storia di Kid Yugi, con le fonti.`}>
+  <Apertura foto img={nome} alt={alt} punto={punto}>
+    <a class="torna" href={`${base}storia/`}>Storia</a>
+    <h1>{titolo}</h1>
+    <p>{periodo}</p>
+  </Apertura>
+  <div class="racconto">
+    <aside>
+      <details id="date">
+        <summary>Le date del capitolo</summary>
+        <ul>
+          {eventi.map((e) => <li><b>{e.data}</b> <Fragment set:html={corsivo(e.testo)} /></li>)}
+        </ul>
+      </details>
+    </aside>
+    <div class="prosa">
+      <Content />
+      <nav class="passa" aria-label="Capitoli">
+        {precedente && <a href={`${base}storia/${ancora(precedente.id)}/`}><small>Prima</small>{precedente.data.titolo}</a>}
+        {successivo && <a href={`${base}storia/${ancora(successivo.id)}/`}><small>Dopo</small>{successivo.data.titolo}</a>}
+      </nav>
+    </div>
+  </div>
 </Base>
+
+<script>
+  // Sul computer le date stanno aperte a lato del racconto
+  if (matchMedia('(min-width: 861px)').matches) document.querySelector<HTMLDetailsElement>('#date')!.open = true;
+</script>

@@ -1,35 +1,27 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { caricaContenuti } from '../../lib/contenuti';
-import { dataEstesa } from '../../lib/testo';
 
-const { album } = await caricaContenuti();
+const { album, brani, feat } = await caricaContenuti();
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-const dischi = album
-  .filter((a) => a.data.tipo !== 'raccolta')
-  .sort((x, y) => (x.data.data ?? '').localeCompare(y.data.data ?? ''));
-const raccolte = album.filter((a) => a.data.tipo === 'raccolta');
+// Lo stesso ordine delle locandine nel render: i dischi per data, i singoli per ultimi
+const dischi = album.sort((x, y) => (x.data.data ?? '9').localeCompare(y.data.data ?? '9'));
 ---
 <Base titolo="Musica">
-  <h1>Musica</h1>
-  <h2>Dischi</h2>
-  <ul>
-    {dischi.map(({ id, data: d }) => (
-      <li>
-        <a href={`${base}musica/${id}/`}>{d.titolo}</a>, {d.tipo === 'ep' ? 'EP' : 'album'},{' '}
-        <time datetime={d.data}>{dataEstesa(d.data!)}</time>
-        {d.deluxe && <>. Deluxe: {d.deluxe.titolo}, <time datetime={d.deluxe.data}>{dataEstesa(d.deluxe.data)}</time></>}
-      </li>
-    ))}
-  </ul>
-  {raccolte.length > 0 && (
-    <>
-      <h2>Fuori dai dischi</h2>
-      <ul>
-        {raccolte.map((a) => <li><a href={`${base}musica/${a.id}/`}>{a.data.titolo}</a></li>)}
-      </ul>
-    </>
-  )}
-  <h2>Ospite di altri</h2>
-  <p><a href={`${base}musica/appare-anche-in/`}>Appare anche in</a></p>
+  <div class="muro-lungo">
+    <h1>Musica</h1>
+    <div class="grana"><img class="lungo" src={`${base}scene/muro-tutti.webp`} alt="" /></div>
+    <nav aria-label="I dischi">
+      {dischi.map(({ id, data: d }, i) => (
+        <a href={`${base}musica/${id}/`} style={`--l:${(50 + (i - 2) * 19.08 - 7.7).toFixed(2)}%`}>
+          <img src={`${base}scene/muro-${id}-tel.webp`} alt="" loading="lazy" />
+          <span>
+            {d.titolo}
+            <small>{[d.data?.slice(0, 4), `${brani.filter((b) => b.data.album === id).length} canzoni`].filter(Boolean).join(', ')}</small>
+          </span>
+        </a>
+      ))}
+    </nav>
+  </div>
+  <p class="pieno">Poi ci sono i dischi degli altri: <a href={`${base}musica/appare-anche-in/`}>{feat.length} canzoni in cui è ospite</a>.</p>
 </Base>

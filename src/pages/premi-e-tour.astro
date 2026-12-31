@@ -1,5 +1,6 @@
 ---
 import { render } from 'astro:content';
+import Apertura from '../components/Apertura.astro';
 import Base from '../layouts/Base.astro';
 import { caricaContenuti } from '../lib/contenuti';
 import { dataEstesa } from '../lib/testo';
@@ -18,44 +19,60 @@ const tabelle = [
   { titolo: 'Singoli', voci: alti.filter((c) => c.data.tipo === 'singolo') },
 ];
 const date = concerti.sort((a, b) => b.data.data.localeCompare(a.data.data));
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const anni = [...new Set(date.map((c) => c.data.data.slice(0, 4)))];
 ---
-<Base titolo={pagina.data.titolo}>
-  <h1>{pagina.data.titolo}</h1>
-  <Content />
-  <h2 id="certificazioni">Certificazioni</h2>
-  <p>Per ogni titolo, il livello più alto raggiunto e la settimana in cui la FIMI l'ha assegnato.</p>
-  {tabelle.map((t) => (
-    <table>
-      <caption>{t.titolo}</caption>
-      <thead><tr><th scope="col">Titolo</th><th scope="col">Livello</th><th scope="col">Quando</th></tr></thead>
-      <tbody>
-        {t.voci.map(({ data: c }) => (
-          <tr>
-            <th scope="row">{c.titolo}{c.artista && ` (di ${c.artista})`}</th>
-            <td>{c.quanti > 1 ? `${c.quanti} dischi di ${c.livello}` : `disco di ${c.livello}`.replace('di oro', "d'oro")}</td>
-            <td>{settimana(c.settimana)}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
-  ))}
-  <h2 id="concerti">Concerti</h2>
-  <p>
-    Dal più recente. Le date segnate come annunciate vengono dai calendari o dai comunicati:
-    che si sia suonato davvero non l'abbiamo potuto controllare. Mancano quelle prima del 2022, di cui non abbiamo trovato un calendario.
-  </p>
-  {anni.map((anno) => (
-    <section>
-      <h3>{anno}</h3>
-      <ul>
-        {date.filter((c) => c.data.data.startsWith(anno)).map(({ data: c }) => (
-          <li>
-            <time datetime={c.data}>{dataEstesa(c.data)}</time>, <a href={url[c.fonti[0]].url}>{c.nome}</a>
-            {`, ${[c.luogo, c.citta].filter(Boolean).join(', ')}${c.nota ? `. ${c.nota}` : ''}`}
-          </li>
-        ))}
-      </ul>
-    </section>
-  ))}
+<Base titolo={pagina.data.titolo} descrizione="Le certificazioni FIMI e le date dei concerti di Kid Yugi, anno per anno.">
+  <Apertura img="stanza-foyer" alt="Il foyer di un vecchio teatro, con le locandine alle pareti e il botteghino">
+    <h1>{pagina.data.titolo}</h1>
+  </Apertura>
+  <div class="pieno due">
+    <div class="prosa"><Content /></div>
+    <img src={`${base}foto/tour.webp`} alt="Il manifesto del Summer Tour 2026: Kid Yugi canta a braccio teso contro un cielo rosso" loading="lazy" />
+  </div>
+  <div class="pieno fila">
+    <h2 id="certificazioni">Certificazioni</h2>
+    <p>Per ogni titolo, il livello più alto raggiunto e la settimana in cui la FIMI l'ha assegnato.</p>
+    {tabelle.map((t) => (
+      <details name="certificazioni">
+        <summary>{t.titolo}<span>{t.voci.length}</span></summary>
+        <table>
+          <caption>{t.titolo}</caption>
+          <thead><tr><th scope="col">Titolo</th><th scope="col">Livello</th><th scope="col">Quando</th></tr></thead>
+          <tbody>
+            {t.voci.map(({ data: c }) => (
+              <tr>
+                <th scope="row">{c.titolo}{c.artista && ` (di ${c.artista})`}</th>
+                <td>{c.quanti > 1 ? `${c.quanti} dischi di ${c.livello}` : `disco di ${c.livello}`.replace('di oro', "d'oro")}</td>
+                <td>{settimana(c.settimana)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </details>
+    ))}
+  </div>
+  <div class="pieno fila">
+    <h2 id="concerti">Concerti</h2>
+    <p>
+      Dal più recente. Le date segnate come annunciate vengono dai calendari o dai comunicati:
+      che si sia suonato davvero non l'abbiamo potuto controllare. Mancano quelle prima del 2022, di cui non abbiamo trovato un calendario.
+    </p>
+    {anni.map((anno) => {
+      const voci = date.filter((c) => c.data.data.startsWith(anno));
+      return (
+        <details name="concerti">
+          <summary>{anno}<span>{voci.length} {voci.length === 1 ? 'data' : 'date'}</span></summary>
+          <ul class="date">
+            {voci.map(({ data: c }) => (
+              <li>
+                <time datetime={c.data}>{dataEstesa(c.data)}</time>, <a href={url[c.fonti[0]].url}>{c.nome}</a>
+                {`, ${[c.luogo, c.citta].filter(Boolean).join(', ')}${c.nota ? `. ${c.nota}` : ''}`}
+              </li>
+            ))}
+          </ul>
+        </details>
+      );
+    })}
+  </div>
 </Base>

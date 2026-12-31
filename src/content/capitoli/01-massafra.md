@@ -68,6 +68,8 @@ Su di lui gira anche una leggenda, quella del rapper che voleva fare il bibliote
 
 L'Ilva la vede dal balcone. La vedeva da casa dei genitori e la vede da quella in cui oggi abita da solo.[^01-massafra-balcone] È l'acciaieria di Taranto, la più estesa d'Europa, e quando nacque nel 1965 l'Italia ne andava fiera. Nel 2012 il tribunale ne sequestrò una parte e scrisse che quelle emissioni portavano malattie e morte.[^01-massafra-ilva] Francesco aveva undici anni.
 
+<p class="figura"><img src="/all-of-ky/foto/ilva.webp" alt="L'acciaieria di Taranto dall'alto, con una ciminiera a righe" loading="lazy" /></p>
+
 A fargliela sentire vicina è stata una canzone. Si chiama "Fume Scure", è in dialetto tarantino e l'ha scritta Fido Guido, che da quelle parti è una leggenda. Francesco e i suoi amici la cantavano a squarciagola, da bambini, e cantandola quel problema enorme diventava anche loro.[^01-massafra-nonno] Molto più tardi ne farà un remix, in un disco che parla del diavolo. Per lui il diavolo di quella terra è lì, sotto il fumo.[^01-massafra-balcone]
 
 C'è una frase che al bar, dalle sue parti, torna in ogni discussione sulla fabbrica: vivere o mangiare. Lui a lavorare là dentro non ci ha mai pensato.[^01-massafra-nonno]

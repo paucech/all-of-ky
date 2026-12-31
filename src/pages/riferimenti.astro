@@ -1,4 +1,5 @@
 ---
+import Apertura from '../components/Apertura.astro';
 import Base from '../layouts/Base.astro';
 import { caricaContenuti } from '../lib/contenuti';
 import { ancora, corsivo } from '../lib/testo';
@@ -21,30 +22,33 @@ const gruppi = Object.entries(tipi).map(([tipo, titolo]) => ({
   voci: riferimenti.filter((r) => r.data.tipo === tipo).sort((x, y) => x.data.nome.localeCompare(y.data.nome, 'it')),
 }));
 ---
-<Base titolo="Riferimenti">
-  <h1>Riferimenti</h1>
-  <p>
-    {riferimenti.length} cose che Kid Yugi nomina o ruba nelle sue canzoni, e i brani in cui le trovi.
-    Dove lui non ha spiegato una citazione, l'abbiamo riconosciuta noi.
-  </p>
-  <ul>
-    {gruppi.map((g) => <li><a href={`#${g.tipo}`}>{g.titolo}</a> ({g.voci.length})</li>)}
-  </ul>
-  {gruppi.map((g) => (
-    <section id={g.tipo}>
-      <h2>{g.titolo}</h2>
-      {g.voci.map(({ id, data: r }) => (
-        <article id={id}>
-          <h3>{r.nome}</h3>
-          {(r.autore || r.anno) && <p>{[r.autore, r.anno].filter(Boolean).join(', ')}</p>}
-          <p set:html={corsivo(r.nota)} />
-          <p>
-            In {brani
-              .filter((b) => b.data.riferimenti.includes(id))
-              .map((b, i) => <>{i > 0 && ', '}<a href={`${base}musica/${b.data.album}/#${ancora(b.id)}`}>{b.data.titolo}</a></>)}
-          </p>
-        </article>
-      ))}
-    </section>
-  ))}
+<Base titolo="Riferimenti" descrizione={`${riferimenti.length} libri, film, miti e persone citati nelle canzoni di Kid Yugi, e i brani in cui si trovano.`}>
+  <Apertura img="stanza-riferimenti" alt="La biblioteca di un vecchio teatro, con una pila di libri e una candela sul tavolo">
+    <h1>Riferimenti</h1>
+    <p>
+      {riferimenti.length} cose che Kid Yugi nomina o ruba nelle sue canzoni, e i brani in cui le trovi.
+      Dove lui non ha spiegato una citazione, l'abbiamo riconosciuta noi.
+    </p>
+  </Apertura>
+  <div class="pieno fila">
+    {gruppi.map((g) => (
+      <details name="scaffale" id={g.tipo}>
+        <summary>{g.titolo}<span>{g.voci.length}</span></summary>
+        <div class="voci">
+          {g.voci.map(({ id, data: r }) => (
+            <details class="voce" id={id}>
+              <summary>{r.nome}</summary>
+              {(r.autore || r.anno) && <p class="chi">{[r.autore, r.anno].filter(Boolean).join(', ')}</p>}
+              <p set:html={corsivo(r.nota)} />
+              <p>
+                In {brani
+                  .filter((b) => b.data.riferimenti.includes(id))
+                  .map((b, i) => <>{i > 0 && ', '}<a href={`${base}musica/${b.data.album}/#${ancora(b.id)}`}>{b.data.titolo}</a></>)}
+              </p>
+            </details>
+          ))}
+        </div>
+      </details>
+    ))}
+  </div>
 </Base>

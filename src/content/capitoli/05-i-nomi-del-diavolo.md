@@ -38,6 +38,8 @@ Fosse stato per lui sarebbe uscito prima. [Ciro Buccolieri](https://www.instagra
 
 All'inizio di gennaio esce "Paganini", e nel ritornello Yugi canta con l'autotune. Nei commenti qualcuno ha già la spiegazione: è arrivata la major e gli ha imposto il ritornello intonato.
 
+<p class="figura"><img src="/all-of-ky/foto/paganini.webp" alt="Kid Yugi di notte con una mantella rossa, accanto a un cavallo" loading="lazy" /></p>
+
 Era andata al contrario. L'autotune lo aveva voluto lui, e Buccolieri gli aveva chiesto perché non lo facesse rappato. L'idea che l'etichetta ti prenda e ti cambi, secondo Yugi, è rimasta agli anni Novanta. Una major ti compra perché quello che fai funziona già.[^05-i-nomi-del-diavolo-major]
 
 Il 15 febbraio arriva il teaser, in bianco e nero, con un attore di teatro, Mino Profico, che recita Bulgakov.[^05-i-nomi-del-diavolo-teaser] Il titolo veniva da Golding, ma tutto quello che si vede viene dal *Maestro e Margherita*. Sulla copertina Yugi è il diavolo in trono, e i dannati salgono a baciargli la mano e il ginocchio, come al gran ballo di Satana.[^05-i-nomi-del-diavolo-copertina]

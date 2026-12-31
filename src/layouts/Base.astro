@@ -1,9 +1,13 @@
 ---
+import '../stili/sito.css';
+
 interface Props {
   titolo: string;
+  descrizione?: string;
 }
-const { titolo } = Astro.props;
+const { titolo, descrizione = 'La storia, le canzoni e i dischi di Kid Yugi, raccontati da fan e con le fonti da aprire.' } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const intero = titolo === 'All of KY' ? titolo : `${titolo} | All of KY`;
 const menu = [
   ['Home', ''],
   ['Storia', 'storia/'],
@@ -16,26 +20,78 @@ const menu = [
 const qui = Astro.url.pathname.replace(/\/?$/, '/');
 // "page" sulla voce esatta, "true" sulla sezione che contiene la pagina
 const corrente = (href: string) => (qui === href ? 'page' : href !== base && qui.startsWith(href) ? 'true' : undefined);
+const font = 'https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&display=swap';
 ---
 <!doctype html>
 <html lang="it">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <title>{titolo === 'All of KY' ? titolo : `${titolo} | All of KY`}</title>
+    <title>{intero}</title>
+    <meta name="description" content={descrizione} />
+    <meta property="og:title" content={intero} />
+    <meta property="og:description" content={descrizione} />
+    <meta property="og:image" content={new URL(`${base}scene/anteprima.jpg`, Astro.site)} />
+    <link rel="icon" href={`${base}icona.svg`} />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href={font} />
+    <script is:inline>
+      document.documentElement.classList.toggle('fermo', (localStorage.luci ?? (matchMedia('(prefers-reduced-motion:reduce)').matches ? '0' : '1')) === '0');
+    </script>
   </head>
   <body>
-    <a href="#contenuto">Vai al contenuto</a>
-    <nav aria-label="Principale">
-      <ul>
-        {menu.map(([nome, percorso]) => <li><a href={base + percorso} aria-current={corrente(base + percorso)}>{nome}</a></li>)}
-      </ul>
-    </nav>
+    <a class="salta" href="#contenuto">Vai al contenuto</a>
+    <header class="testa">
+      <a class="marchio" href={base} aria-current={corrente(base)}>All of KY</a>
+      <button class="apri" type="button" popovertarget="menu">Menu</button>
+      <nav class="menu" id="menu" popover aria-label="Principale">
+        <button class="chiudi" type="button" popovertarget="menu" popovertargetaction="hide">Chiudi</button>
+        {menu.map(([nome, percorso]) => <a href={base + percorso} aria-current={corrente(base + percorso)}>{nome}</a>)}
+        <button type="button" id="luci" hidden></button>
+      </nav>
+    </header>
     <main id="contenuto">
       <slot />
     </main>
     <footer>
-      <p>Sito non ufficiale, fatto da fan</p>
+      <span>Sito non ufficiale, fatto da fan</span>
+      <a href={`${base}crediti/`}>Crediti</a>
     </footer>
   </body>
 </html>
+
+<script>
+  const luci = document.getElementById('luci')!;
+  const fermo = document.documentElement.classList.contains('fermo');
+  luci.textContent = fermo ? 'Accendi le luci' : 'Ferma le luci';
+  luci.hidden = false;
+  luci.onclick = () => {
+    localStorage.luci = fermo ? '1' : '0';
+    location.reload();
+  };
+
+  // Le note a piè di pagina stanno chiuse, come le fonti delle altre pagine.
+  const note = document.querySelector<HTMLElement>('section[data-footnotes]');
+  if (note) {
+    const d = document.createElement('details');
+    const s = document.createElement('summary');
+    s.textContent = `Note e fonti (${note.querySelectorAll('ol > li').length})`;
+    d.className = 'note';
+    note.before(d);
+    d.append(s, note);
+  }
+
+  // Un link verso qualcosa che sta in un elenco chiuso apre l'elenco.
+  const apri = () => {
+    const meta = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!meta) return;
+    let chiuso = false;
+    for (let d = meta.closest('details'); d; d = d.parentElement!.closest('details')) {
+      chiuso ||= !d.open;
+      d.open = true;
+    }
+    if (chiuso) meta.scrollIntoView();
+  };
+  addEventListener('hashchange', apri);
+  apri();
+</script>

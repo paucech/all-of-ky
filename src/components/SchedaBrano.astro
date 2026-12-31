@@ -1,15 +1,18 @@
 ---
 import { render, type CollectionEntry } from 'astro:content';
 import Fonti from './Fonti.astro';
+import { scenaDi } from '../lib/scena';
 import { amici, ancora, corsivo, dataEstesa } from '../lib/testo';
 
 interface Props {
   brano: CollectionEntry<'brani'>;
-  numerata: boolean;
+  disco: string;
+  prima?: CollectionEntry<'brani'>;
+  dopo?: CollectionEntry<'brani'>;
   riferimenti: CollectionEntry<'riferimenti'>[];
   fonti: CollectionEntry<'fonti'>[];
 }
-const { brano, numerata, riferimenti, fonti } = Astro.props;
+const { brano, disco, prima, dopo, riferimenti, fonti } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const b = brano.data;
 const { Content } = await render(brano);
@@ -19,37 +22,40 @@ const sito = new URL(b.testo).hostname.includes('genius') ? 'Genius' : 'Musixmat
 const [servizio, ascolta] = b.spotify
   ? ['Spotify', `https://open.spotify.com/track/${b.spotify}`]
   : ['Apple Music', b.ascolta];
+const scena = scenaDi(brano);
 ---
-<article id={ancora(brano.id)}>
-  <h3>{numerata && `${b.traccia}. `}{b.titolo}</h3>
-  <dl>
-    {b.feat.length > 0 && <><dt>Con</dt><dd>{b.feat.join(', ')}</dd></>}
-    {b.produttori.length > 0 && <><dt>Produzione</dt><dd set:html={amici(b.produttori.join(', '))} /></>}
-    <dt>Durata</dt><dd>{b.durata}</dd>
-    <dt>Uscita</dt><dd><time datetime={b.data}>{dataEstesa(b.data)}</time></dd>
+<article class="brano" id={ancora(brano.id)} data-img={`${base}scene/${scena.img}.webp`} data-alt={scena.alt}>
+  <a class="torna" href="#disco">{disco}</a>
+  <h2 tabindex="-1">{b.titolo}</h2>
+  <dl class="fatti">
+    {b.feat.length > 0 && <div><dt>Con</dt><dd>{b.feat.join(', ')}</dd></div>}
+    {b.produttori.length > 0 && <div><dt>Produzione</dt><dd set:html={amici(b.produttori.join(', '))} /></div>}
+    <div><dt>Durata</dt><dd>{b.durata}</dd></div>
+    <div><dt>Uscita</dt><dd><time datetime={b.data}>{dataEstesa(b.data)}</time></dd></div>
   </dl>
-  {b.interpretazione && <p><strong>Interpretazione nostra</strong></p>}
-  <Content />
-  {citati.length > 0 && (
-    <>
-      <h4>Riferimenti</h4>
-      <ul>
-        {citati.map(({ id, data: r }) => (
-          <li>
-            <a href={`${base}riferimenti/#${id}`}>{r.nome}</a>{[r.autore, r.anno].filter(Boolean).map((x) => `, ${x}`)}. <Fragment set:html={corsivo(r.nota)} />
-          </li>
-        ))}
-      </ul>
-    </>
-  )}
-  <p>
-    <a href={ascolta} aria-label={`Ascolta su ${servizio}: ${b.titolo}`}>Ascolta su {servizio}</a>
-    <a href={b.testo} aria-label={`Leggi il testo su ${sito}: ${b.titolo}`}>Leggi il testo su {sito}</a>
-  </p>
-  {usate.length > 0 && (
-    <>
-      <h4>Fonti</h4>
-      <Fonti fonti={usate} />
-    </>
-  )}
+  <div class="corpo">
+    {b.interpretazione && <p><strong>Interpretazione nostra</strong></p>}
+    <Content />
+    <p class="azioni">
+      <a href={ascolta} aria-label={`Ascolta su ${servizio}: ${b.titolo}`}>Ascolta su {servizio}</a>
+      <a href={b.testo} aria-label={`Leggi il testo su ${sito}: ${b.titolo}`}>Leggi il testo su {sito}</a>
+    </p>
+    {citati.length > 0 && (
+      <details>
+        <summary>{citati.length} {citati.length === 1 ? 'riferimento' : 'riferimenti'}</summary>
+        <ul>
+          {citati.map(({ id, data: r }) => (
+            <li>
+              <a href={`${base}riferimenti/#${id}`}>{r.nome}</a>{[r.autore, r.anno].filter(Boolean).map((x) => `, ${x}`)}. <Fragment set:html={corsivo(r.nota)} />
+            </li>
+          ))}
+        </ul>
+      </details>
+    )}
+    {usate.length > 0 && <details><summary>Da dove viene</summary><Fonti fonti={usate} /></details>}
+  </div>
+  <nav class="passa" aria-label="Altre canzoni">
+    {prima && <a href={`#${ancora(prima.id)}`}><small>Prima</small>{prima.data.titolo}</a>}
+    {dopo && <a href={`#${ancora(dopo.id)}`}><small>Dopo</small>{dopo.data.titolo}</a>}
+  </nav>
 </article>

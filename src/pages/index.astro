@@ -1,38 +1,156 @@
 ---
 import Base from '../layouts/Base.astro';
-import { caricaContenuti } from '../lib/contenuti';
+import posti from '../lib/posti.json';
+import { caricaContenuti, tracceDi } from '../lib/contenuti';
+import { ancora } from '../lib/testo';
 
-const { riferimenti, concerti, certificazioni } = await caricaContenuti();
+const { album, brani, riferimenti, concerti, certificazioni } = await caricaContenuti();
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-const ingressi = [
-  ['Storia', 'storia/', "Otto capitoli, dalla bancarella del padre all'autopsia di Post mortem."],
-  ['Musica', 'musica/', 'Una pagina per disco e una scheda per ogni brano, con il link per ascoltarlo e quello al testo.'],
-  ['Riferimenti', 'riferimenti/', `Dostoevskij, Tsukamoto, i Pokémon: ${riferimenti.length} citazioni e le canzoni in cui stanno.`],
-  ['Massafra e Taranto', 'massafra-e-taranto/', "Le gravine, via Muro, l'Ilva che si vede dal balcone."],
-  ['Parole sue', 'parole-sue/', 'Le interviste, i podcast e i documentari, con quello che ci trovi dentro.'],
-  ['Premi e tour', 'premi-e-tour/', `${certificazioni.length} dischi certificati e ${concerti.length} date, dai locali ai palazzetti.`],
-];
+const dischi = ['the-globe', 'i-nomi-del-diavolo', 'anche-gli-eroi-muoiono', 'quarto-di-bue', 'singoli'].map((id) => {
+  const a = album.find((x) => x.id === id)!;
+  return { id, titolo: a.data.titolo, brani: tracceDi(a, brani) };
+});
+const link = (b: (typeof brani)[number]) => `${base}musica/${b.data.album}/#${ancora(b.id)}`;
+
+// Ogni poltrona del render (posti.json: disco, x, y, larghezza, altezza in %) prende il brano successivo del suo disco
+const code = Object.fromEntries(dischi.map((d) => [d.id, [...d.brani]]));
+const poltrone = (posti as [string, number, number, number, number][]).map(([disco, x, y, w, h]) => {
+  const brano = code[disco].shift();
+  if (!brano) throw new Error(`Più poltrone che brani in ${disco}: rifare il render della sala`);
+  return { brano, x, y, w, h, disco: dischi.find((d) => d.id === disco)!.titolo };
+});
+if (Object.values(code).some((c) => c.length)) throw new Error('Più brani che poltrone: rifare il render della sala');
+const prima = poltrone.find((p) => p.brano.id.endsWith('back-n-forth'))!;
+const faro = `--x0:${prima.x + prima.w / 2}%;--y0:${prima.y + prima.w * 0.75}%;--r0:${prima.w * 1.35};--x1:19.05%;--y1:83.23%;--r1:19.74`;
+
+// Le stanze del teatro in sezione, in unità del modello 3D: x da -8.7 a 8.7, z attorno a 5.72
+const X = (x: number) => ((x + 8.7) / 17.4) * 100;
+const alto = (17.4 * 1540) / 2240;
+const Z = (z: number) => ((5.72 + alto / 2 - z) / alto) * 100;
+const stanze = (
+  [
+    ['Riferimenti', 'riferimenti/', `Dostoevskij, Tsukamoto, i Pokémon: ${riferimenti.length} citazioni e le canzoni in cui stanno.`, -8, -3.28, 6.46, 10],
+    ['Musica', 'musica/', 'Una pagina per disco e una scheda per ogni brano, con il link per ascoltarlo e quello al testo.', -3.12, 3.12, 2.86, 10],
+    ['Massafra e Taranto', 'massafra-e-taranto/', "Le gravine, via Muro, l'Ilva che si vede dal balcone.", 3.28, 8, 6.46, 10],
+    ['Storia', 'storia/', "Otto capitoli, dalla bancarella del padre all'autopsia di Post mortem.", -8, -3.28, 2.86, 6.3],
+    ['Parole sue', 'parole-sue/', 'Le interviste, i podcast e i documentari, con quello che ci trovi dentro.', 3.28, 8, 2.86, 6.3],
+    ['Premi e tour', 'premi-e-tour/', `${certificazioni.length} dischi certificati e ${concerti.length} date, dai locali ai palazzetti.`, -8, 8, 0, 2.7],
+  ] as [string, string, string, number, number, number, number][]
+).map(([nome, percorso, riga, x0, x1, z0, z1]) => {
+  const l = X(x0), t = Z(z1), w = X(x1) - l, h = Z(z0) - t;
+  // Sul telefono ogni stanza è una striscia: di quelle larghe si vede il centro
+  const [lt, wt] = w < 50 ? [l, w] : [30, 40];
+  const a = ((1540 / 2240) * 100) / wt;
+  const byt = ((((t + h / 2) / 100) * a - 0.17) / (a - 0.34)) * 100;
+  const p = (n: number) => `${n.toFixed(2)}%`;
+  return {
+    nome, percorso, riga,
+    stile: `--l:${p(l)};--t:${p(t)};--w:${p(w)};--h:${p(h)};--bw:${p(10000 / w)};--bx:${p((l / (100 - w)) * 100)};--by:${p((t / (100 - h)) * 100)};--bwt:${p(10000 / wt)};--bxt:${p((lt / (100 - wt)) * 100)};--byt:${p(byt)}`,
+  };
+});
 ---
 <Base titolo="All of KY">
-  <h1>All of KY</h1>
-  <p>Questo è un sito di fan. Kid Yugi non c'entra, e nemmeno la sua etichetta.</p>
-  <p>
-    Kid Yugi si chiama Francesco Stasi, è nato nel 2001 e viene da Massafra, in provincia di Taranto. Da ragazzino
-    faceva freestyle col nome di Abisso. Voleva scrivere romanzi. Il primo album, <cite>The Globe</cite>, se l'è pagato
-    da solo nel 2022, dopo tre anni a Bari, dove si era iscritto a Lettere. Il secondo, <cite>I nomi del diavolo</cite>, è
-    stato il disco più venduto in Italia nel 2024 tra cd, vinili e cassette. Il terzo si intitola <cite>Anche gli eroi muoiono</cite> e l'ha
-    portato nei palazzetti. A Massafra ci abita ancora.
-  </p>
-  <p>
-    La sua storia sta sparsa tra interviste, podcast, documentari e articoli. L'abbiamo messa in fila qui, con le fonti
-    da aprire e controllare.
-  </p>
-  <ul>
-    {ingressi.map(([nome, percorso, riga]) => (
-      <li>
-        <h2><a href={base + percorso}>{nome}</a></h2>
-        <p>{riga}</p>
-      </li>
+  <div class="sala">
+    <div class="quadro grana" style={faro}>
+      {[['buia', 'buia'], ['accesa', 'acc']].map(([img, classe]) => (
+        <picture class={classe}>
+          <source media="(max-width:860px)" srcset={`${base}scene/${img}-tel.webp`} />
+          <img src={`${base}scene/${img}.webp`} alt="" />
+        </picture>
+      ))}
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <filter id="pieghe" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency=".009 .0004" numOctaves="1" seed="4"></feTurbulence>
+          <feDisplacementMap in="SourceGraphic" scale="18" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+          <feGaussianBlur stdDeviation=".7"></feGaussianBlur>
+        </filter>
+      </svg>
+      <div class="stoffa">
+        <h1 aria-label="All of KY"><small aria-hidden="true">All of</small><b aria-hidden="true">KY</b></h1>
+        <p class="dico" aria-hidden="true"><small></small> <b></b></p>
+      </div>
+      <img class="lui" src={`${base}scene/lui.webp`} alt="Kid Yugi in piedi sul palco vuoto, accanto a una sedia. Dalla copertina di The Globe" />
+      <nav class="posti" aria-label="Le canzoni, una per poltrona">
+        {poltrone.map(({ brano, disco, x, y, w, h }) => (
+          <a href={link(brano)} style={`left:${x}%;top:${y}%;width:${w}%;height:${h}%`} data-titolo={brano.data.titolo} data-disco={disco} aria-label={`${brano.data.titolo}, ${disco}`} />
+        ))}
+      </nav>
+    </div>
+  </div>
+  <div class="dentro">
+    <p class="chi">
+      <b>Questo è un sito di fan. Kid Yugi non c'entra, e nemmeno la sua etichetta.</b>{' '}
+      Kid Yugi si chiama Francesco Stasi, è nato nel 2001 e viene da Massafra, in provincia di Taranto. Da ragazzino
+      faceva freestyle col nome di Abisso. Voleva scrivere romanzi. Il primo album, <cite>The Globe</cite>, se l'è pagato
+      da solo nel 2022, dopo tre anni a Bari, dove si era iscritto a Lettere. Il secondo, <cite>I nomi del diavolo</cite>, è
+      stato il disco più venduto in Italia nel 2024 tra cd, vinili e cassette. Il terzo si intitola <cite>Anche gli eroi muoiono</cite> e l'ha
+      portato nei palazzetti. A Massafra ci abita ancora.
+    </p>
+  </div>
+  <nav class="tel" aria-label="Le canzoni, disco per disco">
+    {dischi.map((d) => (
+      <details name="dischi">
+        <summary>{d.titolo}<span>{d.brani.length} canzoni</span></summary>
+        <ul>{d.brani.map((b) => <li><a href={link(b)}>{b.data.titolo}</a></li>)}</ul>
+      </details>
     ))}
-  </ul>
+  </nav>
+  <div class="dentro stanze">
+    <nav class="casa" style={`--sezione:url(${base}scene/sezione.webp)`} aria-label="Le sezioni, stanza per stanza">
+      <img src={`${base}scene/sezione.webp`} alt="" loading="lazy" />
+      {stanze.map((s) => <a href={base + s.percorso} style={s.stile}><h2>{s.nome}</h2><span>{s.riga}</span></a>)}
+    </nav>
+  </div>
 </Base>
+
+<script>
+  // Il faro va sulla poltrona e il titolo della canzone prende il posto di KY sul telo.
+  const quadro = document.querySelector<HTMLElement>('.quadro')!;
+  const [disco, titolo] = document.querySelector('.dico')!.children as unknown as [HTMLElement, HTMLElement];
+  const largo = () => {
+    const r = document.createRange();
+    r.selectNodeContents(titolo);
+    return (r.getBoundingClientRect().width / quadro.clientWidth) * 100;
+  };
+  const scrivi = (t: string) => {
+    titolo.textContent = t;
+    titolo.style.fontSize = '10cqw';
+    let corpo = Math.min(17, 540 / largo());
+    if (corpo < 9 && t.includes(' ')) {
+      const meta = t.length / 2;
+      const spazi = [...t.matchAll(/ /g)].map((m) => m.index);
+      const a = spazi.reduce((x, y) => (Math.abs(y - meta) < Math.abs(x - meta) ? y : x));
+      titolo.replaceChildren(t.slice(0, a), document.createElement('br'), t.slice(a + 1));
+      corpo = Math.min(8.2, 540 / largo());
+    }
+    titolo.style.fontSize = `${corpo}cqw`;
+  };
+  const spegni = () => {
+    quadro.classList.remove('su');
+    for (const p of ['--x', '--y', '--r']) quadro.style.removeProperty(p);
+  };
+  for (const a of document.querySelectorAll<HTMLAnchorElement>('.posti a')) {
+    const accendi = () => {
+      const [l, t, w] = [a.style.left, a.style.top, a.style.width].map(parseFloat);
+      quadro.style.setProperty('--x', `${l + w / 2}%`);
+      quadro.style.setProperty('--y', `${t + w * 0.75}%`);
+      quadro.style.setProperty('--r', `${((w * 1.35) / 100) * quadro.clientWidth}px`);
+      disco.textContent = a.dataset.disco!;
+      scrivi(a.dataset.titolo!);
+      quadro.classList.add('su');
+    };
+    // Col dito il primo tocco accende, il secondo apre
+    let primoTocco = false;
+    a.addEventListener('pointerenter', (e) => e.pointerType !== 'touch' && accendi());
+    a.addEventListener('focus', accendi);
+    a.addEventListener('pointerleave', spegni);
+    a.addEventListener('blur', spegni);
+    a.addEventListener('pointerdown', (e) => (primoTocco = e.pointerType === 'touch' && quadro.dataset.acceso !== a.href));
+    a.addEventListener('click', (e) => {
+      if (!primoTocco) return;
+      e.preventDefault();
+      quadro.dataset.acceso = a.href;
+      accendi();
+    });
+  }
+</script>
