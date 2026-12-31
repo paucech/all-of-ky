@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-import posti from '../lib/posti.json';
 import { caricaContenuti, tracceDi } from '../lib/contenuti';
+import { sedute } from '../lib/platea';
 import { ancora } from '../lib/testo';
 
 const { album, brani, riferimenti, concerti, certificazioni } = await caricaContenuti();
@@ -10,18 +10,15 @@ const dischi = ['the-globe', 'i-nomi-del-diavolo', 'anche-gli-eroi-muoiono', 'qu
   const a = album.find((x) => x.id === id)!;
   return { id, titolo: a.data.titolo, brani: tracceDi(a, brani) };
 });
+const n = (x: number) => +x.toFixed(2);
 const link = (b: (typeof brani)[number]) => `${base}musica/${b.data.album}/#${ancora(b.id)}`;
 
-// Ogni poltrona del render (posti.json: disco, x, y, larghezza, altezza in %) prende il brano successivo del suo disco
-const code = Object.fromEntries(dischi.map((d) => [d.id, [...d.brani]]));
-const poltrone = (posti as [string, number, number, number, number][]).map(([disco, x, y, w, h]) => {
-  const brano = code[disco].shift();
-  if (!brano) throw new Error(`Più poltrone che brani in ${disco}: rifare il render della sala`);
-  return { brano, x, y, w, h, disco: dischi.find((d) => d.id === disco)!.titolo };
+// In sala c'è un disco alla volta: ogni sua canzone ha una poltrona. Le luci segnano quelle occupate
+const sale = dischi.map((d) => {
+  const posti = sedute(d.brani.length).map((posto, i) => ({ ...posto, brano: d.brani[i] }));
+  const luci = posti.map((p) => `radial-gradient(ellipse ${p.w * 0.8}% ${p.w * 1.35}% at ${p.x + p.w / 2}% ${p.y + p.w * 0.95}%,#000 55%,#0000)`);
+  return { ...d, posti, luci: luci.join() };
 });
-if (Object.values(code).some((c) => c.length)) throw new Error('Più brani che poltrone: rifare il render della sala');
-const prima = poltrone.find((p) => p.brano.id.endsWith('back-n-forth'))!;
-const faro = `--x0:${prima.x + prima.w / 2}%;--y0:${prima.y + prima.w * 0.75}%;--r0:${prima.w * 1.35};--x1:19.05%;--y1:83.23%;--r1:19.74`;
 
 // Le stanze del teatro in sezione, in unità del modello 3D: x da -8.7 a 8.7, z attorno a 5.72
 const X = (x: number) => ((x + 8.7) / 17.4) * 100;
@@ -51,30 +48,37 @@ const stanze = (
 ---
 <Base titolo="All of KY">
   <div class="sala">
-    <div class="quadro grana" style={faro}>
+    <div class="quadro grana" style={`--accesa:url(${base}scene/accesa.webp)`}>
       {[['buia', 'buia'], ['accesa', 'acc']].map(([img, classe]) => (
         <picture class={classe}>
           <source media="(max-width:860px)" srcset={`${base}scene/${img}-tel.webp`} />
           <img src={`${base}scene/${img}.webp`} alt="" />
         </picture>
       ))}
-      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-        <filter id="pieghe" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
-          <feTurbulence type="fractalNoise" baseFrequency=".009 .0004" numOctaves="1" seed="4"></feTurbulence>
-          <feDisplacementMap in="SourceGraphic" scale="18" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
-          <feGaussianBlur stdDeviation=".7"></feGaussianBlur>
-        </filter>
-      </svg>
       <div class="stoffa">
-        <h1 aria-label="All of KY"><small aria-hidden="true">All of</small><b aria-hidden="true">KY</b></h1>
+        <h1 class="telo" aria-label="All of KY"><small aria-hidden="true">All of</small><b aria-hidden="true">KY</b></h1>
         <p class="dico" aria-hidden="true"><small></small> <b></b></p>
       </div>
       <img class="lui" src={`${base}scene/lui.webp`} alt="Kid Yugi in piedi sul palco vuoto, accanto a una sedia. Dalla copertina di The Globe" />
-      <nav class="posti" aria-label="Le canzoni, una per poltrona">
-        {poltrone.map(({ brano, disco, x, y, w, h }) => (
-          <a href={link(brano)} style={`left:${x}%;top:${y}%;width:${w}%;height:${h}%`} data-titolo={brano.data.titolo} data-disco={disco} aria-label={`${brano.data.titolo}, ${disco}`} />
+      <fieldset class="dischi" aria-label="Il disco in sala">
+        {sale.map((d, i) => (
+          <>
+            <input type="radio" name="disco" id={`sala-${d.id}`} checked={i === 0} />
+            <label for={`sala-${d.id}`}>{d.titolo}</label>
+            <nav class="posti" aria-label={`${d.titolo}, una canzone per poltrona`} style={`--luci:${d.luci}`}>
+              {d.posti.map(({ brano, x, y, w, h, area }) => (
+                <a
+                  href={link(brano)}
+                  style={`left:${n(area.x)}%;top:${n(area.y)}%;width:${n(area.w)}%;height:${n(area.h)}%`}
+                  data-x={n(x + w / 2)} data-y={n(y + h / 2)} data-r={w}
+                  data-titolo={brano.data.titolo} data-disco={d.titolo}
+                  aria-label={brano.data.titolo}
+                />
+              ))}
+            </nav>
+          </>
         ))}
-      </nav>
+      </fieldset>
     </div>
   </div>
   <div class="dentro">
@@ -131,19 +135,17 @@ const stanze = (
   };
   for (const a of document.querySelectorAll<HTMLAnchorElement>('.posti a')) {
     const accendi = () => {
-      const [l, t, w] = [a.style.left, a.style.top, a.style.width].map(parseFloat);
-      quadro.style.setProperty('--x', `${l + w / 2}%`);
-      quadro.style.setProperty('--y', `${t + w * 0.75}%`);
-      quadro.style.setProperty('--r', `${((w * 1.35) / 100) * quadro.clientWidth}px`);
+      quadro.style.setProperty('--x', `${a.dataset.x}%`);
+      quadro.style.setProperty('--y', `${a.dataset.y}%`);
+      quadro.style.setProperty('--r', `${(+a.dataset.r! / 100) * quadro.clientWidth}px`);
       disco.textContent = a.dataset.disco!;
-      scrivi(a.dataset.titolo!);
+      scrivi(a.dataset.titolo!.replaceAll("'", '’'));
       quadro.classList.add('su');
     };
     // Col dito il primo tocco accende, il secondo apre
     let primoTocco = false;
     a.addEventListener('pointerenter', (e) => e.pointerType !== 'touch' && accendi());
     a.addEventListener('focus', accendi);
-    a.addEventListener('pointerleave', spegni);
     a.addEventListener('blur', spegni);
     a.addEventListener('pointerdown', (e) => (primoTocco = e.pointerType === 'touch' && quadro.dataset.acceso !== a.href));
     a.addEventListener('click', (e) => {
@@ -153,4 +155,7 @@ const stanze = (
       accendi();
     });
   }
+  // Tra una poltrona e l'altra il titolo resta: si spegne solo uscendo dalla platea o cambiando disco
+  for (const p of document.querySelectorAll('.posti')) p.addEventListener('pointerleave', spegni);
+  document.querySelector('.dischi')!.addEventListener('change', spegni);
 </script>
