@@ -30,7 +30,7 @@ A Massafra la notizia arriva sotto forma di messaggio. Francesco racconta a un a
 
 ## Cento euro
 
-Il ragazzo del messaggio Francesco lo chiama Carletto. Oggi fa ancora parte di chi lo segue.[^03-the-globe-carletto] Quando si sentono un disco c'è già, quasi intero. Francesco se l'era fatto da solo, senza un manager: andava in studio, pagava lui e pensava anche alle basi e alle grafiche. La foto di copertina è di gennaio 2022.[^03-the-globe-billboard]
+Il ragazzo del messaggio Francesco lo chiama [Carletto](https://www.instagram.com/cbvrt/). Oggi fa ancora parte di chi lo segue.[^03-the-globe-carletto] Quando si sentono un disco c'è già, quasi intero. Francesco se l'era fatto da solo, senza un manager: andava in studio, pagava lui e pensava anche alle basi e alle grafiche. La foto di copertina è di gennaio 2022.[^03-the-globe-billboard]
 
 L'11 febbraio esce "Grammelot". Il video è di [Alessio](https://www.instagram.com/marianomarianoy3p/), e la descrizione su YouTube spiega ai curiosi che cosa sia un grammelot, cioè la lingua inventata dei teatranti, fatta di suoni che sembrano parole. Annuncia anche che un album sta arrivando.[^03-the-globe-grammelot]
 

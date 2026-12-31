@@ -62,7 +62,7 @@ In paese, intanto, gli occhi addosso ce li hanno tutti. In una realtà piccola, 
 
 ## Se va male smetto
 
-Il 14 aprile 2020 Francesco compie diciannove anni e i Saints Mob pubblicano *Punk Cake*.[^02-saints-mob-punkcake] Sono sei tracce, con la copertina disegnata da Ginko.[^02-saints-mob-genius] Dentro c'è "Yung 3P", il primo pezzo di una serie che va avanti ancora adesso. Y3P è anche il nome con cui oggi si presenta tutto il gruppo di amici.[^02-saints-mob-santo]
+Il 14 aprile 2020 Francesco compie diciannove anni e i Saints Mob pubblicano *Punk Cake*.[^02-saints-mob-punkcake] Sono sei tracce, con la copertina disegnata da Ginko.[^02-saints-mob-genius] Dentro c'è "Yung 3P", il primo pezzo di una serie che va avanti ancora adesso. 3P si legge "tre-p", cioè trap, e infatti nel documentario il gruppo diventa Young Trap.[^02-saints-mob-trep] Y3P è anche il nome con cui oggi si presenta tutto il gruppo di amici.[^02-saints-mob-santo]
 
 Su quel disco Ciccio aveva fatto una specie di scommessa. Un amico se la ricorda bene: diceva che se fosse andato male avrebbe smesso di fare musica. Aggiunge che forse non era nemmeno maggiorenne, e qui la memoria lo tradisce, a meno che la promessa non fosse più vecchia del disco.[^02-saints-mob-smetto] Il documentario ufficiale non dice di quale disco si trattasse. Quello di esse sì, ed era *Punk Cake*.[^02-saints-mob-smetto-berry]
 
@@ -101,6 +101,7 @@ La base è di Lasaintbruh. Francesco ci rappa da solo, con il nome che porta anc
 [^02-saints-mob-punkcake]: [Drago Bianco](https://www.youtube.com/watch?v=o_v7p2XIPVM), archivio di fan, con la data di uscita di *Punk Cake*.
 [^02-saints-mob-smetto]: [Genesi e Ascesa di un Anti-Idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=576), dal minuto 9:36.
 [^02-saints-mob-smetto-berry]: [Kid Yugi non doveva farcela, esse](https://www.youtube.com/watch?v=gm_GKaZ0k4s&t=831), dal minuto 13:51.
+[^02-saints-mob-trep]: [Genesi e ascesa di un Anti-Idolo, prima parte](https://www.youtube.com/watch?v=YHLgpc1mESM&t=1290), dal minuto 21:30.
 [^02-saints-mob-yung3p2]: [Yung 3P 2](https://www.youtube.com/watch?v=SL7FkK24av0), canale automatico di YouTube con la data del distributore.
 [^02-saints-mob-fine]: [Genesi e Ascesa di un Anti-Idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=595), dal minuto 9:55.
 [^02-saints-mob-foto]: [Genesi e Ascesa di un Anti-Idolo, parte 1](https://www.youtube.com/watch?v=YHLgpc1mESM&t=314), dal minuto 5:14.
