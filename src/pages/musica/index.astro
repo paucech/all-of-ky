@@ -6,6 +6,7 @@ const { album, brani, feat } = await caricaContenuti();
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 // Lo stesso ordine delle locandine nel render: i dischi per data, i singoli per ultimi
 const dischi = album.sort((x, y) => (x.data.data ?? '9').localeCompare(y.data.data ?? '9'));
+const ospite = feat.toSorted((x, y) => x.data.data.localeCompare(y.data.data));
 ---
 <Base titolo="Musica">
   <div class="muro-lungo">
@@ -23,5 +24,12 @@ const dischi = album.sort((x, y) => (x.data.data ?? '9').localeCompare(y.data.da
       ))}
     </nav>
   </div>
-  <p class="pieno">Poi ci sono i dischi degli altri: <a href={`${base}musica/appare-anche-in/`}>{feat.length} canzoni in cui è ospite</a>.</p>
+  <section class="pieno ospite">
+    <h2>Ospite nei dischi degli altri</h2>
+    <ul>
+      {ospite.map(({ id, data: b }) => (
+        <li><a href={`${base}musica/appare-anche-in/#${id}`}>{b.titolo}<small>{b.di.join(' e ')}, {b.data.slice(0, 4)}</small></a></li>
+      ))}
+    </ul>
+  </section>
 </Base>
