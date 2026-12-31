@@ -56,7 +56,7 @@ const stanze = (
         </picture>
       ))}
       <div class="stoffa">
-        <h1 class="telo" aria-label="All of KY"><small aria-hidden="true">All of</small><b aria-hidden="true">KY</b></h1>
+        <h1 aria-label="All of KY"><small aria-hidden="true">All of</small><b aria-hidden="true">KY</b></h1>
         <p class="dico" aria-hidden="true"><small></small> <b></b></p>
       </div>
       <img class="lui" src={`${base}scene/lui.webp`} alt="Kid Yugi in piedi sul palco vuoto, accanto a una sedia. Dalla copertina di The Globe" />
@@ -119,7 +119,7 @@ const stanze = (
   const scrivi = (t: string) => {
     titolo.textContent = t;
     titolo.style.fontSize = '10cqw';
-    let corpo = Math.min(17, 540 / largo());
+    let corpo = Math.min(16, 580 / largo());
     if (corpo < 9 && t.includes(' ')) {
       const meta = t.length / 2;
       const spazi = [...t.matchAll(/ /g)].map((m) => m.index);

@@ -20,7 +20,7 @@ const menu = [
 const qui = Astro.url.pathname.replace(/\/?$/, '/');
 // "page" sulla voce esatta, "true" sulla sezione che contiene la pagina
 const corrente = (href: string) => (qui === href ? 'page' : href !== base && qui.startsWith(href) ? 'true' : undefined);
-const font = 'https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&display=swap';
+const font = 'https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&display=swap';
 ---
 <!doctype html>
 <html lang="it">

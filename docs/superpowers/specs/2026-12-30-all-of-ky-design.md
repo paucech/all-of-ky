@@ -150,6 +150,8 @@ Parte dalla proposta 1 (la pianta dei posti), rifatta perché sembrava un sito p
 - **Menu e pulsanti:** menu sempre visibile e discreto, pulsanti e link sobri.
 - **Telefono:** ha scene verticali sue, non quelle del computer ritagliate. Menu a tutto schermo da un pulsante, una sola cosa per riga, mai testi sovrapposti. Le poltrone non si toccano: le canzoni stanno in un elenco per disco che si apre.
 
+- **Correzioni dopo la pubblicazione (valgono sulle voci sopra):** in sala c'è un disco alla volta, scelto dalla riga di titoli sul bordo del palco; poltrone larghe, staccate e lontane dai bordi, e si accende solo quella puntata. Titoli in Abril Fatface, Bodoni Moda solo per introduzioni e citazioni. Sul telo il titolo del disco sta attaccato a quello della canzone. Niente grana sulle immagini nel telefono, dove la prima schermata mostra il teatro intero; in Musica i manifesti sono a due a due, senza linee.
+
 ## 9. Ordine di lavoro
 
 | Fase | Risultato | Serve il tuo sì |
