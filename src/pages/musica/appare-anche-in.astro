@@ -9,7 +9,7 @@ const brani = feat.toSorted((x, y) => x.data.data.localeCompare(y.data.data));
 ---
 <Base titolo="Appare anche in">
   <h1>Appare anche in</h1>
-  <p>Dieci canzoni di altri in cui la strofa è sua. Ce ne sono molte di più: qui stanno quelle che hanno contato.</p>
+  <p>Undici canzoni di altri in cui la strofa è sua. Ce ne sono molte di più: qui stanno quelle che hanno contato.</p>
   {brani.map(({ id, data: b }) => (
     <article id={id}>
       <h2>Appare anche in <cite>{b.titolo}</cite>, di {b.di.join(' e ')}</h2>
