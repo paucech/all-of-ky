@@ -17,6 +17,8 @@ export function controlla({ album, brani, capitoli, fonti, riferimenti, pagine =
     if (parole > 14) errori.push(`${f.id}: frase di ${parole} parole, il massimo è 14`);
   }
 
+  for (const c of capitoli) if (c.data.disco) mancanti(c, 'disco', [c.data.disco], idAlbum);
+
   const tracce = new Map();
   const ancore = new Map();
   for (const b of brani) {

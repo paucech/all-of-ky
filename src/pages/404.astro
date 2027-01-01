@@ -1,0 +1,17 @@
+---
+import Apertura from '../components/Apertura.astro';
+import Base from '../layouts/Base.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<Base titolo="Pagina non trovata">
+  <Apertura img="palco-dem" alt="Una sedia rovesciata sul palco, sotto una luce rossa" punto="100% 62%">
+    <h1>Qui non c'è niente</h1>
+    <p>L'indirizzo è sbagliato, oppure la pagina è stata spostata.</p>
+  </Apertura>
+  <p class="pieno azioni">
+    <a href={base}>Torna alla Home</a>
+    <a href={`${base}musica/`}>Vai ai dischi</a>
+    <a href={`${base}storia/`}>Leggi la storia</a>
+  </p>
+</Base>

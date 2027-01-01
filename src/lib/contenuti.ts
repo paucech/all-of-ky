@@ -20,6 +20,10 @@ export async function caricaContenuti() {
   return contenuti;
 }
 
+/** I dischi per data, i singoli per ultimi: lo stesso ordine dei manifesti sul muro. */
+export const inOrdine = (album: CollectionEntry<'album'>[]) =>
+  album.toSorted((x, y) => (x.data.data ?? '9').localeCompare(y.data.data ?? '9'));
+
 /** I brani di un disco: prima l'edizione originale, poi la deluxe. Le raccolte vanno per data. */
 export const tracceDi = (album: CollectionEntry<'album'>, brani: CollectionEntry<'brani'>[]) =>
   brani

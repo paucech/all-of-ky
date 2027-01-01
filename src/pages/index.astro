@@ -78,9 +78,18 @@ const stanze = (
             </nav>
           </>
         ))}
+        <p class="invito">Ogni poltrona è una canzone</p>
       </fieldset>
     </div>
   </div>
+  <nav class="tel" aria-label="Le canzoni, disco per disco">
+    {dischi.map((d) => (
+      <details name="dischi">
+        <summary>{d.titolo}<span>{d.brani.length} canzoni</span></summary>
+        <ul>{d.brani.map((b) => <li><a href={link(b)}>{b.data.titolo}</a></li>)}</ul>
+      </details>
+    ))}
+  </nav>
   <div class="dentro">
     <p class="chi">
       <b>Questo è un sito di fan. Kid Yugi non c'entra, e nemmeno la sua etichetta.</b>{' '}
@@ -91,14 +100,6 @@ const stanze = (
       portato nei palazzetti. A Massafra ci abita ancora.
     </p>
   </div>
-  <nav class="tel" aria-label="Le canzoni, disco per disco">
-    {dischi.map((d) => (
-      <details name="dischi">
-        <summary>{d.titolo}<span>{d.brani.length} canzoni</span></summary>
-        <ul>{d.brani.map((b) => <li><a href={link(b)}>{b.data.titolo}</a></li>)}</ul>
-      </details>
-    ))}
-  </nav>
   <div class="dentro stanze">
     <nav class="casa" style={`--sezione:url(${base}scene/sezione.webp)`} aria-label="Le sezioni, stanza per stanza">
       <img src={`${base}scene/sezione.webp`} alt="" loading="lazy" />
@@ -140,7 +141,7 @@ const stanze = (
       quadro.style.setProperty('--r', `${(+a.dataset.r! / 100) * quadro.clientWidth}px`);
       disco.textContent = a.dataset.disco!;
       scrivi(a.dataset.titolo!.replaceAll("'", '’'));
-      quadro.classList.add('su');
+      quadro.classList.add('su', 'visto');
     };
     // Col dito il primo tocco accende, il secondo apre
     let primoTocco = false;

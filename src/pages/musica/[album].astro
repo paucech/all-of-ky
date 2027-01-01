@@ -3,19 +3,20 @@ import Base from '../../layouts/Base.astro';
 import PlayerSpotify from '../../components/PlayerSpotify.astro';
 import Fonti from '../../components/Fonti.astro';
 import SchedaBrano from '../../components/SchedaBrano.astro';
-import { caricaContenuti, tracceDi } from '../../lib/contenuti';
+import { caricaContenuti, inOrdine, tracceDi } from '../../lib/contenuti';
 import { ancora, dataEstesa } from '../../lib/testo';
 
 export async function getStaticPaths() {
-  const { album } = await caricaContenuti();
-  return album.map((a) => ({ params: { album: a.id }, props: { album: a } }));
+  const dischi = inOrdine((await caricaContenuti()).album);
+  return dischi.map((a, i) => ({ params: { album: a.id }, props: { album: a, precedente: dischi[i - 1], successivo: dischi[i + 1] } }));
 }
-const { album } = Astro.props;
-const { brani, fonti, riferimenti } = await caricaContenuti();
+const { album, precedente, successivo } = Astro.props;
+const { brani, capitoli, fonti, riferimenti } = await caricaContenuti();
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const { titolo, data, deluxe, spotify, tipo } = album.data;
 const usate = fonti.filter((f) => album.data.fonti.includes(f.id));
 const tracce = tracceDi(album, brani);
+const storia = capitoli.filter((c) => c.data.disco === album.id).sort((x, y) => x.data.ordine - y.data.ordine);
 const Elenco = tipo === 'raccolta' ? 'ul' : 'ol';
 // Le prime due frasi restano in vista, il resto si apre
 const testo = album.rendered!.html;
@@ -37,6 +38,11 @@ const [, inizio, resto] = testo.match(/^\s*<p>([\s\S]*?\.\s[\s\S]*?\.)\s([\s\S]*
         {data && <p class="fatti"><span>{tipo === 'ep' ? 'EP' : 'Album'}, <time datetime={data}>{dataEstesa(data)}</time></span></p>}
         <div class="corpo">
           <p class="inizio" set:html={inizio} />
+          {storia.length > 0 && (
+            <p class="rimando">
+              Nella Storia: {storia.map((c, i) => <>{i > 0 && ', '}<a href={`${base}storia/${ancora(c.id)}/`}>{c.data.titolo}</a></>)}
+            </p>
+          )}
           <details>
             <summary>Leggi la storia {tipo === 'raccolta' ? 'dei singoli' : 'del disco'}</summary>
             <div set:html={`<p>${resto}`} />
@@ -63,6 +69,10 @@ const [, inizio, resto] = testo.match(/^\s*<p>([\s\S]*?\.\s[\s\S]*?\.)\s([\s\S]*
             </>
           );
         })}
+        <nav class="passa" aria-label="Altri dischi">
+          {precedente && <a href={`${base}musica/${precedente.id}/`}><small>Disco prima</small>{precedente.data.titolo}</a>}
+          {successivo && <a href={`${base}musica/${successivo.id}/`}><small>Disco dopo</small>{successivo.data.titolo}</a>}
+        </nav>
       </article>
       {tracce.map((b, i) => (
         <SchedaBrano brano={b} disco={titolo} prima={tracce[i - 1]} dopo={tracce[i + 1]} riferimenti={riferimenti} fonti={fonti} />
@@ -76,12 +86,14 @@ const [, inizio, resto] = testo.match(/^\s*<p>([\s\S]*?\.\s[\s\S]*?\.)\s([\s\S]*
   const schede = [...document.querySelectorAll<HTMLElement>('.brano')];
   const fondale = document.querySelector<HTMLElement>('.fondale > div')!;
   const muro = fondale.firstElementChild as HTMLElement;
-  const durata = document.documentElement.classList.contains('fermo') ? 0 : 950;
+  const durata = matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 950;
   muro.dataset.brano = 'disco';
+  const titolo = document.title;
 
   const mostra = (sposta = false) => {
     const scheda = schede.find((s) => `#${s.id}` === location.hash) ?? schede[0];
     for (const s of schede) s.hidden = s !== scheda;
+    document.title = scheda === schede[0] ? titolo : `${scheda.querySelector('h2')!.textContent}, ${titolo}`;
     const vecchia = fondale.lastElementChild as HTMLElement;
     if (vecchia.dataset.brano !== scheda.id) {
       let nuova = muro;
@@ -114,7 +126,7 @@ const [, inizio, resto] = testo.match(/^\s*<p>([\s\S]*?\.\s[\s\S]*?\.)\s([\s\S]*
     a.addEventListener('pointerenter', () => (new Image().src = document.getElementById(a.hash.slice(1))!.dataset.img!));
   document.addEventListener('click', (e) => {
     const a = (e.target as Element).closest<HTMLAnchorElement>('.tracce a, .passa a, .torna');
-    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    if (!a?.hash || e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault();
     history.pushState(0, '', a.hash);
     mostra(true);

@@ -2,6 +2,7 @@
 titolo: I nomi del diavolo
 ordine: 5
 periodo: "2024"
+disco: i-nomi-del-diavolo
 eventi:
   - data: gennaio 2024
     testo: esce "Paganini"

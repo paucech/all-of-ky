@@ -53,3 +53,9 @@ test('fonte inesistente in un feat', () => unErrore(
   prova({ feat: [{ id: 'cvlt', data: { fonti: ['x'] } }] }), 'cvlt', '"x"'));
 test('fonte inesistente in un concerto', () => unErrore(
   prova({ concerti: [{ id: 'roma', data: { fonti: ['x'] } }] }), 'roma', '"x"'));
+test('disco inesistente in un capitolo', () => {
+  const con = (disco) => prova({ capitoli: [{ ...capitolo('Testo.'), data: { disco } }] });
+  unErrore(con('the-glob'), '01-massafra', 'the-glob');
+  assert.deepEqual(con('the-globe'), []);
+  assert.deepEqual(con(undefined), []);
+});

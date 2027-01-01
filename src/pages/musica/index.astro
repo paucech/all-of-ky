@@ -1,11 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { caricaContenuti } from '../../lib/contenuti';
+import { caricaContenuti, inOrdine } from '../../lib/contenuti';
 
 const { album, brani, feat } = await caricaContenuti();
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-// Lo stesso ordine delle locandine nel render: i dischi per data, i singoli per ultimi
-const dischi = album.sort((x, y) => (x.data.data ?? '9').localeCompare(y.data.data ?? '9'));
+const dischi = inOrdine(album);
 const ospite = feat.toSorted((x, y) => x.data.data.localeCompare(y.data.data));
 ---
 <Base titolo="Musica">

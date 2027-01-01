@@ -33,8 +33,8 @@ const anni = [...new Set(date.map((c) => c.data.data.slice(0, 4)))];
   <div class="pieno fila">
     <h2 id="certificazioni">Certificazioni</h2>
     <p>Per ogni titolo, il livello più alto raggiunto e la settimana in cui la FIMI l'ha assegnato.</p>
-    {tabelle.map((t) => (
-      <details name="certificazioni">
+    {tabelle.map((t, i) => (
+      <details open={i === 0}>
         <summary>{t.titolo}<span>{t.voci.length}</span></summary>
         <table>
           <caption>{t.titolo}</caption>

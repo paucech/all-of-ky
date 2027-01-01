@@ -2,6 +2,7 @@
 titolo: Palasport e Post mortem
 ordine: 8
 periodo: estate - dicembre 2026
+disco: anche-gli-eroi-muoiono
 eventi:
   - data: 20 settembre 2026
     testo: quarta edizione del Fi Fest, a Massafra

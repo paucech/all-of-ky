@@ -35,9 +35,6 @@ const font = 'https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bodo
     <link rel="icon" href={`${base}icona.svg`} />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href={font} />
-    <script is:inline>
-      document.documentElement.classList.toggle('fermo', (localStorage.luci ?? (matchMedia('(prefers-reduced-motion:reduce)').matches ? '0' : '1')) === '0');
-    </script>
   </head>
   <body>
     <a class="salta" href="#contenuto">Vai al contenuto</a>
@@ -47,7 +44,6 @@ const font = 'https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bodo
       <nav class="menu" id="menu" popover aria-label="Principale">
         <button class="chiudi" type="button" popovertarget="menu" popovertargetaction="hide">Chiudi</button>
         {menu.map(([nome, percorso]) => <a href={base + percorso} aria-current={corrente(base + percorso)}>{nome}</a>)}
-        <button type="button" id="luci" hidden></button>
       </nav>
     </header>
     <main id="contenuto">
@@ -61,15 +57,6 @@ const font = 'https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bodo
 </html>
 
 <script>
-  const luci = document.getElementById('luci')!;
-  const fermo = document.documentElement.classList.contains('fermo');
-  luci.textContent = fermo ? 'Accendi le luci' : 'Ferma le luci';
-  luci.hidden = false;
-  luci.onclick = () => {
-    localStorage.luci = fermo ? '1' : '0';
-    location.reload();
-  };
-
   // Le note a piè di pagina stanno chiuse, come le fonti delle altre pagine.
   const note = document.querySelector<HTMLElement>('section[data-footnotes]');
   if (note) {
@@ -79,6 +66,29 @@ const font = 'https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bodo
     d.className = 'note';
     note.before(d);
     d.append(s, note);
+
+    // Un richiamo apre la sua nota lì accanto, senza portare in fondo alla pagina.
+    const nota = document.createElement('div');
+    nota.className = 'nota';
+    nota.popover = 'auto';
+    nota.tabIndex = -1;
+    nota.setAttribute('role', 'note');
+    for (const a of document.querySelectorAll<HTMLAnchorElement>('[data-footnote-ref]'))
+      a.addEventListener('click', (e) => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        const voce = document.getElementById(decodeURIComponent(a.hash.slice(1)))!.cloneNode(true) as HTMLElement;
+        voce.querySelectorAll('[data-footnote-backref]').forEach((x) => x.remove());
+        nota.replaceChildren(...voce.childNodes);
+        nota.setAttribute('aria-label', `Nota ${a.textContent}`);
+        a.parentElement!.after(nota);
+        nota.showPopover();
+        const r = a.getBoundingClientRect();
+        const sotto = r.bottom + 8 + nota.offsetHeight < innerHeight;
+        nota.style.top = `${scrollY + (sotto ? r.bottom + 8 : r.top - 8 - nota.offsetHeight)}px`;
+        nota.style.left = `${Math.max(20, Math.min(r.left - 24, document.documentElement.clientWidth - nota.offsetWidth - 20))}px`;
+        nota.focus({ preventScroll: true });
+      });
   }
 
   // Un link verso qualcosa che sta in un elenco chiuso apre l'elenco.

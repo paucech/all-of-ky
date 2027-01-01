@@ -2,6 +2,7 @@
 titolo: Anche gli eroi muoiono
 ordine: 7
 periodo: 2025 - primavera 2026
+disco: anche-gli-eroi-muoiono
 eventi:
   - data: 10 dicembre 2025
     testo: il trailer con il funerale annuncia il disco

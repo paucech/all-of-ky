@@ -2,6 +2,7 @@
 titolo: The Globe
 ordine: 3
 periodo: dalla fine del 2021 al novembre 2022
+disco: the-globe
 eventi:
   - data: fine 2021
     testo: il fondatore di Underdog ascolta per caso "Hal 9000"

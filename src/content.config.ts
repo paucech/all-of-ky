@@ -67,6 +67,7 @@ export const collections = {
       titolo: z.string(),
       ordine: z.number().int(),
       periodo: z.string(),
+      disco: z.string().optional(),
       eventi: z.array(z.object({ data: z.string(), testo: z.string() })),
     }),
   }),

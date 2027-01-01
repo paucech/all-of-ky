@@ -6,14 +6,14 @@ import { caricaContenuti } from '../../lib/contenuti';
 import { ancora, corsivo } from '../../lib/testo';
 
 export async function getStaticPaths() {
-  const { capitoli } = await caricaContenuti();
+  const { capitoli, album } = await caricaContenuti();
   capitoli.sort((a, b) => a.data.ordine - b.data.ordine);
   return capitoli.map((c, i) => ({
     params: { capitolo: ancora(c.id) },
-    props: { capitolo: c, precedente: capitoli[i - 1], successivo: capitoli[i + 1] },
+    props: { capitolo: c, precedente: capitoli[i - 1], successivo: capitoli[i + 1], disco: album.find((a) => a.id === c.data.disco) },
   }));
 }
-const { capitolo, precedente, successivo } = Astro.props;
+const { capitolo, precedente, successivo, disco } = Astro.props;
 const { titolo, periodo, eventi } = capitolo.data;
 const { Content } = await render(capitolo);
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
@@ -31,7 +31,7 @@ const foto: Record<string, [string, string?]> = {
 };
 const [alt, punto] = foto[nome];
 ---
-<Base titolo={titolo} descrizione={`${titolo}, ${periodo}. Un capitolo della storia di Kid Yugi, con le fonti.`}>
+<Base titolo={`Storia: ${titolo}`} descrizione={`${titolo}, ${periodo}. Un capitolo della storia di Kid Yugi, con le fonti.`}>
   <Apertura foto img={nome} alt={alt} punto={punto}>
     <a class="torna" href={`${base}storia/`}>Storia</a>
     <h1>{titolo}</h1>
@@ -39,6 +39,7 @@ const [alt, punto] = foto[nome];
   </Apertura>
   <div class="racconto">
     <aside>
+      {disco && <p class="rimando">Il disco: <a href={`${base}musica/${disco.id}/`}>{disco.data.titolo}</a></p>}
       <details id="date">
         <summary>Le date del capitolo</summary>
         <ul>
