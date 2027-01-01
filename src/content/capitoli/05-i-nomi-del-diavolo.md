@@ -61,11 +61,11 @@ In mezzo c'erano stati i mesi più tristi della sua vita. Lo raccontò a *Billbo
 
 ## Cinque giorni prima
 
-Il 22 febbraio esce la lista delle canzoni, con tutti gli ospiti.[^05-i-nomi-del-diavolo-tracklist] Sotto il post commenta anche Sfera Ebbasta. Poi gli scrive in privato, propone di vedersi in studio e chiede se c'è una traccia aperta.
+Il 22 febbraio esce la lista delle canzoni, con tutti gli ospiti.[^05-i-nomi-del-diavolo-tracklist] Sotto il post commenta anche Sfera Ebbasta: "Manco io". Poi gli scrive in privato, propone di vedersi in studio e chiede se c'è una traccia aperta.
 
 Mancano cinque giorni e la lista è già pubblica. Yugi gli fa sentire "Ex Angelo", quella a cui tiene di più, e gliela dà.[^05-i-nomi-del-diavolo-sfera] Quando il disco esce, il nome di Sfera nella lista non c'era e nella canzone sì. Il grafico se l'era dimenticato, ha scherzato Yugi.[^05-i-nomi-del-diavolo-grafico]
 
-Per fargli posto se n'era andata la sua seconda strofa. Rimase solo sul vinile, e tra i fan più attenti diventò un piccolo culto.[^05-i-nomi-del-diavolo-vinile]
+Per fargli posto se n'era andata la sua seconda strofa. Per il vinile però era tardi: sul disco rimase la versione di prima, su Spotify c'era quella con Sfera. Tra i fan più attenti la strofa sparita diventò un piccolo culto.[^05-i-nomi-del-diavolo-vinile]
 
 ## Le previsioni più rosee
 
