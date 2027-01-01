@@ -7,15 +7,17 @@ import { amici, dataEstesa } from '../lib/testo';
 const { fonti } = await caricaContenuti();
 const voci = fonti
   .filter((f) => ['documentario', 'intervista', 'podcast'].includes(f.data.tipo))
-  .sort((a, b) => (b.data.data ?? '').localeCompare(a.data.data ?? ''));
+  .sort((a, b) => (b.data.data ?? '').localeCompare(a.data.data ?? ''))
+  .map((v) => ({ ...v, verbo: v.data.url.includes('youtube.com') ? 'Guarda' : 'Leggi' }));
 ---
 <Base titolo="Parole sue" descrizione="Le interviste, i podcast e i documentari di Kid Yugi, con quello che ci trovi dentro.">
   <Apertura img="stanza-parole" alt="Un camerino con lo specchio circondato di lampadine e una sedia vuota">
     <h1>Parole sue</h1>
     <p>Interviste, podcast e documentari, dal più recente. In qualcuno parla chi lavora con lui, e lo diciamo.</p>
   </Apertura>
-  <div class="pieno fila righe">
-    {voci.map(({ id, data: f }) => (
+  <div class="pieno">
+    {voci.map(({ id, data: f, verbo }) => (
+      <div class="fila righe riga">
       <details name="parole" id={id}>
         <summary>{f.titolo}<span>{f.testata}{f.data && `, ${f.data.slice(0, 4)}`}</span></summary>
         <div class="dentro-voce">
@@ -24,6 +26,8 @@ const voci = fonti
           <p class="azioni"><a href={f.url} aria-label={`Apri: ${f.titolo}`}>Apri su {f.testata}</a>{f.data && <time datetime={f.data}>{dataEstesa(f.data)}</time>}</p>
         </div>
       </details>
+      <a class="vai" href={f.url} aria-label={`${verbo}: ${f.titolo}`}>{verbo}</a>
+      </div>
     ))}
   </div>
 </Base>

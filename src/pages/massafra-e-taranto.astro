@@ -8,20 +8,25 @@ const pagina = pagine.find((p) => p.id === 'massafra-e-taranto')!;
 // Un paragrafo d'apertura, poi un luogo per riga: ogni titolo del testo diventa una voce che si apre
 const [testo, note] = pagina.rendered!.html.split(/(?=<section[^>]*data-footnotes)/);
 const [inizio, ...parti] = testo.split(/(?=<h2 )/);
+const foto = [...testo.matchAll(/<img [^>]*>/g)].map(([img]) => img);
 const luoghi = parti.map((p) => p.match(/^<h2 id="([^"]+)">(.*?)<\/h2>([\s\S]*)$/)!.slice(1));
 ---
 <Base titolo={pagina.data.titolo} descrizione="Una guida ai posti che Kid Yugi nomina nelle canzoni: la gravina, via Muro, l'Ilva.">
   <Apertura foto img="taranto" alt="Taranto vecchia dall'alto, tra i due mari">
     <h1>{pagina.data.titolo}</h1>
   </Apertura>
-  <div class="pieno prosa" set:html={inizio} />
-  <div class="pieno fila">
+  <div class="pieno luoghi">
+    <div class="prosa" set:html={inizio} />
+    <div class="fila">
     {luoghi.map(([id, titolo, corpo]) => (
       <details name="luoghi" id={id}>
         <summary><h2 set:html={titolo} /></summary>
         <div class="dentro-voce prosa" set:html={corpo} />
       </details>
     ))}
+    </div>
+    {/* Sul computer le foto stanno accanto al testo, sul telefono dentro le voci */}
+    <div class="foto-accanto" set:html={foto.join('')} />
   </div>
   <div class="pieno" set:html={note} />
 </Base>

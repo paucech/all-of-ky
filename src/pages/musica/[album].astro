@@ -63,7 +63,7 @@ const [, inizio, resto] = testo.match(/^\s*<p>([\s\S]*?\.\s[\s\S]*?\.)\s([\s\S]*
               )}
               <Elenco class="tracce">
                 {voci.map(({ id, data: b }) => (
-                  <li><a href={`#${ancora(id)}`}>{b.titolo}{b.feat.length > 0 && <small>con {b.feat.join(', ')}</small>}</a></li>
+                  <li value={Elenco === 'ol' ? b.traccia : undefined}><a href={`#${ancora(id)}`} data-n={b.traccia}>{b.titolo}{b.feat.length > 0 && <small>con {b.feat.join(', ')}</small>}</a></li>
                 ))}
               </Elenco>
             </>
