@@ -17,4 +17,4 @@ interpretazione: false
 
 Il ritornello è una preghiera a uno specchio. Chiede la verità e subito dopo chiede che l'illusione duri. La frase che spiega tutto il resto la dice appena prima, quando ammette che vuole sembrare il più forte e sa di essere il più fragile. È la stessa idea che teneva insieme *The Globe*.
 
-Sfera Ebbasta è entrato cinque giorni prima dell'uscita, con una strofa sul prezzo del successo e sul freddo che non passa neanche adesso che i soldi ci sono. Per fargli spazio è saltata la seconda strofa di Yugi. Fino a novembre esisteva solo sul vinile. Nella deluxe c'è come "Original Version", con la produzione di Depha Beat e Junior K: è tutta su un amore pieno di bugie, più confusa e più sua. Ascoltatele una dopo l'altra. La versione con Sfera è disco di platino.
+Sfera Ebbasta è entrato cinque giorni prima dell'uscita, con una strofa sul prezzo del successo e sul freddo che non passa neanche adesso che i soldi ci sono. Per fargli spazio è saltata la seconda strofa di Yugi. Quella strofa è tornata nella deluxe, nella [versione originale](#ex-angelo-original-version). La versione con Sfera è disco di platino.

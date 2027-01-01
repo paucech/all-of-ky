@@ -39,7 +39,7 @@ Testi completi delle canzoni, versione inglese, commenti, account, newsletter, p
 | Parole sue | `/parole-sue/` | Interviste, podcast, documentari, frasi brevi |
 | Premi e tour | `/premi-e-tour/` | Certificazioni, numeri uno, date |
 
-Sono circa **66 schede brano**, più i feat. I conteggi vengono da Wikipedia: vanno ricontrollati su Spotify, soprattutto le deluxe. La tracklist di *EP 5/3* (con Real Talk) è da verificare. Le versioni alternative dello stesso brano (es. *Ex angelo* senza Sfera Ebbasta) stanno nella scheda dell'originale. **[proposta]**
+Sono circa **66 schede brano**, più i feat. I conteggi vengono da Wikipedia: vanno ricontrollati su Spotify, soprattutto le deluxe. La tracklist di *EP 5/3* (con Real Talk) è da verificare. Le versioni alternative dello stesso brano (es. *Ex angelo* senza Sfera Ebbasta) stanno nella scheda dell'originale. **[proposta]** Poi la versione originale di *Ex Angelo* ha avuto una scheda sua, perché è la traccia 7 della deluxe e ha una strofa diversa. **[deciso]**
 
 I nomi delle pagine sono provvisori e potranno cambiare con la proposta visiva scelta.
 

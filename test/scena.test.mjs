@@ -17,6 +17,6 @@ test('i brani violenti hanno la luce rossa, gli altri calda', () => {
   assert.match(scenaDi({ id: 'anche-gli-eroi-muoiono/05-mostro', data: { traccia: 5 } }).alt, /calda/);
 });
 test('ogni brano ha una scena che esiste', () => {
-  assert.equal(brani.length, 69);
+  assert.equal(brani.length, 70);
   for (const b of brani) assert.ok(existsSync(`public/scene/${scenaDi(b).img}.webp`), `${b.id}: ${scenaDi(b).img}`);
 });
